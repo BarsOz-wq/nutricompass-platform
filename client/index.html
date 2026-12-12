@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriCompass — Şeffaf Gıda Risk Analizi (Group-12)</title>
+  <style>
+    :root {
+      --navy: #17365d;
+      --teal: #2a7f83;
+      --orange: #e67e22;
+      --green: #1e8449;
+      --red: #c0392b;
+      --bg: #f4f7fa;
+      --card: #ffffff;
+      --text: #1c2833;
+      --muted: #5d6d7e;
+      --border: #dce4ec;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); min-height: 100vh; padding-bottom: 48px; }
+    header {
+      background: linear-gradient(135deg, var(--navy), #224f82);
+      color: #fff;
+      padding: 18px 16px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+    header h1 { font-size: 1.5rem; letter-spacing: 0.3px; }
+    header p { font-size: 0.85rem; opacity: 0.9; margin-top: 4px; }
+    .container { max-width: 560px; margin: 18px auto; padding: 0 14px; }
+    .tabs {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px;
+    }
+    .tab-btn {
+      min-height: 48px; border: 1.5px solid var(--border); background: var(--card);
+      color: var(--navy); font-weight: 600; font-size: 0.88rem; border-radius: 12px;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .tab-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .panel {
+      background: var(--card); border-radius: 14px; padding: 18px;
+      box-shadow: 0 2px 12px rgba(23,54,93,0.07); border: 1px solid var(--border);
+      display: none;
+    }
+    .panel.active { display: block; }
+    label { display: block; font-weight: 600; font-size: 0.9rem; color: var(--navy); margin-bottom: 6px; }
+    input[type="text"], select, textarea {
+      width: 100%; padding: 12px; border: 1.5px solid var(--border); border-radius: 10px;
+      font-size: 0.95rem; margin-bottom: 12px; outline: none;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--teal); }
+    .btn-primary {
+      width: 100%; min-height: 48px; border: none; border-radius: 10px;
+      background: var(--teal); color: #fff; font-weight: 700; font-size: 0.98rem;
+      cursor: pointer; transition: opacity 0.15s;
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-secondary {
+      width: 100%; min-height: 44px; border: 1.5px solid var(--navy); border-radius: 10px;
+      background: #fff; color: var(--navy); font-weight: 600; font-size: 0.9rem;
+      cursor: pointer; margin-top: 8px;
+    }
+    .quick-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .chip {
+      background: #eaf2f8; color: var(--navy); border: 1px solid #c5d9e8;
+      padding: 6px 10px; border-radius: 20px; font-size: 0.78rem; font-weight: 600; cursor: pointer;
+    }
+    .chip:hover { background: #d4e6f1; }
+    .result-card {
+      margin-top: 16px; background: var(--card); border-radius: 14px; padding: 18px;
+      box-shadow: 0 3px 16px rgba(23,54,93,0.1); border: 1px solid var(--border);
+      display: none;
+    }
+    .badge-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .provenance-badge {
+      padding: 5px 11px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.3px;
+    }
+    .prov-confirmed { background: #e8f8f5; color: var(--green); border: 1px solid #a9dfbf; }
+    .prov-estimated { background: #fdf3e7; color: #b9770e; border: 1px solid #f5cba7; }
+    .prov-missing { background: #fdedec; color: var(--red); border: 1px solid #f5b7b1; }
+    .latency-tag { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    .risk-banner {
+      border-radius: 12px; padding: 14px; text-align: center; margin: 12px 0;
+    }
+    .risk-Low { background: #e8f8f5; border: 1.5px solid var(--green); color: var(--green); }
+    .risk-Moderate { background: #fef9e7; border: 1.5px solid var(--orange); color: #b9770e; }
+    .risk-High { background: #fdedec; border: 1.5px solid var(--red); color: var(--red); }
+    .risk-score-big { font-size: 1.6rem; font-weight: 800; }
+    .interval-sub { font-size: 0.85rem; margin-top: 4px; font-weight: 600; }
+    .additive-item {
+      border: 1px solid var(--border); border-left: 4px solid var(--navy);
+      border-radius: 8px; padding: 10px 12px; margin-top: 10px; background: #fbfcfd;
+    }
+    .additive-item.tier-1 { border-left-color: var(--red); }
+    .additive-item.tier-2 { border-left-color: var(--orange); }
+    .additive-item.tier-3 { border-left-color: var(--teal); }
+    .additive-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .additive-title { font-weight: 700; font-size: 0.92rem; color: var(--navy); }
+    .tier-pill { font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 12px; background: #eaf2f8; color: var(--navy); }
+    .additive-body { font-size: 0.83rem; color: var(--text); margin-top: 6px; line-height: 1.45; }
+    .doi-link { display: inline-block; margin-top: 5px; font-size: 0.78rem; color: var(--teal); font-weight: 600; text-decoration: none; }
+    .doi-link:hover { text-decoration: underline; }
+    .disclaimer {
+      margin-top: 16px; padding: 10px 12px; border-radius: 8px;
+      background: #fdedec; border: 1px solid #f5b7b1; color: #922b21;
+      font-size: 0.78rem; line-height: 1.4;
+    }
+    .privacy-note {
+      margin-top: 8px; font-size: 0.74rem; color: var(--muted); text-align: center;
+    }
+    #camera-reader { width: 100%; margin-bottom: 10px; border-radius: 10px; overflow: hidden; display: none; }
+    .loader { text-align: center; padding: 16px; color: var(--navy); font-weight: 600; display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NutriCompass</h1>
+    <p>Şeffaf, Kanıt Düzeyli &amp; Belirsizlik Paylı Gıda Risk Analizi · Group-12</p>
+  </header>
+
+  <div class="container">
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('barcode')">1. Barkod Tara</button>
+      <button class="tab-btn" onclick="switchTab('ocr')">2. Etiket OCR</button>
+      <button class="tab-btn" onclick="switchTab('text')">3. Metin / ML Test</button>
+    </div>
+
+    <!-- TAB 1: BARCODE -->
+    <div id="tab-barcode" class="panel active">
+      <label for="ean-input">EAN-13 / EAN-8 Barkod Numarası</label>
+      <input type="text" id="ean-input" placeholder="Örn: 8690504012345 veya herhangi bir Türk ürün barkodu" />
+      <button class="btn-primary" onclick="scanBarcode()">Barkod ile Analiz Et</button>
+      <button class="btn-secondary" id="cam-toggle-btn" onclick="toggleCameraScanner()">📷 Kamera ile Canlı Barkod Oku</button>
+      <div id="camera-reader"></div>
+
+      <div style="margin-top:14px; font-size:0.8rem; font-weight:600; color:var(--muted);">Hızlı Demo Ürünleri (Yerel Türk Veritabanı):</div>
+      <div class="quick-chips" id="demo-chips"></div>
+      <div class="privacy-note">Yerel DB + Open Food Facts Canlı API · Kişisel veri tutulmaz (KVKK)</div>
+    </div>
+
+    <!-- TAB 2: OCR PHOTO + CONFORMAL ML -->
+    <div id="tab-ocr" class="panel">
+      <label for="ocr-file">İçindekiler Etiketi Fotoğrafı (JPEG / PNG)</label>
+      <input type="file" id="ocr-file" accept="image/*" capture="environment" style="margin-bottom:12px; width:100%;" />
+      <label for="ocr-category">Ürün Kategorisi (Conformal ML Ön Bilgisi)</label>
+      <select id="ocr-category">
+        <option value="snacks">Atıştırmalık / Bisküvi / Çikolata</option>
+        <option value="beverages">İçecek / Gazlı İçecek</option>
+        <option value="processed_meat">İşlenmiş Et (Sucuk / Salam / Sosis)</option>
+        <option value="dairy">Süt Ürünleri / Yoğurt</option>
+        <option value="sauces">Sos / Çeşni</option>
+        <option value="other">Diğer</option>
+      </select>
+      <button class="btn-primary" onclick="scanLabelPhoto()">Fotoğrafı OCR + Conformal ML ile Analiz Et</button>
+      <div class="privacy-note">🔒 KVKK Uyumlu: Fotoğraflar yalnızca RAM'de işlenir ve anında silinir (0 bayt disk kaydı).</div>
+    </div>
+
+    <!-- TAB 3: DIRECT TEXT & CONFORMAL ML SIMULATOR -->
+    <div id="tab-text" class="panel">
+      <label for="txt-ingredients">Türkçe İçindekiler Metni</label>
+      <textarea id="txt-ingredients" rows="4" placeholder="Örn: Su, şeker, renklendirici (E150d), fosforik asit (E338), koruyucu (sodyum benzoat), tatlandırıcı (aspartam)...">Dana eti, tuz, baharat, koruyucu (sodyum nitrit E250), stabilizatör (E450), lezzet arttırıcı (monosodyum glutamat).</textarea>
+      <label for="txt-category">Kategori</label>
+      <select id="txt-category">
+        <option value="processed_meat">İşlenmiş Et</option>
+        <option value="snacks">Atıştırmalık</option>
+        <option value="beverages">İçecek</option>
+        <option value="dairy">Süt Ürünleri</option>
+      </select>
+      <label style="display:flex; align-items:center; gap:8px; font-weight:500; margin-bottom:12px;">
+        <input type="checkbox" id="txt-sim-ml" />
+        Veritabanında Yok Simülasyonu (Conformal ML Tahmini &amp; ± Belirsizlik Payı)
+      </label>
+      <button class="btn-primary" onclick="analyzeText()">Metni Analiz Et</button>
+    </div>
+
+    <div id="loader" class="loader">⏳ Analiz ediliyor (OCR / MBG Kural Motoru / Conformal ML)...</div>
+    <div id="result-card" class="result-card"></div>
+  </div>
+
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+  <script>
+    let html5Qr = null;
+    let camActive = false;
+
+    function switchTab(name) {
+      document.querySelectorAll('.tab-btn').forEach((b, i) => {
+        b.classList.toggle('active', (i === 0 && name === 'barcode') || (i === 1 && name === 'ocr') || (i === 2 && name === 'text'));
+      });
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('tab-' + name).classList.add('active');
+    }
+
+    async function loadDemoProducts() {
+      try {
+        const res = await fetch('/api/v1/demo-products');
+        const list = await res.json();
+        const container = document.getElementById('demo-chips');
+        container.innerHTML = '';
+        list.slice(0, 6).forEach(p => {
+          const btn = document.createElement('button');
+          btn.className = 'chip';
+          btn.textContent = p.brand + ' — ' + p.ean;
+          btn.onclick = () => {
+            document.getElementById('ean-input').value = p.ean;
+            scanBarcode();
+          };
+          container.appendChild(btn);
+        });
+      } catch (e) { console.error(e); }
+    }
+
+    async function toggleCameraScanner() {
+      const readerDiv = document.getElementById('camera-reader');
+      const btn = document.getElementById('cam-toggle-btn');
+      if (camActive && html5Qr) {
+        await html5Qr.stop();
+        readerDiv.style.display = 'none';
+        btn.textContent = '📷 Kamera ile Canlı Barkod Oku';
+        camActive = false;
+        return;
+      }
+      if (typeof Html5Qrcode === 'undefined') {
+        alert('Kamera kütüphanesi yüklenemedi; barkodu elle girebilirsiniz.');
+        return;
+      }
+      readerDiv.style.display = 'block';
+      html5Qr = new Html5Qrcode("camera-reader");
+      try {
+        await html5Qr.start(
+          { facingMode: "environment" },
+          { fps: 10, qrbox: { width: 250, height: 120 } },
+          (decodedText) => {
+            document.getElementById('ean-input').value = decodedText;
+            toggleCameraScanner();
+            scanBarcode();
+          }
+        );
+        btn.textContent = '⏹ Kamerayı Kapat';
+        camActive = true;
+      } catch (err) {
+        readerDiv.style.display = 'none';
+        alert('Kamera başlatılamadı (HTTPS veya kamera izni gerekir): ' + err);
+      }
+    }
+
+    function setLoading(flag) {
+      document.getElementById('loader').style.display = flag ? 'block' : 'none';
+      if (flag) document.getElementById('result-card').style.display = 'none';
+    }
+
+    async function scanBarcode() {
+      const ean = document.getElementById('ean-input').value.trim();
+      if (!ean) return alert('Lütfen bir barkod numarası girin.');
+      setLoading(true);
+      try {
+        const res = await fetch('/api/v1/scan/barcode', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ean, lang: 'tr' })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || 'Hata oluştu');
+        renderResult(data);
+      } catch (err) {
+        alert(err.message);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    async function scanLabelPhoto() {
+      const fileInput = document.getElementById('ocr-file');
+      if (!fileInput.files.length) return alert('Lütfen bir içindekiler etiketi fotoğrafı seçin.');
+      const formData = new FormData();
+      formData.append('file', fileInput.files[0]);
+      formData.append('category', document.getElementById('ocr-category').value);
+      setLoading(true);
+      try {
+        const res = await fetch('/api/v1/scan/label', { method: 'POST', body: formData });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || 'OCR hatası');
+        renderResult(data);
+      } catch (err) {
+        alert(err.message);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    async function analyzeText() {
+      const text = document.getElementById('txt-ingredients').value.trim();
+      if (!text) return alert('Lütfen içindekiler metni girin.');
+      setLoading(true);
+      try {
+        const res = await fetch('/api/v1/analyze/text', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            ingredients_text: text,
+            category: document.getElementById('txt-category').value,
+            simulate_missing_db: document.getElementById('txt-sim-ml').checked
+          })
+        });
+        const data = await res.json();
+        renderResult(data);
+      } catch (err) {
+        alert(err.message);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    function renderResult(d) {
+      const card = document.getElementById('result-card');
+      card.style.display = 'block';
+
+      if (d.status === 'missing') {
+        card.innerHTML = `
+          <div class="badge-row">
+            <span class="provenance-badge prov-missing">${d.status_tr}</span>
+            <span class="latency-tag">⚡ ${d.latency_ms} ms</span>
+          </div>
+          <h3 style="color:var(--navy); margin-bottom:8px;">Barkod: ${d.ean}</h3>
+          <p style="font-size:0.9rem; line-height:1.5; margin-bottom:12px;">${d.message_tr}</p>
+          <button class="btn-primary" onclick="switchTab('ocr')">📷 Etiket OCR Moduna Geç</button>
+          <div class="disclaimer">⚠️ ${d.disclaimer_tr}</div>
+        `;
+        return;
+      }
+
+      const provClass = d.status === 'confirmed' ? 'prov-confirmed' : 'prov-estimated';
+      const scoreText = d.status === 'estimated'
+        ? `${d.risk_score} ± ${d.uncertainty_margin} / 100`
+        : `${d.risk_score} / 100`;
+      const intervalHtml = d.status === 'estimated'
+        ? `<div class="interval-sub">%90 Conformal Güven Aralığı: [${d.interval_90[0]} – ${d.interval_90[1]}] (α = 0.10)</div>`
+        : `<div class="interval-sub">Deterministik MBG Kural Motoru (Kaynak: ${d.source || 'MBG KB'})</div>`;
+
+      let additivesHtml = '';
+      if (d.additives && d.additives.length > 0) {
+        additivesHtml = `<h4 style="color:var(--navy); margin-top:12px; font-size:0.95rem;">Tespit Edilen Katkı Maddeleri ve Bilimsel Kanıtlar (${d.additives.length}):</h4>`;
+        d.additives.forEach(a => {
+          const tierLabel = a.tier === 1 ? 'Tier 1: Regülasyon/İnsan Konsensüsü' : (a.tier === 2 ? 'Tier 2: Hayvan/Gözlemsel' : 'Tier 3: In-vitro/Ön Kanıt');
+          additivesHtml += `
+            <div class="additive-item tier-${a.tier}">
+              <div class="additive-head">
+                <span class="additive-title">${a.code} — ${a.name_tr}</span>
+                <span class="tier-pill">${tierLabel}</span>
+              </div>
+              <div class="additive-body">
+                <strong>Sınıf:</strong> ${a.functional_class} | <strong>ADI:</strong> ${a.adi}<br/>
+                ${a.rationale_tr}<br/>
+                <a class="doi-link" href="https://doi.org/${a.doi}" target="_blank" rel="noopener">🔗 Bilimsel Referans (${a.authority}): doi:${a.doi}</a>
+              </div>
+            </div>
+          `;
+        });
+      } else {
+        additivesHtml = `<p style="font-size:0.88rem; color:var(--green); font-weight:600; margin-top:10px;">✅ MBG risk veritabanında yer alan zararlı katkı maddesi tespit edilmedi.</p>`;
+      }
+
+      const ocrMeta = d.extracted_text !== undefined
+        ? `<div style="margin-top:10px; padding:8px; background:#f4f6f7; border-radius:8px; font-size:0.78rem; color:var(--muted);">
+             <strong>OCR Çıktısı (Güven: ${(d.ocr_confidence*100).toFixed(1)}%):</strong> ${d.extracted_text || '(Metin okunamadı)'}
+           </div>`
+        : '';
+
+      card.innerHTML = `
+        <div class="badge-row">
+          <span class="provenance-badge ${provClass}">${d.status_tr}</span>
+          <span class="latency-tag">⚡ ${d.latency_ms} ms</span>
+        </div>
+        <h3 style="color:var(--navy); font-size:1.1rem;">${d.product_name}</h3>
+        <div class="risk-banner risk-${d.risk_class}">
+          <div style="font-weight:700; font-size:0.95rem;">${d.risk_class_tr.toUpperCase()} (${d.risk_class})</div>
+          <div class="risk-score-big">${scoreText}</div>
+          ${intervalHtml}
+        </div>
+        ${additivesHtml}
+        ${ocrMeta}
+        <div class="disclaimer">⚠️ <strong>Uyarı:</strong> ${d.disclaimer_tr}<br/><em>${d.disclaimer_en}</em></div>
+      `;
+    }
+
+    loadDemoProducts();
+  </script>
+</body>
+</html>
