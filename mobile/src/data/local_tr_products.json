@@ -1,0 +1,72 @@
+{
+  "8690504012345": {
+    "product_name": "Namet Dana Kangal Sucuk (250g)",
+    "brand": "Namet",
+    "category": "processed_meat",
+    "ingredients_tr": "Dana eti, dana yağı, tuz, baharat karışımı, sarımsak, antioksidan (E300 askorbik asit), stabilizatör (E450 difosfatlar), koruyucu (E250 sodyum nitrit), lezzet arttırıcı (E621 monosodyum glutamat).",
+    "source": "Local Curated TR DB (OFF-TR Mirror)"
+  },
+  "8690504031100": {
+    "product_name": "Ülker Çikolatalı Gofret (36g)",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, buğday unu, bitkisel yağ (palm), kakao yağı, tam yağlı süt tozu, kakao kitlesi, fındık püresi, emülgatörler (E322 soya lesitini, E471 yağ asitlerinin mono ve digliseridleri), kabartıcılar (E500 sodyum bikarbonat), tuz, aroma vericiler.",
+    "source": "Local Curated TR DB (OFF-TR Mirror)"
+  },
+  "8690526014517": {
+    "product_name": "Eti Canga Yer Fıstıklı Çikolata (45g)",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Yer fıstığı, şeker, kakao yağı, tam yağlı süt tozu, glukoz şurubu, kakao kitlesi, emülgatörler (E322 ayçiçek lesitini, E471), tuz, aroma verici.",
+    "source": "Local Curated TR DB (OFF-TR Mirror)"
+  },
+  "5449000000996": {
+    "product_name": "Coca-Cola Orijinal Tat (330 ml)",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker, karbondioksit, renklendirici (E150d amonyak sülfit karamel), asitliği düzenleyici (E338 fosforik asit), doğal aroma vericiler, kafein.",
+    "source": "Open Food Facts TR Mirror"
+  },
+  "5449000131805": {
+    "product_name": "Coca-Cola Zero Sugar (330 ml)",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "Su, karbondioksit, renklendirici (E150d amonyak sülfit karamel), asitliği düzenleyici (E338 fosforik asit), tatlandırıcılar (E951 aspartam, E950 asesülfam K), doğal aroma vericiler, kafein.",
+    "source": "Open Food Facts TR Mirror"
+  },
+  "8690565001014": {
+    "product_name": "Pınar Süzme Yoğurt (500g)",
+    "brand": "Pınar",
+    "category": "dairy",
+    "ingredients_tr": "Pastörize inek sütü, yoğurt kültürü.",
+    "source": "Local Curated TR DB (OFF-TR Mirror)"
+  },
+  "8690504065105": {
+    "product_name": "Ülker Halley (30g)",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Buğday unu, şeker, glukoz şurubu, bitkisel yağ, nem verici, emülgatörler (E322 soya lesitini, E471), kabartıcılar (E500), kıvam arttırıcı (E407 karragenan), koruyucu (E202 potasyum sorbat).",
+    "source": "Local Curated TR DB (OFF-TR Mirror)"
+  },
+  "8690624101010": {
+    "product_name": "Beypazarı Doğal Maden Suyu (200 ml)",
+    "brand": "Beypazarı",
+    "category": "beverages",
+    "ingredients_tr": "Doğal mineralli su, karbondioksit.",
+    "source": "Local Curated TR DB (OFF-TR Mirror)"
+  },
+  "8690767110018": {
+    "product_name": "Torku Banada Kakaolu Fındık Kreması (400g)",
+    "brand": "Torku",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, bitkisel yağ, fındık (%13.5), yağsız süt tozu, kakao tozu, peynir altı suyu tozu, emülgatör (E322 ayçiçek lesitini), doğal vanilya aroması.",
+    "source": "Local Curated TR DB (OFF-TR Mirror)"
+  },
+  "8690504099999": {
+    "product_name": "Örnek Renkli Şekerleme / Draje (Demo High-Risk SKU)",
+    "brand": "Local Demo",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, glukoz şurubu, renklendiriciler (E171 titanyum dioksit, E102 tartrazin, E110 sunset yellow, E129 allura red), koruyucu (E211 sodyum benzoat), emülgatör (E433 polisorbat 80).",
+    "source": "Local Curated TR DB (Demo Bench SKU)"
+  }
+}

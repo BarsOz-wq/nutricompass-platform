@@ -3,7 +3,13 @@
     "code": "E250",
     "name_tr": "Sodyum Nitrit",
     "name_en": "Sodium Nitrite",
-    "synonyms_tr": ["sodyum nitrit", "nitrit", "e250", "e 250", "koruyucu e250"],
+    "synonyms_tr": [
+      "sodyum nitrit",
+      "nitrit",
+      "e250",
+      "e 250",
+      "koruyucu e250"
+    ],
     "functional_class": "Preservative",
     "severity": 9.0,
     "tier": 1,
@@ -19,7 +25,11 @@
     "code": "E249",
     "name_tr": "Potasyum Nitrit",
     "name_en": "Potassium Nitrite",
-    "synonyms_tr": ["potasyum nitrit", "e249", "e 249"],
+    "synonyms_tr": [
+      "potasyum nitrit",
+      "e249",
+      "e 249"
+    ],
     "functional_class": "Preservative",
     "severity": 9.0,
     "tier": 1,
@@ -35,7 +45,12 @@
     "code": "E251",
     "name_tr": "Sodyum Nitrat",
     "name_en": "Sodium Nitrate",
-    "synonyms_tr": ["sodyum nitrat", "nitrat", "e251", "e 251"],
+    "synonyms_tr": [
+      "sodyum nitrat",
+      "nitrat",
+      "e251",
+      "e 251"
+    ],
     "functional_class": "Preservative",
     "severity": 7.5,
     "tier": 1,
@@ -51,7 +66,12 @@
     "code": "E171",
     "name_tr": "Titanyum Dioksit",
     "name_en": "Titanium Dioxide",
-    "synonyms_tr": ["titanyum dioksit", "titanium dioxide", "e171", "e 171"],
+    "synonyms_tr": [
+      "titanyum dioksit",
+      "titanium dioxide",
+      "e171",
+      "e 171"
+    ],
     "functional_class": "Colorant",
     "severity": 9.5,
     "tier": 1,
@@ -67,7 +87,12 @@
     "code": "E102",
     "name_tr": "Tartrazin",
     "name_en": "Tartrazine",
-    "synonyms_tr": ["tartrazin", "tartrazine", "e102", "e 102"],
+    "synonyms_tr": [
+      "tartrazin",
+      "tartrazine",
+      "e102",
+      "e 102"
+    ],
     "functional_class": "Colorant",
     "severity": 7.5,
     "tier": 1,
@@ -83,7 +108,13 @@
     "code": "E110",
     "name_tr": "Sunset Yellow FCF (Gün Batımı Sarısı)",
     "name_en": "Sunset Yellow FCF",
-    "synonyms_tr": ["sunset yellow", "gün batımı sarısı", "gun batimi sarisi", "e110", "e 110"],
+    "synonyms_tr": [
+      "sunset yellow",
+      "gün batımı sarısı",
+      "gun batimi sarisi",
+      "e110",
+      "e 110"
+    ],
     "functional_class": "Colorant",
     "severity": 7.5,
     "tier": 1,
@@ -99,7 +130,12 @@
     "code": "E129",
     "name_tr": "Allura Red AC",
     "name_en": "Allura Red AC",
-    "synonyms_tr": ["allura red", "allura kırmızısı", "e129", "e 129"],
+    "synonyms_tr": [
+      "allura red",
+      "allura kırmızısı",
+      "e129",
+      "e 129"
+    ],
     "functional_class": "Colorant",
     "severity": 7.5,
     "tier": 2,
@@ -115,7 +151,13 @@
     "code": "E150d",
     "name_tr": "Amonyak Sülfit Karamel",
     "name_en": "Sulfite Ammonia Caramel",
-    "synonyms_tr": ["amonyak sülfit karamel", "amonyak sulfit karamel", "karamel e150d", "e150d", "e 150d"],
+    "synonyms_tr": [
+      "amonyak sülfit karamel",
+      "amonyak sulfit karamel",
+      "karamel e150d",
+      "e150d",
+      "e 150d"
+    ],
     "functional_class": "Colorant",
     "severity": 6.5,
     "tier": 2,
@@ -131,7 +173,12 @@
     "code": "E211",
     "name_tr": "Sodyum Benzoat",
     "name_en": "Sodium Benzoate",
-    "synonyms_tr": ["sodyum benzoat", "sodium benzoate", "e211", "e 211"],
+    "synonyms_tr": [
+      "sodyum benzoat",
+      "sodium benzoate",
+      "e211",
+      "e 211"
+    ],
     "functional_class": "Preservative",
     "severity": 7.0,
     "tier": 1,
@@ -147,7 +194,12 @@
     "code": "E202",
     "name_tr": "Potasyum Sorbat",
     "name_en": "Potassium Sorbate",
-    "synonyms_tr": ["potasyum sorbat", "potassium sorbate", "e202", "e 202"],
+    "synonyms_tr": [
+      "potasyum sorbat",
+      "potassium sorbate",
+      "e202",
+      "e 202"
+    ],
     "functional_class": "Preservative",
     "severity": 3.5,
     "tier": 1,
@@ -163,7 +215,17 @@
     "code": "E220",
     "name_tr": "Kükürt Dioksit / Sülfit",
     "name_en": "Sulfur Dioxide",
-    "synonyms_tr": ["kükürt dioksit", "kukurt dioksit", "sülfit", "sulfit", "sodyum metabisülfit", "e220", "e223", "e 220", "e 223"],
+    "synonyms_tr": [
+      "kükürt dioksit",
+      "kukurt dioksit",
+      "sülfit",
+      "sulfit",
+      "sodyum metabisülfit",
+      "e220",
+      "e223",
+      "e 220",
+      "e 223"
+    ],
     "functional_class": "Preservative",
     "severity": 6.5,
     "tier": 1,
@@ -179,7 +241,12 @@
     "code": "E320",
     "name_tr": "Bütillenmiş Hidroksianisol (BHA)",
     "name_en": "Butylated Hydroxyanisole (BHA)",
-    "synonyms_tr": ["bha", "bütillenmiş hidroksianisol", "e320", "e 320"],
+    "synonyms_tr": [
+      "bha",
+      "bütillenmiş hidroksianisol",
+      "e320",
+      "e 320"
+    ],
     "functional_class": "Antioxidant",
     "severity": 8.0,
     "tier": 2,
@@ -195,7 +262,12 @@
     "code": "E338",
     "name_tr": "Fosforik Asit",
     "name_en": "Phosphoric Acid",
-    "synonyms_tr": ["fosforik asit", "phosphoric acid", "e338", "e 338"],
+    "synonyms_tr": [
+      "fosforik asit",
+      "phosphoric acid",
+      "e338",
+      "e 338"
+    ],
     "functional_class": "Acidity Regulator",
     "severity": 5.5,
     "tier": 1,
@@ -211,7 +283,17 @@
     "code": "E450",
     "name_tr": "Difosfatlar / Sodyum Pirofosfat",
     "name_en": "Diphosphates",
-    "synonyms_tr": ["difosfat", "sodyum asit pirofosfat", "pirofosfat", "polifosfat", "e450", "e451", "e452", "e 450", "e 452"],
+    "synonyms_tr": [
+      "difosfat",
+      "sodyum asit pirofosfat",
+      "pirofosfat",
+      "polifosfat",
+      "e450",
+      "e451",
+      "e452",
+      "e 450",
+      "e 452"
+    ],
     "functional_class": "Stabilizer",
     "severity": 5.5,
     "tier": 1,
@@ -227,7 +309,12 @@
     "code": "E433",
     "name_tr": "Polisorbat 80",
     "name_en": "Polysorbate 80",
-    "synonyms_tr": ["polisorbat 80", "polysorbate 80", "e433", "e 433"],
+    "synonyms_tr": [
+      "polisorbat 80",
+      "polysorbate 80",
+      "e433",
+      "e 433"
+    ],
     "functional_class": "Emulsifier",
     "severity": 6.5,
     "tier": 2,
@@ -243,7 +330,13 @@
     "code": "E466",
     "name_tr": "Karboksimetil Selüloz (CMC)",
     "name_en": "Carboxymethylcellulose",
-    "synonyms_tr": ["karboksimetil selüloz", "karboksimetil seluloz", "sodyum karboksimetil selüloz", "e466", "e 466"],
+    "synonyms_tr": [
+      "karboksimetil selüloz",
+      "karboksimetil seluloz",
+      "sodyum karboksimetil selüloz",
+      "e466",
+      "e 466"
+    ],
     "functional_class": "Emulsifier / Thickener",
     "severity": 5.5,
     "tier": 2,
@@ -259,7 +352,14 @@
     "code": "E471",
     "name_tr": "Yağ Asitlerinin Mono ve Digliseridleri",
     "name_en": "Mono- and Diglycerides of Fatty Acids",
-    "synonyms_tr": ["yağ asitlerinin mono ve digliseridleri", "mono ve digliserid", "e471", "e 471", "e472e", "e 472e"],
+    "synonyms_tr": [
+      "yağ asitlerinin mono ve digliseridleri",
+      "mono ve digliserid",
+      "e471",
+      "e 471",
+      "e472e",
+      "e 472e"
+    ],
     "functional_class": "Emulsifier",
     "severity": 4.5,
     "tier": 2,
@@ -275,7 +375,12 @@
     "code": "E407",
     "name_tr": "Karragenan",
     "name_en": "Carrageenan",
-    "synonyms_tr": ["karragenan", "carrageenan", "e407", "e 407"],
+    "synonyms_tr": [
+      "karragenan",
+      "carrageenan",
+      "e407",
+      "e 407"
+    ],
     "functional_class": "Thickener",
     "severity": 5.5,
     "tier": 3,
@@ -291,7 +396,14 @@
     "code": "E621",
     "name_tr": "Monosodyum Glutamat (MSG)",
     "name_en": "Monosodium Glutamate",
-    "synonyms_tr": ["monosodyum glutamat", "msg", "çin tuzu", "lezzet arttırıcı e621", "e621", "e 621"],
+    "synonyms_tr": [
+      "monosodyum glutamat",
+      "msg",
+      "çin tuzu",
+      "lezzet arttırıcı e621",
+      "e621",
+      "e 621"
+    ],
     "functional_class": "Flavor Enhancer",
     "severity": 6.0,
     "tier": 1,
@@ -307,7 +419,12 @@
     "code": "E951",
     "name_tr": "Aspartam",
     "name_en": "Aspartame",
-    "synonyms_tr": ["aspartam", "aspartame", "e951", "e 951"],
+    "synonyms_tr": [
+      "aspartam",
+      "aspartame",
+      "e951",
+      "e 951"
+    ],
     "functional_class": "Sweetener",
     "severity": 6.5,
     "tier": 1,
@@ -323,7 +440,13 @@
     "code": "E950",
     "name_tr": "Asesülfam K",
     "name_en": "Acesulfame K",
-    "synonyms_tr": ["asesülfam k", "asesulfam k", "acesulfame k", "e950", "e 950"],
+    "synonyms_tr": [
+      "asesülfam k",
+      "asesulfam k",
+      "acesulfame k",
+      "e950",
+      "e 950"
+    ],
     "functional_class": "Sweetener",
     "severity": 5.0,
     "tier": 2,
@@ -339,7 +462,12 @@
     "code": "E955",
     "name_tr": "Sukraloz",
     "name_en": "Sucralose",
-    "synonyms_tr": ["sukraloz", "sucralose", "e955", "e 955"],
+    "synonyms_tr": [
+      "sukraloz",
+      "sucralose",
+      "e955",
+      "e 955"
+    ],
     "functional_class": "Sweetener",
     "severity": 4.5,
     "tier": 3,
@@ -355,7 +483,14 @@
     "code": "E322",
     "name_tr": "Lesitin (Soya / Ayçiçek Lesitini)",
     "name_en": "Lecithins",
-    "synonyms_tr": ["lesitin", "soya lesitini", "ayçiçek lesitini", "aycicek lesitini", "e322", "e 322"],
+    "synonyms_tr": [
+      "lesitin",
+      "soya lesitini",
+      "ayçiçek lesitini",
+      "aycicek lesitini",
+      "e322",
+      "e 322"
+    ],
     "functional_class": "Emulsifier",
     "severity": 1.0,
     "tier": 1,
@@ -371,7 +506,12 @@
     "code": "E330",
     "name_tr": "Sitrik Asit",
     "name_en": "Citric Acid",
-    "synonyms_tr": ["sitrik asit", "citric acid", "e330", "e 330"],
+    "synonyms_tr": [
+      "sitrik asit",
+      "citric acid",
+      "e330",
+      "e 330"
+    ],
     "functional_class": "Acidity Regulator",
     "severity": 0.5,
     "tier": 1,
@@ -387,7 +527,13 @@
     "code": "E300",
     "name_tr": "Askorbik Asit (C Vitamini)",
     "name_en": "Ascorbic Acid",
-    "synonyms_tr": ["askorbik asit", "ascorbic acid", "c vitamini", "e300", "e 300"],
+    "synonyms_tr": [
+      "askorbik asit",
+      "ascorbic acid",
+      "c vitamini",
+      "e300",
+      "e 300"
+    ],
     "functional_class": "Antioxidant",
     "severity": 0.5,
     "tier": 1,
@@ -403,7 +549,14 @@
     "code": "E500",
     "name_tr": "Sodyum Karbonatlar (Kabartma Tozu)",
     "name_en": "Sodium Carbonates",
-    "synonyms_tr": ["sodyum karbonat", "sodyum bikarbonat", "kabartıcılar", "e500", "e503", "e 500"],
+    "synonyms_tr": [
+      "sodyum karbonat",
+      "sodyum bikarbonat",
+      "kabartıcılar",
+      "e500",
+      "e503",
+      "e 500"
+    ],
     "functional_class": "Raising Agent",
     "severity": 0.5,
     "tier": 1,
@@ -419,7 +572,12 @@
     "code": "E415",
     "name_tr": "Ksantan Gam",
     "name_en": "Xanthan Gum",
-    "synonyms_tr": ["ksantan gam", "xanthan gum", "e415", "e 415"],
+    "synonyms_tr": [
+      "ksantan gam",
+      "xanthan gum",
+      "e415",
+      "e 415"
+    ],
     "functional_class": "Thickener",
     "severity": 1.5,
     "tier": 1,
@@ -435,7 +593,12 @@
     "code": "E440",
     "name_tr": "Pektin",
     "name_en": "Pectin",
-    "synonyms_tr": ["pektin", "pectin", "e440", "e 440"],
+    "synonyms_tr": [
+      "pektin",
+      "pectin",
+      "e440",
+      "e 440"
+    ],
     "functional_class": "Gelling Agent",
     "severity": 0.5,
     "tier": 1,
@@ -446,5 +609,266 @@
     "rationale_en": "Natural soluble fiber derived from fruit cell walls; safe under EFSA/TGK.",
     "doi": "10.2903/j.efsa.2017.4866",
     "authority": "EFSA"
+  },
+  {
+    "code": "E968",
+    "name_tr": "Eritritol",
+    "name_en": "Erythritol",
+    "synonyms_tr": [
+      "eritritol",
+      "erythritol",
+      "e968",
+      "e 968"
+    ],
+    "functional_class": "Sweetener (Sugar Alcohol)",
+    "severity": 4.5,
+    "tier": 2,
+    "confidence_weight": 0.8,
+    "class_weight": 1.8,
+    "adi": "0.5 g/kg bw (EFSA 2023)",
+    "rationale_tr": "Şeker alkolü tatlandırıcı; yüksek dozlarda laksatif etki yapabilir ve güncel gözlemsel çalışmalarda kardiyovasküler tromboz ilişkisi araştırılmaktadır.",
+    "rationale_en": "Sugar alcohol sweetener; EFSA (2023) established ADI 0.5 g/kg bw due to laxative effect; observational studies examine platelet reactivity.",
+    "doi": "10.2903/j.efsa.2023.8430",
+    "authority": "EFSA"
+  },
+  {
+    "code": "E953",
+    "name_tr": "İzomalt",
+    "name_en": "Isomalt",
+    "synonyms_tr": [
+      "izomalt",
+      "isomalt",
+      "e953",
+      "e 953"
+    ],
+    "functional_class": "Sweetener (Polyol)",
+    "severity": 2.5,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.3,
+    "adi": "Not specified",
+    "rationale_tr": "Düşük glisemik poliol tatlandırıcı; %10 üzeri tüketimde laksatif etki uyarısı gerektirir.",
+    "rationale_en": "Polyol sweetener; generally safe with mandatory laxative warning above 10% concentration.",
+    "doi": "10.2903/j.efsa.2011.2076",
+    "authority": "EFSA / TGK"
+  },
+  {
+    "code": "E965",
+    "name_tr": "Maltitol",
+    "name_en": "Maltitol",
+    "synonyms_tr": [
+      "maltitol",
+      "maltitol şurubu",
+      "e965",
+      "e 965"
+    ],
+    "functional_class": "Sweetener (Polyol)",
+    "severity": 3.0,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.4,
+    "adi": "Not specified",
+    "rationale_tr": "Şeker alkolü tatlandırıcı; aşırı tüketimde gastrointestinal gaz ve laksatif etki oluşturabilir.",
+    "rationale_en": "Sugar alcohol sweetener; excessive intake may cause gastrointestinal discomfort and laxative effects.",
+    "doi": "10.2903/j.efsa.2011.2076",
+    "authority": "EFSA / TGK"
+  },
+  {
+    "code": "E420",
+    "name_tr": "Sorbitol",
+    "name_en": "Sorbitol",
+    "synonyms_tr": [
+      "sorbitol",
+      "sorbitol şurubu",
+      "e420",
+      "e 420"
+    ],
+    "functional_class": "Sweetener / Humectant",
+    "severity": 3.5,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.5,
+    "adi": "Not specified",
+    "rationale_tr": "Tatlandırıcı ve nem verici poliol; hassas bireylerde (IBS/FODMAP) şişkinlik ve laksatif etki yapabilir.",
+    "rationale_en": "Polyol sweetener/humectant; may trigger bloating and laxative effects in sensitive individuals.",
+    "doi": "10.2903/j.efsa.2011.2076",
+    "authority": "EFSA / TGK"
+  },
+  {
+    "code": "E967",
+    "name_tr": "Ksilitol",
+    "name_en": "Xylitol",
+    "synonyms_tr": [
+      "ksilitol",
+      "xylitol",
+      "e967",
+      "e 967"
+    ],
+    "functional_class": "Sweetener (Polyol)",
+    "severity": 3.0,
+    "tier": 2,
+    "confidence_weight": 0.8,
+    "class_weight": 1.5,
+    "adi": "Not specified",
+    "rationale_tr": "Diş dostu şeker alkolü; yüksek tüketimde laksatif etki yapabilir ve yakın tarihli gözlemsel çalışmalarda metabolik etkileri incelenmektedir.",
+    "rationale_en": "Sugar alcohol sweetener; high intake causes laxative effects and recent observational studies examine cardiovascular markers.",
+    "doi": "10.1093/eurheartj/ehae244",
+    "authority": "Eur Heart J / EFSA"
+  },
+  {
+    "code": "E1200",
+    "name_tr": "Polidekstroz",
+    "name_en": "Polydextrose",
+    "synonyms_tr": [
+      "polidekstroz",
+      "polydextrose",
+      "e1200",
+      "e 1200"
+    ],
+    "functional_class": "Bulking Agent / Stabilizer",
+    "severity": 1.5,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.1,
+    "adi": "Not specified (safe)",
+    "rationale_tr": "Çözünür lif benzeri hacim artırıcı ve stabilizör; EFSA tarafından genel nüfus için güvenli değerlendirilmiştir.",
+    "rationale_en": "Soluble-fiber bulking agent and stabilizer; EFSA concluded no safety concern at reported uses.",
+    "doi": "10.2903/j.efsa.2021.6363",
+    "authority": "EFSA"
+  },
+  {
+    "code": "E551",
+    "name_tr": "Silikon Dioksit (Silika)",
+    "name_en": "Silicon Dioxide (Silica)",
+    "synonyms_tr": [
+      "silikon dioksit",
+      "silika",
+      "silica",
+      "e551",
+      "e 551"
+    ],
+    "functional_class": "Anti-caking Agent",
+    "severity": 5.0,
+    "tier": 2,
+    "confidence_weight": 0.8,
+    "class_weight": 1.9,
+    "adi": "Under nanoparticle re-evaluation",
+    "rationale_tr": "Topaklanmayı önleyici; EFSA (2018/2024) nanopartikül boyut dağılımı ve bağırsak emilimi açısından ek karakterizasyon verisi talep etmiştir.",
+    "rationale_en": "Anti-caking agent; EFSA highlighted nanoparticle size-distribution characterization needs.",
+    "doi": "10.2903/j.efsa.2018.5088",
+    "authority": "EFSA"
+  },
+  {
+    "code": "E140",
+    "name_tr": "Klorofil",
+    "name_en": "Chlorophylls",
+    "synonyms_tr": [
+      "klorofil",
+      "chlorophyll",
+      "chlorophyl",
+      "e140",
+      "e 140"
+    ],
+    "functional_class": "Colorant",
+    "severity": 0.5,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.0,
+    "adi": "Not specified (benign)",
+    "rationale_tr": "Bitkisel kaynaklı doğal yeşil pigment; güvenli renklendiricidir.",
+    "rationale_en": "Natural plant-derived green pigment; safe colorant under EFSA/TGK.",
+    "doi": "10.2903/j.efsa.2015.4089",
+    "authority": "EFSA"
+  },
+  {
+    "code": "E306",
+    "name_tr": "Tokoferolce Zengin Ekstrakt (E Vitamini)",
+    "name_en": "Tocopherol-rich Extract (Vitamin E)",
+    "synonyms_tr": [
+      "tokoferol",
+      "e vitamini",
+      "vitamin e",
+      "e306",
+      "e307",
+      "e308",
+      "e309",
+      "e 306"
+    ],
+    "functional_class": "Antioxidant",
+    "severity": 0.5,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.0,
+    "adi": "Not specified (benign)",
+    "rationale_tr": "Doğal E vitamini antioksidanı; yağ oksidasyonunu önler ve güvenlidir.",
+    "rationale_en": "Natural Vitamin E antioxidant; prevents lipid oxidation and is safe for general consumption.",
+    "doi": "10.2903/j.efsa.2015.4247",
+    "authority": "EFSA"
+  },
+  {
+    "code": "E101",
+    "name_tr": "Riboflavin (B2 Vitamini)",
+    "name_en": "Riboflavin (Vitamin B2)",
+    "synonyms_tr": [
+      "riboflavin",
+      "b2 vitamini",
+      "vitamin b2",
+      "e101",
+      "e 101"
+    ],
+    "functional_class": "Colorant / Vitamin",
+    "severity": 0.5,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.0,
+    "adi": "Not specified (benign)",
+    "rationale_tr": "Doğal B2 vitamini kaynaklı sarı renklendirici; genel tüketimde güvenlidir.",
+    "rationale_en": "Natural Vitamin B2 yellow colorant; safe under EFSA and TGK.",
+    "doi": "10.2903/j.efsa.2013.3449",
+    "authority": "EFSA"
+  },
+  {
+    "code": "E160a",
+    "name_tr": "Beta-Karoten",
+    "name_en": "Beta-Carotene",
+    "synonyms_tr": [
+      "beta karoten",
+      "beta-karoten",
+      "karoten",
+      "e160a",
+      "e 160a"
+    ],
+    "functional_class": "Colorant",
+    "severity": 1.0,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.0,
+    "adi": "Safe in food levels",
+    "rationale_tr": "Doğal A vitamini öncülü turuncu-sarı pigment; gıda düzeylerinde güvenlidir.",
+    "rationale_en": "Natural provitamin-A pigment; safe at food-additive levels per EFSA.",
+    "doi": "10.2903/j.efsa.2012.2593",
+    "authority": "EFSA"
+  },
+  {
+    "code": "E501",
+    "name_tr": "Potasyum Karbonatlar / Bikarbonat",
+    "name_en": "Potassium Carbonates / Bicarbonate",
+    "synonyms_tr": [
+      "potasyum karbonat",
+      "bikarbonat",
+      "bicarbonate",
+      "e501",
+      "e 501"
+    ],
+    "functional_class": "Acidity Regulator / Mineral",
+    "severity": 0.5,
+    "tier": 1,
+    "confidence_weight": 1.0,
+    "class_weight": 1.0,
+    "adi": "Not specified (benign)",
+    "rationale_tr": "Maden sularında ve gıdalarda bulunan güvenli mineral/asitlik düzenleyicidir.",
+    "rationale_en": "Benign mineral/acidity regulator commonly found in mineral waters.",
+    "doi": "10.2903/j.efsa.2018.5100",
+    "authority": "EFSA / TGK"
   }
 ]

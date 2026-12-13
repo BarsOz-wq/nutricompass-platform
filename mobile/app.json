@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "NutriCompass",
+    "slug": "nutricompass",
+    "version": "1.0.1",
+    "newArchEnabled": false,
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#17365D"
+    },
+    "android": {
+      "package": "com.team12.nutricompass",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#17365D"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "NutriCompass needs camera access to scan EAN-13/EAN-8 barcodes and Turkish food ingredient labels."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "NutriCompass allows selecting a food ingredient label photo for OCR risk analysis."
+        }
+      ],
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "37756e0b-750c-4c21-ba07-e045f1780363"
+      }
+    }
+  }
+}
