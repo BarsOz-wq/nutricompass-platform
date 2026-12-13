@@ -14,6 +14,7 @@ import {
   Platform,
   StatusBar as RNStatusBar,
   Animated,
+  Image,
 } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { CameraView, useCameraPermissions } from 'expo-camera';
@@ -307,10 +308,11 @@ export default function App() {
         <StatusBar style="light" />
         {/* Top Bar with Theme Toggle & Settings */}
         <View style={[styles.header, { backgroundColor: T.headerBg, paddingTop: ANDROID_TOP_PAD + 12 }]}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <View style={styles.logoDot}>
-              <Text style={{ fontSize: 15 }}>🧭</Text>
-            </View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            <Image
+              source={require('./assets/icon.png')}
+              style={{ width: 36, height: 36, borderRadius: 10 }}
+            />
             <View>
               <Text style={styles.headerTitle}>NutriCompass</Text>
               <Text style={styles.headerSub}>Group-12 · Evidence-Graded Food AI</Text>
