@@ -2,7 +2,7 @@
   "expo": {
     "name": "NutriCompass",
     "slug": "nutricompass",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "newArchEnabled": false,
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -14,7 +14,7 @@
     },
     "android": {
       "package": "com.team12.nutricompass",
-      "versionCode": 2,
+      "versionCode": 3,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0F172A"
@@ -22,7 +22,6 @@
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.INTERNET",
-        "android.permission.CAMERA",
         "android.permission.RECORD_AUDIO"
       ]
     },

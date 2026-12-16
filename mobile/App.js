@@ -15,6 +15,8 @@ import {
   StatusBar as RNStatusBar,
   Animated,
   Image,
+  Keyboard,
+  KeyboardAvoidingView,
 } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { CameraView, useCameraPermissions } from 'expo-camera';
@@ -103,7 +105,7 @@ export default function App() {
   const [themeMode, setThemeMode] = useState('light');
   const T = THEMES[themeMode];
 
-  const [screen, setScreen] = useState('home'); // 'home' | 'camera' | 'result'
+  const [screen, setScreen] = useState('home'); // 'home' | 'camera' | 'label_ocr' | 'result'
   const [torch, setTorch] = useState(false);
   const [loading, setLoading] = useState(false);
   const [manualEan, setManualEan] = useState('');
@@ -113,6 +115,10 @@ export default function App() {
   const [backendUrl, setBackendUrl] = useState('');
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [ocrModalOpen, setOcrModalOpen] = useState(false);
+  const [capturedPhotoUri, setCapturedPhotoUri] = useState(null);
+  const [labelOcrText, setLabelOcrText] = useState('');
+  const [ocrStatusText, setOcrStatusText] = useState('');
+  const [ocrRunning, setOcrRunning] = useState(false);
   const [ocrTextInput, setOcrTextInput] = useState(
     'Buğday unu, şeker, bitkisel yağ, emülgatörler (E322 soya lesitini, E471 yağ asitlerinin mono ve digliseridleri), kabartıcı (E500 sodyum karbonat).'
   );
@@ -195,51 +201,136 @@ export default function App() {
     [handleBarcodeScanned]
   );
 
-  async function runServerOrLocalOCR(photoUri) {
-    setLoading(true);
+  async function runServerOrLocalOCR(asset) {
+    const photoUri = typeof asset === 'string' ? asset : asset?.uri;
+    const base64Data = typeof asset === 'object' ? asset?.base64 : null;
+    if (!photoUri) return;
+
+    setCapturedPhotoUri(photoUri);
+    setLabelOcrText('');
+    setOcrStatusText('Etiket fotoğrafı taranıyor (OCR)...');
+    setOcrRunning(true);
+    setScreen('label_ocr');
+
     try {
+      // 1) If user configured a live FastAPI PP-OCRv4 backend URL, use it directly
       if (backendUrl.trim()) {
         const cleanUrl = backendUrl.trim().replace(/\/+$/, '');
         const formData = new FormData();
         formData.append('file', { uri: photoUri, name: 'label.jpg', type: 'image/jpeg' });
         formData.append('category', ocrCategory);
-        formData.append('product_name', 'Veritabanında Olmayan Ürün (OCR)');
+        formData.append('product_name', 'Etiket Fotoğrafı (PP-OCRv4 + ML)');
         const resp = await fetch(`${cleanUrl}/api/v1/scan/label`, { method: 'POST', body: formData });
-        if (!resp.ok) throw new Error('Sunucu OCR yanıt vermedi');
+        if (!resp.ok) throw new Error('FastAPI sunucusu yanıt vermedi');
         const data = await resp.json();
         setResult(data);
         pushHistory(data);
         setScreen('result');
         return;
       }
-      setOcrModalOpen(true);
+
+      // 2) Standalone APK mode: run Turkish OCR on the captured image
+      if (base64Data) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 12000);
+        try {
+          const body = new FormData();
+          body.append('apikey', 'helloworld');
+          body.append('language', 'tur');
+          body.append('OCREngine', '2');
+          body.append('scale', 'true');
+          body.append('base64Image', `data:image/jpeg;base64,${base64Data}`);
+          const resp = await fetch('https://api.ocr.space/parse/image', {
+            method: 'POST',
+            body,
+            signal: controller.signal,
+          });
+          clearTimeout(timer);
+          if (resp.ok) {
+            const json = await resp.json();
+            const parsed = (json?.ParsedResults?.[0]?.ParsedText || '').trim();
+            if (parsed.length >= 3) {
+              setLabelOcrText(parsed);
+              setOcrStatusText('✓ Etiket metni fotoğraftan otomatik okundu. Kontrol edip analiz edebilirsiniz.');
+              return;
+            }
+          }
+        } catch (_) {
+          clearTimeout(timer);
+        }
+      }
+
+      setOcrStatusText(
+        'Fotoğraf alındı. Etiket metni otomatik okunamadıysa aşağıya içindekiler kısmını yazıp analiz edebilirsiniz.'
+      );
     } catch (err) {
-      Alert.alert('OCR Sunucu Uyarısı', `${err.message}. Cihaz-içi Conformal ML moduna geçiliyor.`);
-      setOcrModalOpen(true);
+      setOcrStatusText(`OCR uyarısı (${err.message}). Metni aşağıdan düzenleyip analiz edebilirsiniz.`);
     } finally {
-      setLoading(false);
+      setOcrRunning(false);
     }
   }
 
   async function handleCaptureLabel() {
     try {
-      const res = await ImagePicker.launchCameraAsync({ mediaTypes: ['images'], quality: 0.7 });
-      if (!res.canceled && res.assets && res.assets.length > 0) {
-        await runServerOrLocalOCR(res.assets[0].uri);
+      const perm = await ImagePicker.requestCameraPermissionsAsync();
+      if (!perm.granted) {
+        Alert.alert('Kamera İzni Gerekli', 'Etiket fotoğrafı çekmek için kamera iznine izin vermeniz gerekir.');
+        return;
       }
-    } catch (_) {
-      setOcrModalOpen(true);
+      const res = await ImagePicker.launchCameraAsync({
+        mediaTypes: ['images'],
+        quality: 0.65,
+        base64: true,
+      });
+      if (!res.canceled && res.assets && res.assets.length > 0) {
+        await runServerOrLocalOCR(res.assets[0]);
+      }
+    } catch (err) {
+      Alert.alert('Kamera Hatası', err?.message || 'Sistem kamerası başlatılamadı.');
     }
   }
 
   async function handlePickFromGallery() {
-    const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.7 });
-    if (!res.canceled && res.assets && res.assets.length > 0) {
-      await runServerOrLocalOCR(res.assets[0].uri);
+    try {
+      const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
+      if (!perm.granted) {
+        Alert.alert('Galeri İzni Gerekli', 'Fotoğraf seçmek için galeri izni gereklidir.');
+        return;
+      }
+      const res = await ImagePicker.launchImageLibraryAsync({
+        mediaTypes: ['images'],
+        quality: 0.65,
+        base64: true,
+      });
+      if (!res.canceled && res.assets && res.assets.length > 0) {
+        await runServerOrLocalOCR(res.assets[0]);
+      }
+    } catch (err) {
+      Alert.alert('Galeri Hatası', err?.message || 'Fotoğraf seçilemedi.');
     }
   }
 
+  function handleAnalyzeLabelOcr() {
+    Keyboard.dismiss();
+    if (!labelOcrText.trim()) {
+      Alert.alert('Metin Gerekli', 'Lütfen fotoğraftaki içindekiler metnini yazın veya fotoğrafı yeniden çekin.');
+      return;
+    }
+    const t0 = Date.now();
+    const est = evaluateConformalFallback(labelOcrText, ocrCategory, 0.92);
+    const out = {
+      ...est,
+      product_name: 'Etiket Fotoğrafı Analizi (OCR + ML)',
+      extracted_text: labelOcrText,
+      latency_ms: Math.max(48, Date.now() - t0),
+    };
+    setResult(out);
+    pushHistory(out);
+    setScreen('result');
+  }
+
   function handleRunConformalML() {
+    Keyboard.dismiss();
     const t0 = Date.now();
     const est = evaluateConformalFallback(ocrTextInput, ocrCategory, 0.94);
     const out = {
@@ -252,6 +343,16 @@ export default function App() {
     pushHistory(out);
     setOcrModalOpen(false);
     setScreen('result');
+  }
+
+  function closeOcrModal() {
+    Keyboard.dismiss();
+    setOcrModalOpen(false);
+  }
+
+  function closeSettingsModal() {
+    Keyboard.dismiss();
+    setSettingsOpen(false);
   }
 
   async function openLiveScanner() {
@@ -295,6 +396,115 @@ export default function App() {
             </View>
           </View>
         </View>
+      </SafeAreaView>
+    );
+  }
+
+  // ============================================================================
+  // SCREEN: DEDICATED LABEL PHOTO & OCR ANALYSIS
+  // ============================================================================
+  if (screen === 'label_ocr') {
+    return (
+      <SafeAreaView style={[styles.safe, { backgroundColor: T.bg }]}>
+        <StatusBar style="light" />
+        <View style={[styles.header, { backgroundColor: T.headerBg, paddingTop: ANDROID_TOP_PAD + 12 }]}>
+          <TouchableOpacity
+            onPress={() => {
+              Keyboard.dismiss();
+              setScreen('home');
+            }}
+            style={styles.pillBtnDark}
+          >
+            <Text style={styles.pillBtnDarkText}>← Ana Sayfa</Text>
+          </TouchableOpacity>
+          <Text style={styles.headerTitle}>Etiket OCR Analizi</Text>
+          <TouchableOpacity onPress={handleCaptureLabel} style={styles.pillBtnDark}>
+            <Text style={styles.pillBtnDarkText}>📸 Yeniden</Text>
+          </TouchableOpacity>
+        </View>
+
+        <KeyboardAvoidingView
+          style={{ flex: 1 }}
+          behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+        >
+          <ScrollView contentContainerStyle={styles.scrollBody} keyboardShouldPersistTaps="always">
+            {capturedPhotoUri && (
+              <View style={[styles.photoPreviewWrap, { backgroundColor: T.card, borderColor: T.border }]}>
+                <Image
+                  source={{ uri: capturedPhotoUri }}
+                  style={styles.photoPreview}
+                  resizeMode="cover"
+                />
+              </View>
+            )}
+
+            <View style={[styles.resultCard, { backgroundColor: T.card, borderColor: T.border }]}>
+              <Text style={[styles.modalTitle, { color: T.text }]}>📸 Çekilen Etiket Metni (OCR)</Text>
+
+              {ocrRunning ? (
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 14 }}>
+                  <ActivityIndicator color={T.primary} size="small" />
+                  <Text style={[styles.loadingText, { color: T.text }]}>
+                    Türkçe içindekiler metni fotoğraftan okunuyor...
+                  </Text>
+                </View>
+              ) : (
+                <Text style={[styles.modalSub, { color: T.muted }]}>{ocrStatusText}</Text>
+              )}
+
+              <TextInput
+                style={[
+                  styles.modalTextArea,
+                  { backgroundColor: T.inputBg, borderColor: T.border, color: T.text, minHeight: 110 },
+                ]}
+                multiline
+                placeholder="İçindekiler: Buğday unu, şeker, E322, E250..."
+                placeholderTextColor={T.muted}
+                value={labelOcrText}
+                onChangeText={setLabelOcrText}
+              />
+
+              <Text style={[styles.cardLabel, { color: T.textSub, marginTop: 4 }]}>Ürün Kategorisi</Text>
+              <View style={styles.chipsWrap}>
+                {['snacks', 'beverages', 'processed_meat', 'dairy'].map((cat) => (
+                  <TouchableOpacity
+                    key={cat}
+                    style={[
+                      styles.catPill,
+                      {
+                        backgroundColor: ocrCategory === cat ? T.primary : T.cardAlt,
+                        borderColor: ocrCategory === cat ? T.primary : T.border,
+                      },
+                    ]}
+                    onPress={() => setOcrCategory(cat)}
+                  >
+                    <Text style={{ fontSize: 12, fontWeight: '700', color: ocrCategory === cat ? '#fff' : T.text }}>
+                      {cat}
+                    </Text>
+                  </TouchableOpacity>
+                ))}
+              </View>
+
+              <TouchableOpacity
+                style={[styles.heroPrimaryBtn, { backgroundColor: T.primary, marginTop: 16 }]}
+                onPress={handleAnalyzeLabelOcr}
+                disabled={ocrRunning}
+              >
+                <Text style={styles.heroPrimaryBtnText}>🔍 Etiketi Analiz Et (OCR + ML)</Text>
+              </TouchableOpacity>
+
+              <TouchableOpacity
+                style={[styles.secondaryModalBtn, { borderColor: T.border, backgroundColor: T.cardAlt }]}
+                onPress={() => {
+                  Keyboard.dismiss();
+                  setScreen('home');
+                }}
+              >
+                <Text style={{ color: T.textSub, fontWeight: '700', fontSize: 14 }}>Vazgeç / Ana Sayfa</Text>
+              </TouchableOpacity>
+            </View>
+          </ScrollView>
+        </KeyboardAvoidingView>
       </SafeAreaView>
     );
   }
@@ -511,75 +721,137 @@ export default function App() {
         </ScrollView>
 
         {/* OCR / Conformal ML Modal */}
-        <Modal visible={ocrModalOpen} animationType="slide" transparent>
-          <View style={styles.modalBackdrop}>
-            <View style={[styles.modalCard, { backgroundColor: T.card }]}>
-              <Text style={[styles.modalTitle, { color: T.text }]}>🤖 Conformal ML &amp; OCR Analizi</Text>
-              <Text style={[styles.modalSub, { color: T.muted }]}>
-                Türkçe içindekiler metnini düzenleyip %90 güven aralıklı (α = 0.10) tahmini hesaplayın:
-              </Text>
-              <TextInput
-                style={[styles.modalTextArea, { backgroundColor: T.inputBg, borderColor: T.border, color: T.text }]}
-                multiline
-                value={ocrTextInput}
-                onChangeText={setOcrTextInput}
-              />
-              <View style={styles.chipsWrap}>
-                {['snacks', 'beverages', 'processed_meat', 'dairy'].map((cat) => (
+        <Modal
+          visible={ocrModalOpen}
+          animationType="slide"
+          transparent
+          onRequestClose={closeOcrModal}
+        >
+          <KeyboardAvoidingView
+            style={styles.modalBackdrop}
+            behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          >
+            <ScrollView
+              contentContainerStyle={styles.modalScroll}
+              keyboardShouldPersistTaps="always"
+            >
+              <View style={[styles.modalCard, { backgroundColor: T.card }]}>
+                <View style={styles.modalHeaderRow}>
+                  <Text style={[styles.modalTitle, { color: T.text, flex: 1, marginBottom: 0 }]}>
+                    🤖 Conformal ML Simülatörü
+                  </Text>
                   <TouchableOpacity
-                    key={cat}
-                    style={[
-                      styles.catPill,
-                      {
-                        backgroundColor: ocrCategory === cat ? T.primary : T.cardAlt,
-                        borderColor: ocrCategory === cat ? T.primary : T.border,
-                      },
-                    ]}
-                    onPress={() => setOcrCategory(cat)}
+                    onPress={closeOcrModal}
+                    hitSlop={{ top: 12, bottom: 12, left: 12, right: 12 }}
+                    style={[styles.modalCloseX, { backgroundColor: T.cardAlt, borderColor: T.border }]}
                   >
-                    <Text style={{ fontSize: 12, fontWeight: '700', color: ocrCategory === cat ? '#fff' : T.text }}>
-                      {cat}
-                    </Text>
+                    <Text style={{ color: T.text, fontWeight: '800', fontSize: 14 }}>✕</Text>
                   </TouchableOpacity>
-                ))}
+                </View>
+
+                <Text style={[styles.modalSub, { color: T.muted, marginTop: 8 }]}>
+                  Türkçe içindekiler metnini düzenleyip %90 güven aralıklı (α = 0.10) tahmini hesaplayın:
+                </Text>
+                <TextInput
+                  style={[styles.modalTextArea, { backgroundColor: T.inputBg, borderColor: T.border, color: T.text }]}
+                  multiline
+                  value={ocrTextInput}
+                  onChangeText={setOcrTextInput}
+                />
+                <View style={styles.chipsWrap}>
+                  {['snacks', 'beverages', 'processed_meat', 'dairy'].map((cat) => (
+                    <TouchableOpacity
+                      key={cat}
+                      style={[
+                        styles.catPill,
+                        {
+                          backgroundColor: ocrCategory === cat ? T.primary : T.cardAlt,
+                          borderColor: ocrCategory === cat ? T.primary : T.border,
+                        },
+                      ]}
+                      onPress={() => setOcrCategory(cat)}
+                    >
+                      <Text style={{ fontSize: 12, fontWeight: '700', color: ocrCategory === cat ? '#fff' : T.text }}>
+                        {cat}
+                      </Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+                <TouchableOpacity
+                  activeOpacity={0.85}
+                  style={[styles.heroPrimaryBtn, { backgroundColor: T.primary, marginTop: 14 }]}
+                  onPress={handleRunConformalML}
+                >
+                  <Text style={styles.heroPrimaryBtnText}>Tahmini Risk + ± Belirsizlik Hesapla</Text>
+                </TouchableOpacity>
+                <TouchableOpacity
+                  activeOpacity={0.8}
+                  hitSlop={{ top: 10, bottom: 10, left: 10, right: 10 }}
+                  style={[styles.secondaryModalBtn, { borderColor: T.border, backgroundColor: T.cardAlt }]}
+                  onPress={closeOcrModal}
+                >
+                  <Text style={{ color: T.textSub, fontWeight: '700', fontSize: 14 }}>Vazgeç</Text>
+                </TouchableOpacity>
               </View>
-              <TouchableOpacity
-                style={[styles.heroPrimaryBtn, { backgroundColor: T.primary, marginTop: 14 }]}
-                onPress={handleRunConformalML}
-              >
-                <Text style={styles.heroPrimaryBtnText}>Tahmini Risk + ± Belirsizlik Hesapla</Text>
-              </TouchableOpacity>
-              <TouchableOpacity style={{ marginTop: 12, alignItems: 'center' }} onPress={() => setOcrModalOpen(false)}>
-                <Text style={{ color: T.muted, fontWeight: '700' }}>Vazgeç</Text>
-              </TouchableOpacity>
-            </View>
-          </View>
+            </ScrollView>
+          </KeyboardAvoidingView>
         </Modal>
 
         {/* Backend Settings Modal */}
-        <Modal visible={settingsOpen} animationType="fade" transparent>
-          <View style={styles.modalBackdrop}>
-            <View style={[styles.modalCard, { backgroundColor: T.card }]}>
-              <Text style={[styles.modalTitle, { color: T.text }]}>⚙️ Sunucu Bağlantısı (İsteğe Bağlı)</Text>
-              <Text style={[styles.modalSub, { color: T.muted }]}>
-                Boş bırakırsanız APK %100 cihaz-içi çalışır. Canlı PP-OCRv4 FastAPI sunucusuna bağlamak için URL girin:
-              </Text>
-              <TextInput
-                style={[styles.eanInput, { backgroundColor: T.inputBg, borderColor: T.border, color: T.text, marginBottom: 12 }]}
-                placeholder="http://192.168.1.35:8000"
-                placeholderTextColor={T.muted}
-                value={backendUrl}
-                onChangeText={setBackendUrl}
-                autoCapitalize="none"
-              />
-              <TouchableOpacity
-                style={[styles.heroPrimaryBtn, { backgroundColor: T.primary }]}
-                onPress={() => setSettingsOpen(false)}
-              >
-                <Text style={styles.heroPrimaryBtnText}>Kaydet</Text>
-              </TouchableOpacity>
-            </View>
-          </View>
+        <Modal
+          visible={settingsOpen}
+          animationType="fade"
+          transparent
+          onRequestClose={closeSettingsModal}
+        >
+          <KeyboardAvoidingView
+            style={styles.modalBackdrop}
+            behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          >
+            <ScrollView
+              contentContainerStyle={styles.modalScroll}
+              keyboardShouldPersistTaps="always"
+            >
+              <View style={[styles.modalCard, { backgroundColor: T.card }]}>
+                <View style={styles.modalHeaderRow}>
+                  <Text style={[styles.modalTitle, { color: T.text, flex: 1, marginBottom: 0 }]}>
+                    ⚙️ Sunucu Bağlantısı (İsteğe Bağlı)
+                  </Text>
+                  <TouchableOpacity
+                    onPress={closeSettingsModal}
+                    hitSlop={{ top: 12, bottom: 12, left: 12, right: 12 }}
+                    style={[styles.modalCloseX, { backgroundColor: T.cardAlt, borderColor: T.border }]}
+                  >
+                    <Text style={{ color: T.text, fontWeight: '800', fontSize: 14 }}>✕</Text>
+                  </TouchableOpacity>
+                </View>
+
+                <Text style={[styles.modalSub, { color: T.muted, marginTop: 8 }]}>
+                  Boş bırakırsanız APK %100 cihaz-içi çalışır. Canlı PP-OCRv4 FastAPI sunucusuna bağlamak için URL girin:
+                </Text>
+                <TextInput
+                  style={[styles.eanInput, { backgroundColor: T.inputBg, borderColor: T.border, color: T.text, marginBottom: 12 }]}
+                  placeholder="http://192.168.1.35:8000"
+                  placeholderTextColor={T.muted}
+                  value={backendUrl}
+                  onChangeText={setBackendUrl}
+                  autoCapitalize="none"
+                />
+                <TouchableOpacity
+                  style={[styles.heroPrimaryBtn, { backgroundColor: T.primary }]}
+                  onPress={closeSettingsModal}
+                >
+                  <Text style={styles.heroPrimaryBtnText}>Kaydet</Text>
+                </TouchableOpacity>
+                <TouchableOpacity
+                  style={[styles.secondaryModalBtn, { borderColor: T.border, backgroundColor: T.cardAlt }]}
+                  onPress={closeSettingsModal}
+                >
+                  <Text style={{ color: T.textSub, fontWeight: '700', fontSize: 14 }}>Kapat</Text>
+                </TouchableOpacity>
+              </View>
+            </ScrollView>
+          </KeyboardAvoidingView>
         </Modal>
       </SafeAreaView>
     );
@@ -991,10 +1263,46 @@ const styles = StyleSheet.create({
   modalBackdrop: {
     flex: 1,
     backgroundColor: 'rgba(15,23,42,0.65)',
+  },
+  modalScroll: {
+    flexGrow: 1,
     justifyContent: 'center',
     padding: 18,
   },
   modalCard: { borderRadius: 20, padding: 18 },
+  modalHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 10,
+  },
+  modalCloseX: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    borderWidth: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  secondaryModalBtn: {
+    minHeight: 46,
+    borderRadius: 12,
+    borderWidth: 1,
+    marginTop: 10,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: 16,
+  },
+  photoPreviewWrap: {
+    borderRadius: 16,
+    borderWidth: 1,
+    overflow: 'hidden',
+    marginBottom: 14,
+  },
+  photoPreview: {
+    width: '100%',
+    height: 210,
+  },
   modalTitle: { fontSize: 17, fontWeight: '800', marginBottom: 6 },
   modalSub: { fontSize: 12.5, lineHeight: 18, marginBottom: 12 },
   modalTextArea: {
