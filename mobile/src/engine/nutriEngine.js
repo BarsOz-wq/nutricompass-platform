@@ -7,6 +7,7 @@ export const DISCLAIMER_EN =
   'For informational purposes only; does not constitute medical advice, diagnosis, or an allergen-free guarantee.';
 
 const CAT_PRIORS = {
+  water: 0.0,
   snacks: 38.0,
   beverages: 34.0,
   dairy: 12.0,
@@ -180,6 +181,90 @@ function extractNutrimentEcodes(nutriments) {
   return Array.from(codes);
 }
 
+function isPlainWaterProduct(name = '', cats = '') {
+  const n = foldTurkish(name);
+  const c = String(cats || '').toLowerCase();
+  const hasWaterWord =
+    c.includes('water') ||
+    n.includes('kaynak suyu') ||
+    n.includes('maden suyu') ||
+    n.includes('icme suyu') ||
+    n.includes('mineralli su') ||
+    n.includes('dogal su') ||
+    /\bsu\b/.test(n);
+  const isFlavored =
+    n.includes('limon') ||
+    n.includes('elma') ||
+    n.includes('cilek') ||
+    n.includes('karpuz') ||
+    n.includes('visne') ||
+    n.includes('meyve') ||
+    n.includes('aroma') ||
+    n.includes('seker');
+  return hasWaterWord && !isFlavored;
+}
+
+export async function searchProductsByName(rawQuery) {
+  const q = foldTurkish(rawQuery);
+  if (!q || q.length < 2) return [];
+
+  const matches = [];
+  const seen = new Set();
+
+  // 1. Instant offline Turkish DB search
+  for (const [ean, p] of Object.entries(LOCAL_TR_DB)) {
+    const hay = foldTurkish(`${p.product_name} ${p.brand} ${p.category}`);
+    if (hay.includes(q)) {
+      seen.add(ean);
+      matches.push({
+        ean,
+        product_name: p.product_name,
+        brand: p.brand,
+        category: p.category,
+        source: 'Yerel TR DB',
+      });
+      if (matches.length >= 12) break;
+    }
+  }
+
+  // 2. If few local matches, also query live Open Food Facts TR search
+  if (matches.length < 6) {
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 5500);
+      const url = `https://world.openfoodfacts.org/cgi/search.pl?search_terms=${encodeURIComponent(
+        rawQuery.trim()
+      )}&search_simple=1&action=process&json=1&page_size=10&fields=code,product_name,product_name_tr,brands,categories_tags`;
+      const resp = await fetch(url, {
+        signal: controller.signal,
+        headers: { 'User-Agent': 'NutriCompass-Group12/1.1.3 (Android)' },
+      });
+      clearTimeout(timer);
+      if (resp.ok) {
+        const data = await resp.json();
+        for (const p of data.products || []) {
+          const ean = String(p.code || '').replace(/\D/g, '');
+          const name = (p.product_name_tr || p.product_name || '').trim();
+          if (ean.length < 8 || !name || seen.has(ean)) continue;
+          seen.add(ean);
+          matches.push({
+            ean,
+            product_name: name,
+            brand: (p.brands || 'Open Food Facts').trim(),
+            category: 'other',
+            source: 'Open Food Facts',
+          });
+          if (matches.length >= 12) break;
+        }
+      }
+    } catch (_) {
+      // Offline or OFF 503 -> return local matches cleanly
+    }
+  }
+
+  return matches;
+}
+
 export async function lookupBarcodeHybrid(rawEan) {
   const t0 = Date.now();
   const ean = String(rawEan || '').replace(/\D/g, '');
@@ -205,11 +290,11 @@ export async function lookupBarcodeHybrid(rawEan) {
     };
   }
 
-  // 2. Live Open Food Facts API lookup (World + TR + Dataset.pdf nutriments + additives_tags)
+  // 2. Live Open Food Facts API lookup (World v2 + TR v0 fallback + Dataset.pdf nutriments + additives_tags)
   const fields = 'product_name,product_name_tr,brands,ingredients_text,ingredients_text_tr,ingredients_text_en,additives_tags,categories_tags,nova_group,nutriments';
   const endpoints = [
     `https://world.openfoodfacts.org/api/v2/product/${ean}.json?fields=${fields}`,
-    `https://tr.openfoodfacts.org/api/v2/product/${ean}.json?fields=${fields}`,
+    `https://tr.openfoodfacts.org/api/v0/product/${ean}.json`,
   ];
 
   for (const url of endpoints) {
@@ -218,7 +303,7 @@ export async function lookupBarcodeHybrid(rawEan) {
       const timer = setTimeout(() => controller.abort(), 7000);
       const resp = await fetch(url, {
         signal: controller.signal,
-        headers: { 'User-Agent': 'NutriCompass-Group12/1.0.1 (Android)' },
+        headers: { 'User-Agent': 'NutriCompass-Group12/1.1.3 (Android)' },
       });
       clearTimeout(timer);
       if (!resp.ok) continue;
@@ -235,6 +320,24 @@ export async function lookupBarcodeHybrid(rawEan) {
         const combinedText = [rawIng, tagCodes.join(', '), nutrimentCodes.join(', ')]
           .filter(Boolean)
           .join(', ');
+        const cats = (p.categories_tags || []).join(' ').toLowerCase();
+
+        // Plain / mineral water -> confirmed 0.0 Low Risk even if ingredients_text is omitted
+        if (!combinedText.trim() && isPlainWaterProduct(name, cats)) {
+          const ev = evaluateDeterministic('Doğal kaynak suyu / maden suyu');
+          return {
+            status: 'confirmed',
+            status_tr: 'ONAYLI / CONFIRMED (Doğal Su)',
+            ean,
+            product_name: `${name}${brand && brand !== 'Bilinmeyen Marka' ? ` (${brand})` : ''}`,
+            brand,
+            category: 'water',
+            source: 'Open Food Facts Live API (Doğal Su)',
+            ingredients_text: 'Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).',
+            latency_ms: Date.now() - t0,
+            ...ev,
+          };
+        }
 
         if (combinedText.trim()) {
           const ev = evaluateDeterministic(combinedText);
@@ -253,7 +356,6 @@ export async function lookupBarcodeHybrid(rawEan) {
         }
 
         // Product exists in OFF (name/brand/nova found) but ingredients not entered yet -> Conformal ML Estimate!
-        const cats = (p.categories_tags || []).join(' ').toLowerCase();
         const inferredCat = cats.includes('meat') || cats.includes('sucuk') || cats.includes('sausage')
           ? 'processed_meat'
           : cats.includes('beverage') || cats.includes('soda') || cats.includes('drink')
@@ -276,6 +378,60 @@ export async function lookupBarcodeHybrid(rawEan) {
     } catch (_) {
       // Try next endpoint
     }
+  }
+
+  // 3. Fallback global retail barcode lookup (UPCitemdb) when OFF misses Turkish/global SKUs
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 5000);
+    const resp = await fetch(`https://api.upcitemdb.com/prod/trial/lookup?upc=${ean}`, {
+      signal: controller.signal,
+      headers: { Accept: 'application/json' },
+    });
+    clearTimeout(timer);
+    if (resp.ok) {
+      const upcData = await resp.json();
+      const item = upcData?.items?.[0];
+      if (item && item.title) {
+        const title = item.title;
+        const brand = item.brand || '';
+        const catStr = `${item.category || ''} ${title}`;
+        if (isPlainWaterProduct(title, catStr)) {
+          const ev = evaluateDeterministic('Doğal kaynak suyu');
+          return {
+            status: 'confirmed',
+            status_tr: 'ONAYLI / CONFIRMED (Doğal Su)',
+            ean,
+            product_name: title,
+            brand,
+            category: 'water',
+            source: 'Global EAN Registry (Doğal Su)',
+            ingredients_text: 'Doğal kaynak suyu / içme suyu (katkı maddesi içermez).',
+            latency_ms: Date.now() - t0,
+            ...ev,
+          };
+        }
+        const catLow = foldTurkish(catStr);
+        const inferredCat = catLow.includes('sucuk') || catLow.includes('salam') || catLow.includes('meat')
+          ? 'processed_meat'
+          : catLow.includes('sut') || catLow.includes('yogurt') || catLow.includes('peynir') || catLow.includes('dairy')
+          ? 'dairy'
+          : catLow.includes('cola') || catLow.includes('gazoz') || catLow.includes('icecek') || catLow.includes('beverage')
+          ? 'beverages'
+          : 'snacks';
+        const est = evaluateConformalFallback('', inferredCat, 0.78);
+        return {
+          ...est,
+          status_tr: 'TAHMİNİ / ESTIMATED (EAN Metadata + Conformal ML)',
+          ean,
+          product_name: brand && !title.toLowerCase().includes(brand.toLowerCase()) ? `${brand} ${title}` : title,
+          source: 'Global EAN Registry + Conformal ML',
+          latency_ms: Date.now() - t0,
+        };
+      }
+    }
+  } catch (_) {
+    // Ignore fallback network error
   }
 
   return {

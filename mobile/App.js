@@ -23,6 +23,7 @@ import { CameraView, useCameraPermissions } from 'expo-camera';
 import * as ImagePicker from 'expo-image-picker';
 import {
   lookupBarcodeHybrid,
+  searchProductsByName,
   evaluateConformalFallback,
   getDemoProducts,
   DISCLAIMER_TR,
@@ -109,6 +110,8 @@ export default function App() {
   const [torch, setTorch] = useState(false);
   const [loading, setLoading] = useState(false);
   const [manualEan, setManualEan] = useState('');
+  const [searchResults, setSearchResults] = useState([]);
+  const [searching, setSearching] = useState(false);
   const [result, setResult] = useState(null);
   const [history, setHistory] = useState([]);
   const [expandedCode, setExpandedCode] = useState(null);
@@ -343,6 +346,30 @@ export default function App() {
     pushHistory(out);
     setOcrModalOpen(false);
     setScreen('result');
+  }
+
+  async function handleSmartSearch() {
+    Keyboard.dismiss();
+    const raw = manualEan.trim();
+    if (!raw) return;
+    const digitsOnly = raw.replace(/\D/g, '');
+    // If user entered a barcode (8+ digits and mostly digits), do direct barcode lookup
+    if (digitsOnly.length >= 8 && digitsOnly.length >= raw.length - 2) {
+      setSearchResults([]);
+      await handleBarcodeScanned(digitsOnly);
+      return;
+    }
+    // Otherwise search by product name (Turkish offline DB + live OFF)
+    setSearching(true);
+    try {
+      const found = await searchProductsByName(raw);
+      setSearchResults(found);
+      if (found.length === 0) {
+        Alert.alert('Ürün Bulunamadı', `"${raw}" için eşleşen ürün bulunamadı. Barkod okutabilir veya Etiket Çek ile analiz edebilirsiniz.`);
+      }
+    } finally {
+      setSearching(false);
+    }
   }
 
   function closeOcrModal() {
@@ -613,25 +640,63 @@ export default function App() {
             </TouchableOpacity>
           </View>
 
-          {/* Modern Search / Manual Barcode Bar */}
+          {/* Modern Search / Manual Barcode OR Product Name Bar */}
           <View style={[styles.searchCard, { backgroundColor: T.card, borderColor: T.border }]}>
-            <Text style={[styles.cardLabel, { color: T.textSub }]}>Barkod Numarası ile Anında Sorgula</Text>
+            <Text style={[styles.cardLabel, { color: T.textSub }]}>Barkod veya Ürün Adı ile Ara (200+ Yerel TR + OFF)</Text>
             <View style={styles.eanRow}>
               <TextInput
                 style={[styles.eanInput, { backgroundColor: T.inputBg, borderColor: T.border, color: T.text }]}
-                placeholder="Örn: 8000500037560 veya 8690504012345"
+                placeholder="Örn: erikli su, beypazarı, 8690504012345"
                 placeholderTextColor={T.muted}
-                keyboardType="number-pad"
+                keyboardType="default"
+                returnKeyType="search"
+                onSubmitEditing={handleSmartSearch}
                 value={manualEan}
-                onChangeText={setManualEan}
+                onChangeText={(txt) => {
+                  setManualEan(txt);
+                  if (!txt.trim()) setSearchResults([]);
+                }}
               />
               <TouchableOpacity
                 style={[styles.eanGoBtn, { backgroundColor: T.primary }]}
-                onPress={() => handleBarcodeScanned(manualEan)}
+                onPress={handleSmartSearch}
               >
-                <Text style={styles.eanGoText}>Ara →</Text>
+                <Text style={styles.eanGoText}>{searching ? '...' : 'Ara →'}</Text>
               </TouchableOpacity>
             </View>
+
+            {searchResults.length > 0 && (
+              <View style={{ marginTop: 10 }}>
+                <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
+                  <Text style={{ fontSize: 11.5, fontWeight: '700', color: T.muted }}>
+                    Eşleşen Ürünler ({searchResults.length})
+                  </Text>
+                  <TouchableOpacity onPress={() => setSearchResults([])}>
+                    <Text style={{ fontSize: 11.5, fontWeight: '700', color: T.coral }}>Temizle</Text>
+                  </TouchableOpacity>
+                </View>
+                {searchResults.map((item) => (
+                  <TouchableOpacity
+                    key={item.ean}
+                    style={[styles.historyRow, { backgroundColor: T.cardAlt, borderColor: T.border, marginBottom: 6 }]}
+                    onPress={() => {
+                      setSearchResults([]);
+                      handleBarcodeScanned(item.ean);
+                    }}
+                  >
+                    <View style={{ flex: 1 }}>
+                      <Text style={[styles.historyTitle, { color: T.text }]} numberOfLines={1}>
+                        {item.product_name}
+                      </Text>
+                      <Text style={[styles.historySub, { color: T.muted }]} numberOfLines={1}>
+                        {item.brand} · {item.ean} · {item.source}
+                      </Text>
+                    </View>
+                    <Text style={{ color: T.primary, fontWeight: '800', fontSize: 13 }}>İncele →</Text>
+                  </TouchableOpacity>
+                ))}
+              </View>
+            )}
           </View>
 
           {/* Curated Turkish Market & Live OFF Demo Grid */}

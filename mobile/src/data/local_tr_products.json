@@ -68,5 +68,1363 @@
     "category": "snacks",
     "ingredients_tr": "Şeker, glukoz şurubu, renklendiriciler (E171 titanyum dioksit, E102 tartrazin, E110 sunset yellow, E129 allura red), koruyucu (E211 sodyum benzoat), emülgatör (E433 polisorbat 80).",
     "source": "Local Curated TR DB (Demo Bench SKU)"
+  },
+  "8691381000486": {
+    "product_name": "Beypazarı Doğal Maden Suyu",
+    "brand": "Beypazarı",
+    "category": "water",
+    "ingredients_tr": "Doğal maden suyu (Natural rich mineral water)",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692813005574": {
+    "product_name": "Kızılay sade maden suyu afyon",
+    "brand": "KIZILAY",
+    "category": "water",
+    "ingredients_tr": "Bicarbonate 2470 mg/l\nPhosphorus 0.9 mg/l\nSulfate 21.99 mg/l\nClorine 135.39 mg/l\nCalcium 49.58 mg/l\nMagnesium 16.57 mg/dl\nSodium 776.02 mg/l\nIron 19.24 pg/l\nPotassium 10.86 mg/l",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690793020068": {
+    "product_name": "erikli 0,5 su",
+    "brand": "Erikli",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692813005598": {
+    "product_name": "Maden Suyu",
+    "brand": "Kızılay",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691637030014": {
+    "product_name": "Doğal Mineralli Maden Suyu",
+    "brand": "Özkaynak",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su, karbondioksit.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8680014082111": {
+    "product_name": "Doğal Mineralli Su",
+    "brand": "Fuska",
+    "category": "water",
+    "ingredients_tr": "ska mineral water ANALIZ SONUC SUEL ANALYSIS Florür Bikarbonat Klorür ANYONLAR/ANIONS 95,16mg/ 6Amp Bicarbonate Fluoride Chloride Sulfat 5.2mg Sulfate KANYONLAR/CANIONS Kats Magnezyum Calcium Magnesium Potasyum Sodyum TE Potassium Sodium IronDouble Iron) Total Demir City mir) TE Toplam Mineral Madde 255.05mg/L Mineral Matter pH T.E.-Tespit edilememiştir/N.D.-Not Detected TEKNINE OLARAK OZOLA ZENES SODYUM DIYETINE UYGUN DÜSÜK MINERALLI SU 0,5Le க ISO 9001:2015 ISO22000:2018 CADENCE",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699015750035": {
+    "product_name": "Abant Doğal Kaynak Suyu",
+    "brand": "Abant",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699015750127": {
+    "product_name": "Doğal Kaynak Suyu",
+    "brand": "Abant",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691395001059": {
+    "product_name": "Doğal Maden Suyu",
+    "brand": "Kınık",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su, karbondioksit.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8684458000007": {
+    "product_name": "Sade Zengin Mineralli Doğal Maden Suyu",
+    "brand": "Avoya",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690525060478": {
+    "product_name": "PINAR SU 0.5 L.",
+    "brand": "Pınar",
+    "category": "water",
+    "ingredients_tr": "Su",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5449000005489": {
+    "product_name": "bonaqua qazsız",
+    "brand": "bonaqua",
+    "category": "water",
+    "ingredients_tr": "Состав: очищенная вода, хлорид магния, хлорид кальция.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699878420755": {
+    "product_name": "Doğal Mineralli Su",
+    "brand": "Buzdağı",
+    "category": "water",
+    "ingredients_tr": "Water\r\nSu\r\n\r\nAnyon ve katyonlar - Anions and cations:\r\n\r\nBikarbonat-Bicarbonate:48,6mg/l\r\nPotasyum-Potassium:&lt;0,5mg/l\r\nKlorür-Chloride:2.6mg/l\r\nFlorür-Fluoride:&lt;0,04mg/l\r\nDemir+2-Iron+2:&lt;0,01mg/l\r\nSülfat-Sulfate:37,2mg/l\r\nSodyum-Sodium:5,7mg/l\r\nKalsiyum-Calcium:17,3mg/l\r\nMagnezyum-Magnesium:,6,1mg/l\r\nPh-Ph:7,1\r\nToplam mineralizasyon : 118,05mg/l\r\nTotal mineralization : 118,05mg/l",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699916610285": {
+    "product_name": "Beysu  0.5L",
+    "brand": "Beysu",
+    "category": "water",
+    "ingredients_tr": "Amonyum Klorür lletkenlik : TE : 241 mg/L : 155 us/cm pH : 7,96 Alüminyum : TE Demir TE Mangan Oksitlenebilirlik Sülfat : T.E : 0,5 mg/LO2 : 1,67 mg/L Sodyum Bulanıklık : 6,51 mg/L : Uygun Koku Renk Tat : Uygun : Uygun Uygun :0 Koliform Bakteri 22°C'deki koloni sayımı: 0 *T.E.: Tespit Edilemedi",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697681460098": {
+    "product_name": "Natural Spring Water",
+    "brand": "Asya",
+    "category": "water",
+    "ingredients_tr": "Renk / Color: Normal, Koku / Odor: Normal, Tat / Taste: Normal, Bulanıklık / Turbidity: Normal, pH: 7.30, İletkenlik / Conductivity: 130 µS/cm, Alüminyum / Aluminum: 0 µg/L, Amonyum / Ammonium: 0 µg/L, Klorür / Chloride: 2.1 mg/L, Demir / Iron: 0 µg/L, Mangan / Manganese: 2.7 µg/L, Oksitlenebilirlik / Oxidizability: 0 mg/L, Sülfat / Sulfate: 3.1 mg/L, Sodyum / Sodium: 3.3 mg/L",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693202030061": {
+    "product_name": "Su 0,5 L",
+    "brand": "HMD.",
+    "category": "water",
+    "ingredients_tr": "Doğal Mineralli Su",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699015750417": {
+    "product_name": "Abant Doğal Kaynak Suyu 5 L",
+    "brand": "Abant",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697433680118": {
+    "product_name": "Bahçepınar Doğal Kaynak Suyu",
+    "brand": "Bahçepınar",
+    "category": "water",
+    "ingredients_tr": "Su",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693202030023": {
+    "product_name": "Su 0,5 L",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691058008579": {
+    "product_name": "Karadut&Frenk üzümü aromalı doğal zengin mineralli gazlı içecek",
+    "brand": "Sırma",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su, şeker (pancar şekeri), karbondioksit, asitlik düzenleyici (sitrik asit), renklendirici (antosiyaninler), doğal aroma verici, aroma verici (karadut, frenk üzümü), koruyucular (potasyum sorbat, sodyum benzoat), tatlandırıcılar (asesülfam K, Sukraloz).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "15000170": {
+    "product_name": "Uludağ prem. 400 ml",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690793020099": {
+    "product_name": "Erikli 1lt su",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692813006823": {
+    "product_name": "Şeftali Mango Aromalı Maden Suyu",
+    "brand": "Kızılay",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su %92, şeker, karbondioksit, asitliği düzenleyici (sitrik asit), doğal aroma vericiler, stabilizörler (ağaç reçinesinin gliserol esterleri), antioksidan (askorbik asit), renklendirici (beta karoten).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693593001749": {
+    "product_name": "Hayat su 0.5 lt",
+    "brand": "HAYAT",
+    "category": "water",
+    "ingredients_tr": "Su",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "54022539": {
+    "product_name": "Minera Doğal Maden Suyu",
+    "brand": "Damla Minera",
+    "category": "water",
+    "ingredients_tr": "Doğal zengin mineralli su.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691381000011": {
+    "product_name": "Beypazarı Sade Maden Suyu 200 ml",
+    "brand": "Beypazarı",
+    "category": "water",
+    "ingredients_tr": "Kalsiyum: 205,867 mg/l - Magnezyum: 124,588 mg/l - Potasyum: 26,005 mg/l - Demir: 0,008 mg/l - Sodyum: 138,181 mg/l - Sülfat: 176,11 mg/l - Florür: 0,64 mg/l - Silikat: 48,21 mg/l - Klorür: 21,94 mg/l - Bikarbonat: 1433,5 mg/l",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "4603934000755": {
+    "product_name": "saint spring",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "1500144801710": {
+    "product_name": "Uludağ 1 litre",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699878420779": {
+    "product_name": "Doğal Mineralli Su",
+    "brand": "Buzdağı",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "15000019": {
+    "product_name": "Uludağ cam şu 330 ml",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8684341638171": {
+    "product_name": "Doğal Kaynak Suyu",
+    "brand": "Güzelpınar",
+    "category": "water",
+    "ingredients_tr": "Alüminyum Sμg/L, Oksitlenebilirlik 1.6 mg/L, Amonyum 0, Sülfat 6.72 mg/L, Klorür 28.53 mg/L, Sodyum 19.41 mg/L, Renk Uygun, Tat Uygun, lletkenlik 190µS/cm, Bulanıklılık Uygun, pH 7, Cperfiringens 0, Demir 6µg/L, 22 C'de koloni sayısı 0, Mangan 1.3µg/L, Koliform bakteri 0, Koku Uygun, TOC -",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8680152813127": {
+    "product_name": "Elmacık mineralli su",
+    "brand": "Elmacık",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8698973121895": {
+    "product_name": "Natural Spring Water",
+    "brand": "Nazlı",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "86920421": {
+    "product_name": "Doğal Kaynak Suyu",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693593150010": {
+    "product_name": "Hayat Su 5 L",
+    "brand": "HAYAT",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691058005752": {
+    "product_name": "Doğal zengin mineralli maden suyu",
+    "brand": "Sırma",
+    "category": "water",
+    "ingredients_tr": "Doğal maden suyu",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690793020105": {
+    "product_name": "8690793020105",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112664997": {
+    "product_name": "Sprite",
+    "brand": "Sprite",
+    "category": "water",
+    "ingredients_tr": "Su, şeker (S) veya fruktoz-glukoz şurubu (F), karbondioksit, asitlik düzenleyiciler (sitrik asit, sodyum sitrat), tatlandırıcılar (asesülfam K, aspartam), koruyucu (sodyum benzoat), doğal limon aroma vericileri.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8680502360011": {
+    "product_name": "Su 0,5 L",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693593002180": {
+    "product_name": "Akmina Sade Maden Suyu 1 L",
+    "brand": "AKMİNA",
+    "category": "water",
+    "ingredients_tr": "ANYONLAR FLORÜR (F) 2,11 mg/L BİKARBONAT (HCO3) 1062 mg/L SİLİKAT (SiO2) 24,2 mg/L SULFAT (SO4) 24,77 mg/L KLORÜR (CI) 59,12 mg/L KATYONLAR KALSİYUM (Ca) 154 mg/L POTASYUM (K) 35 mg/L MAGNEZYUM (Mg) 57 mg/L DEMİR (Fe+2) &lt;0,02 mg/L SODYUM (Na) 164 mg/L DC",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681823386391": {
+    "product_name": "Su 1,5 L",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal su içerisinde sodyum, kalsiyum ve magnezyum bulunur.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697401260137": {
+    "product_name": "Doğal Mineralli Su",
+    "brand": "Javsu",
+    "category": "water",
+    "ingredients_tr": "Su",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690793010052": {
+    "product_name": "Erikli Su 500 Ml",
+    "brand": "Erikli",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690793010151": {
+    "product_name": "Erikli Su 1,5 L",
+    "brand": "Erikli",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697429330034": {
+    "product_name": "Su 5 L",
+    "brand": "CEYSU",
+    "category": "water",
+    "ingredients_tr": "8697429 330034 lno,7/1 konyaat/antalya 419 31 b0 419 26 85 e ozne ar store in dean, dry, cool and aiortes tur nk gida san ve tic, as, best batch and seriel t the republic af tun alya provincial diractorato of heath 23 07 2010 ciract ounigtt müdurüğünün 237 2010 tarb ve iss07 dernde aoldurmugr cn kullara trm,  pari vo sen tc,as, 179j us/m lletkenlik/canductivity 8,13 uygun/suitable uygun/suitable uygun/suitable amanyum/ammonium klarür / chlande mangan /manganese denir/iron renk/cator koku /odour hat/taste bulanklık /turbidny uygun/suitable &lt;7,01 p lifbus bdolop d sodyum/sodium suitat/sulphate aluminyum/aluminium 4,64 mg/l kalifom bakteri /coliform bacteria o cp ens tlcom/umiey d es nplam onpun n d atn 444 55 07 noo ceysudogalli 000020006 o",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "4760023500203": {
+    "product_name": "Sirab 0.3",
+    "brand": "SiRAB",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699916610308": {
+    "product_name": "Beysu 1.5LT",
+    "brand": "Beysu",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691381000721": {
+    "product_name": "Co’ala Lime ve Baharat Aromalı Zengin Mineralli Gazlı İçecek",
+    "brand": "Beypazarı",
+    "category": "water",
+    "ingredients_tr": "Doğal maden suyu, şeker, karbondioksit, renklendirici (karamel), asitlik düzenleyiciler (sitrik asit, fosforik asit), doğal aroma vericiler, koruyucular (sodyum benzoat, potasyum sorbat), kafein maks. 0,150 g/L.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "86949811": {
+    "product_name": "Maden Suyu",
+    "brand": "Uludağ",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8680097900067": {
+    "product_name": "Firatsu",
+    "brand": "Firatsu",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8684458000045": {
+    "product_name": "Meyveli Elma & Adaçayı Maden Suyu",
+    "brand": "Avoya",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su %94, pancar şekeri, elma suyu konsantresi, karbondioksit, asitlik düzenleyici (sitrik asit), doğal aroma vericiler, adaçayı ekstraktı %0,06, kivi ve ısırgan otu ekstraktı, karamelize şeker. Meyve oranı en az %4'tür.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690690178428": {
+    "product_name": "Aroma",
+    "brand": "Aroma",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697429331017": {
+    "product_name": "Ceysu",
+    "brand": "Ceysu",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699329130066": {
+    "product_name": "beyaz pınar 500 ml su",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691058141979": {
+    "product_name": "Sırma Doğal Kaynak Suyu",
+    "brand": "Sırma",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692813005055": {
+    "product_name": "Sparkling water",
+    "brand": "Kızılay",
+    "category": "water",
+    "ingredients_tr": "karbondioksit ile zenginleştirilmiş doğal mineralli su",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681349030228": {
+    "product_name": "Mango Ananas Aromalı Doğal Zengin Mineralli Gazlı İçecek",
+    "brand": "Avşar",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su, şeker, karbondioksit, asitlik düzenleyici (sitrik asit), stabilizörler (gam arabik, ağaç reçinesinin gliserol esterleri), doğal aroma verici ve aroma verici, antioksidan (askorbik asit), koruyucu (sodyum benzoat), renklendirici (beta karoten).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8695188000052": {
+    "product_name": "Kardelen",
+    "brand": "Kardelen",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690793601458": {
+    "product_name": "su",
+    "brand": "erikli",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693202221940": {
+    "product_name": "17 grubu",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681349030761": {
+    "product_name": "Yeşil elma aromalı doğal zengin mineralli gazlı içecek",
+    "brand": "Avşar",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su, şeker, karbondioksit, asitlik düzenleyici (sitrik asit), doğal aroma verici, koruyucular (potasyum sorbat, sodyum benzoat), konsantreler (elma suyu. limon suyu), renklendiriciler (aspir çiçeği ekstraktı, brilliant blue FCF).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691058008739": {
+    "product_name": "Sırma Portakal Çiçeği & Misket Limonu Limonlu Maden Suyu 250 ml",
+    "brand": "Sırma",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691058005813": {
+    "product_name": "Sırma +C Mango Ananas Aromalı Mineralli İçecek 200 ml",
+    "brand": "Sırma",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8684556266206": {
+    "product_name": "Doğal Maden Suyu",
+    "brand": "Kuzeyden",
+    "category": "water",
+    "ingredients_tr": "Bikarbonat, Florür, Sülfat, Klorür, Silikat, Kalsiyum, Magnezyum, Sodyum, Potasyum",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691058005929": {
+    "product_name": "Doğal zengin mineralli maden suyu",
+    "brand": "Sırma",
+    "category": "water",
+    "ingredients_tr": "Doğal maden suyu",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699421931028": {
+    "product_name": "Doğal Mineralli Su",
+    "brand": "Kızılay",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692813005956": {
+    "product_name": "Mandalina Aromalı Doğal Zengin Mineralli Gazlı İçecek",
+    "brand": "Kızılay",
+    "category": "water",
+    "ingredients_tr": "Doğal mineralli su %91, şeker, karbondioksit, asitlik düzenleyici (sitrik asit), C vitamini, stabilizörler (gam arabik, ağaç reçinesinin gliserol esterleri), antioksidan (askorbik asit), doğal mandalina-portakal aroma vericisi ve diğer doğal aroma vericiler, renklendiriciler (beta-apo-8-karotenal, beta-karoten).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691381000547": {
+    "product_name": "Limonlu Maden suyu",
+    "brand": "Beypazari",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8684415588043": {
+    "product_name": "Kardağ Su 0,5 L Doğal Kaynak Suyu",
+    "brand": "Kardağ",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8695077167408": {
+    "product_name": "Gazlı İçecek",
+    "brand": "Le'Gazoz",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8680998400345": {
+    "product_name": "Su 5 L",
+    "brand": "KAYIN",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "2000000028980": {
+    "product_name": "Hayat Su",
+    "brand": "Danone",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691058141948": {
+    "product_name": "Sirma kaynak suyu",
+    "brand": "Sirmagroup",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693593400498": {
+    "product_name": "Hayat Su 500 ml",
+    "brand": "Hayat",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697713550032": {
+    "product_name": "Pure Life",
+    "brand": "Nestlé",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693593310018": {
+    "product_name": "Akmina Sade Maden Suyu 1 L",
+    "brand": "AKMİNA",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5200105720109": {
+    "product_name": "νερά Κρήτης",
+    "brand": "νερά Κρήτης",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681823386056": {
+    "product_name": "Su 1,5 L",
+    "brand": "TR Market",
+    "category": "water",
+    "ingredients_tr": "Doğal su içerisinde sodyum, kalsiyum ve magnezyum bulunur.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697432370027": {
+    "product_name": "Akdağ Doğal Kaynak Suyu",
+    "brand": "Akdağ",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697713559981": {
+    "product_name": "Pure life",
+    "brand": "Nestlé",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697429330058": {
+    "product_name": "Ceysu",
+    "brand": "Dogal kaynak suyu",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693593400511": {
+    "product_name": "Hayat Su 1,5 L",
+    "brand": "HAYAT",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8680014080230": {
+    "product_name": "Fuska Su 500ml Doğal Kaynak Suyu",
+    "brand": "Fuska",
+    "category": "water",
+    "ingredients_tr": "Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112664492": {
+    "product_name": "coca-cola 1 L",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "su, şeker, karbondioksit, renklendirici (karamel), asitlik düzenleyici (fosforik asit), doğal aroma vericiler, kafein (98 mg/L).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112672039": {
+    "product_name": "Coca-Cola 1,5 l",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker, karbondioksit, renklendirici (karamel), asitlik düzenleyici (fosforik asit), doğal aroma vericiler, kafein (98 mg/l).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112664478": {
+    "product_name": "Coca-Cola 330mk",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "Icindekiler: Su, şeker, karbondioksit, renklendird (karamel), asitlik düzenleyici ffosforik asit), doğal aroma vericiler, kafein (maks. 0,150 g/1). Enerji ve Besin Ojeleri (100 ml için): Enerji: 180 kJ/42 kcal, Yağ: Og, Doymus 9. Tuz: 0.1 kutu için (330 ml): Enerji: 594 kJ/139 kcal Yağ:0 g, Doymuş yağ: 0 g, Karbonhidrat:35g, Sekerler:35 9, Protein: 0 g, Tuz: 0 g. 1 kutu için (330ml) %RA*: Ener %7, Yağ: %0, Doymuş yağ: %0, Karbonhidrat: % Şekerler: %39, Protein: %0, Tuz: %0. *Ortalama bi yetişkinin referans alım (RA) değeri (8400 kJ/2000 kcall",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692886310711": {
+    "product_name": "Altınkılıç Kefir 1 L",
+    "brand": "Altınkılıç",
+    "category": "beverages",
+    "ingredients_tr": "Pastörize inek *milk*, kefir mayası, kefir kültürü",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692971413075": {
+    "product_name": "İçim süt 1 litre yarım yağlı",
+    "brand": "İçim",
+    "category": "beverages",
+    "ingredients_tr": "Semi Skimmed UHT Milk",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690574114528": {
+    "product_name": "2.5 LİTRE PEPSİ",
+    "brand": "Pepsi",
+    "category": "beverages",
+    "ingredients_tr": "SU, ŞEKER, KARBONDİOKSİT, RENKLENDİRİCİ (AMONYUM SÜLFIT KARAMEL), ASİT (FOSFORIK ASIT), AROMA VERİCİLER (DOĞAL), TATLANDIRICILAR (ASESÜLFAM K, SUKRALOZ), KAFEIN (0,1 g/L)",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112664881": {
+    "product_name": "Coca-Cola Şekersiz",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "Su, karbondioksit, renklendirici (karamel), asitlik düzenleyiciler (fosforik asit, sodyum sitrat), tatlandırıcılar (sukraloz, asesülfam K), aroma vericiler, koruyucu (sodyum benzoat), kafein.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "90454752": {
+    "product_name": "Redbull",
+    "brand": "Red Bull",
+    "category": "beverages",
+    "ingredients_tr": "Caffeine content: 114 mgs/12 fluid ounces \nCarbonated water\nSugar\nGlucose \nCitric acid \nTaurine \nNatural and artificial flavors \nSodium bicarbonate \nMagnesium Carbonate\nColors \nCaffeine \nNiacinamide\nPyridoxine hcl\nCalcium pantothenic\nVitamin b12",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "1500144801659": {
+    "product_name": "ULUDAĞ LİMONATA 1L",
+    "brand": "Uludağ",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker, limon suyu konsantresi, stabilizörler (gam arabik, ağaç reçinesinin gliserol esterleri), doğal aroma verici, renklendirici (aspir çiçeği konsantresi), antioksidan (askorbik asit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504410911": {
+    "product_name": "İçim Rahat Laktozsuz Süt 1 L",
+    "brand": "İçim",
+    "category": "beverages",
+    "ingredients_tr": "*Yarım yağlı inek sütü*, laktaz enzimi.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112666076": {
+    "product_name": "Fuse Tea Şeftali Aromalı Soğuk Çay 1 L",
+    "brand": "Fuse Tea",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker (S)** veya fruktoz-glukoz şurubu (F)**, asitlik düzenleyiciler (sitrik asit, malik asit, sodyum sitrat), çay ekstraktı (%0,1), şeftali suyu konsantresi (meyve oranı en az % 0,1), hibiskus (bamya çiçeği) ekstraktı (%0,01), aroma vericiler, tatlandırıcı (steviol glikozitler), antioksidan (askorbik asit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690574114498": {
+    "product_name": "Pepsi Cola",
+    "brand": "Pepsi",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker veya fruktoz-glukoz şurubu, karbondioksit, renklendirici (amonyum sülfit karamel), asitlik düzenleyici (fosforik asit), kafein 0,1 g/L, doğal aroma vericiler.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "1500144801765": {
+    "product_name": "Şekersiz Limonata",
+    "brand": "Uludağ",
+    "category": "beverages",
+    "ingredients_tr": "Su, Limon suyu konsantresi, stabilizör (gam arabik, gliserol esterleri), spirulina, aspir çiçeği konsantresi, doğal aroma verici, tatlandırıcılar (aspartam, asesülfam K), antioksidan (askorbik asit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526793184": {
+    "product_name": "Nero",
+    "brand": "Eti",
+    "category": "beverages",
+    "ingredients_tr": "Buğday Unu (Gluten), Bitkisel Yağlar (Palm, Ayçiçek, Pamuk, Kanola), Şeker, Invert Şeker Şurubu, Yağı Azaltılmış Kakao Tozu 968, Tam Yağlı Süt Tozu, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat), Tuz, Aroma Verici, Krema %20 [Seker, Bitkisel Yağlar (Palm, Ayçiçek, Pamuk, Kanola), Nişasta, Yağsız Süt Tozu, Peynir Altı Suyu Tozu (Süt Ürünü), Emülgatör (Ayçiçek Lesitini), Aroma Verici",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "4000177407608": {
+    "product_name": "Capri-Sun Safari Fruits 200 ml",
+    "brand": "Capri-Sun",
+    "category": "beverages",
+    "ingredients_tr": "Su, konsantreden elde edilen meyve suyu %11 (portakal suyu %9,2, mandalina suyu %1,1, ananas suyu %0,6, limon suyu %0,1), şeker, asitlik düzenleyici (sitrik asit), antioksidan (askorbik asit), doğal aroma verici maddeler. Meyve suyu oranı en az %11.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690574114856": {
+    "product_name": "Lipton Şeftali Aromalı Soğuk Çay 2 L",
+    "brand": "Lipton",
+    "category": "beverages",
+    "ingredients_tr": "ŞEKERSİZ RENKLENDİRİCİsiz KORUYUCUSUZ Enerji ve Besin 100 ml için Öğeleri Enerji 5 kJ/1 kcal бел - Doymuş yağ Karbonhidrat \n-Şekerler Lif Protein Tuz 60 00000 66666 0,01 g 1 porsiyon (250ml) için (RA*) 12 kJ/3 kcal 60 0000 66661 0,04 g SEEEEEEE *Değerler ortalama bir yetişkinin Referans Alım düzeyini belirtir (8400kJ/2000 kcal). Bu ürün 8 porsiyon içerir. Lipton ve Lipton logosu, lisans altında info@pepsicoicecek.com.tr SOGUTUCU DESTEK HATTI: 0850 2229636 DANIŞMA HATTI: 0850 2814499 paket üzerine kodlanmıştır. Tavsiye Edilen Tüketim Tarihi (TETT) dakikası olarak kodlanmaktadır. Parti numarası; üretim tarihi, saat ve kull ardır. DS",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112664553": {
+    "product_name": "Coca-Cola",
+    "brand": "Coca-Cola Company, Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "Coca-Cola ORIJINAL TAT NE Coke Kola Kafein içerir Şeker ve tatlandırıcı içerir. Eyw 100 ml için 2,5 Le Enerji: 126 kJ/30 kcal 3 Yag Doymusya At Og 150 150 Og Og Mersin (MRS) Ortalama bir yetişkinin refera (8400 kJ/2000 kcal) dekiler Su, şeker, karbondioksit, renklendirici (karamel), asitlik düzenleyici Karbonhidrat (Instorik asit), doğal aroma vericiler, kafein (maks. 0,150 g/l), tatlandırıcı Şekerler: leme Kayıt Numaraları: Ankara (ANK) TR-06-K-011780, Bursa Prote STR-16-4-009424. Çorlu (CRL) TR-59-K-002244, Elazığ (ELZ) Tu 14-00234 mir (KMP) TR-35-K-015355. TR-33-K-008236, Isparta (ISP) TR-32-K-006165. Üretim yeri kısaltması üzerindedir ve parti numarası yerine geçer. Tavsiye edilen tüketim tarihi ne kodlanmıştır. Üretim tarihi ve saati kapaktadir/şişe üretilmiştir. Kuru ve serin yerde saklayınız. Gıda işletmecisi: Coca-Cola www.coca-colafabrikasi.com (TETT) kapaktadır/şişe üzerindedir. Alkolsüz İçecekler Tebliği'ne uygun Istanbul. The Coca-Cola Company'nin izni ile üretilmiştir. Menşei: Türkiye Icecek A.Ş. OSB Mah. Deniz Feneri Sk. No:4 34776 Dudullu Umraniye / coca-colaturkiye.com merakettim t 2024 THE COCA-COLA COMPANY Coca-Cola lletişim Merkezi 445 &quot;Promosyon 15.01.2024-02.01.2025 tarihleri arasında Coca-Cola Nesrubat Pazariana Da düzenlenmektedir. Promosyon detaylarına www.dahadaha.com internet sitesinden, pakel veya 0850 201 3040 numaralı ücretsiz telefon hatlarından ulaşabilirsiniz. 15 Ocak-30 Nisan 20 kadar, 1 Mayıs-2 Eylül 2024 tarihleri arasında kazanılan puanların 2 Fvlül 2024 saat 238 adel olarak kapak kodu kullanım sınırlamaları bulunmaktadır. Kullanıcının alimen Ocak 2025 saat 23:59'a kadar kullanılması gerekmektedir, aks halde Daha Puanlar bu mektedir. Promosyona 18 yaşından küçükler katılamaz. GEW",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8697448890045": {
+    "product_name": "Niğde Gazozu Gazoz",
+    "brand": "Niğde Gazozu",
+    "category": "beverages",
+    "ingredients_tr": "Su, Şeker (Pancar Şekeri), Karbondioksit, Asitlik düzenleyici (Sitrik Asit), Frambuaz Aroması, Koruyucu (Sodyum Benzoat).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8693354001094": {
+    "product_name": "Doğanay Acılı Şalgam Suyu 1 L",
+    "brand": "DOĞANAY",
+    "category": "beverages",
+    "ingredients_tr": "E211",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692886622517": {
+    "product_name": "Kefir",
+    "brand": "Altınkılıç",
+    "category": "beverages",
+    "ingredients_tr": "Pasteurized cow milk, yeast, kefir culture",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690565017555": {
+    "product_name": "Pınar Protein Kakaolu Süt",
+    "brand": "Pinar",
+    "category": "beverages",
+    "ingredients_tr": "Süt,protein (süt), kakao, E460, E452, E466, vanilya,vitamin B3, vitamin B6, vitamin B12,karnitin, laktaz.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690767160189": {
+    "product_name": "Ayran",
+    "brand": "Sütaş",
+    "category": "beverages",
+    "ingredients_tr": "Yogurt, water, salt.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690574114658": {
+    "product_name": "Pepsi 330.ml",
+    "brand": "Pepsi",
+    "category": "beverages",
+    "ingredients_tr": "KOLA AD ICINDEKİLER: SU, SEKER, KARBONDIOKSIT, RENKLENDİRİCİ (AMONYUM SÜLFİT KARAMEL), ASIT (FOSFORIK ASIT), AROMA VERİCİLER (DOĞAL), TATLANDIRICILAR (ASESULFAM K, SUKRÁLOZ), KAFEIN (0,1 g/L). GAZLI ALKOLSÜZ İÇECEK. LÜTFEN SOĞUK İÇİNİZ. SERİN YERDE MUHAFAZA EDİNİZ. PEPSICO NEW YORK MUSAADESIYLE FRUKO MESRUBAT SAN. LTD. ŞTİ TARAFINDAN ÜRETİLMİŞTİR. GIDA İŞLETMECİSİ: FRUKO MEŞRUBAT SANAYİ LTD. ŞTİ. TEKFEN TOWER BÜYÜKDERE AD. NO:209 A BLOK 34394 4. LEVENT/ISTANBUL İŞLETME YERİ AMBALAJ ÜZERİNE KODLANMIŞTIR. FRUKO MEŞRUBAT SAN. LTD. ŞTİ. İŞLETME KAYIT NUMARALARI RASIYLA ADANA (AD) TR-01-K-007781, IZMIR (IZ) TR-35-K-011194 VE ÇORLU (CR) TR-59-K-001811. PARTİ NUMARASI; ÜRETİM TARIHI, SAAT VE DAKİKASI OLARAK 50 281 44 99 SOĞUTUCU DESTEK HATTI: 0850 222 96 36 DLANMAKTADIR. ÜRETİM YERİ VE TAVSİYE EDİLEN TÜKETİM TARİHİ (TETT) PAKET ÜZERİNE İNKJET İLE KODLANMIŞTIR. TÜRKİYE'DE ÜRETİLMİŞTİR. DANIŞMA HATTI: 81147 1 kutu (330ml) için (RA) ENERJI VE BESİN ÖĞELERİ 100ml için ENERJİ 119kJ/28kcal 393kJ/92kcal (%5) ALU YAG Og DOVANO 0g KARBONHİDRAT 79 ŞEKERLER LIF Og PROTEIN 0g TUZ 0,019 Degerler ortalama bir yeti, Unin Og (%0) Og %0 23,2g (99) 23g%26 0g (0) 0g (60) 0.020) PEPS",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690767670053": {
+    "product_name": "Sütaş süt 1 litre yarım yağlı",
+    "brand": "Sütaş",
+    "category": "beverages",
+    "ingredients_tr": "uht",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112664980": {
+    "product_name": "Fanta 1lt",
+    "brand": "Fanta, Coca-Cola",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker (S)* veya fruktoz-glukoz şurubu (F)*, karbondioksit, portakal suyu konsantresi (meyve oranı en az %3), asitlik düzenleyiciler (sitrik asit, malik asit, sodyum sitrat), C vitamini, koruyucu (potasyum sorbat), aroma vericiler, tatlandırıcılar (sodyum siklamat, sakkarin), renklendirici (beta karoten), kıvam arttırıcı (keçi boynuzu gamı). *Kullanılan şeker veya fruktoz-glukoz şurubu paket üzerine kodlanmıştır.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681349030815": {
+    "product_name": "karadut&frenk üzümü soda",
+    "brand": "avşar",
+    "category": "beverages",
+    "ingredients_tr": "ICNDEKİLER: Doğal mineral seker, karbondioksit, asitlik düzenleyici (sitrik asit), aroma vericile renklendiriciler (antasiyaninler, brillant blue FCF), koruyucular (potasyum sa sodyum benzoat). Sicakta ic basıncı arttığından güneş görmeyen serin yerde muhafaza edini darbelerden koruyunuz Uretim tarihi, tavsiye edilen tüketim t ve parti no kapak üzerindedir",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690105014594": {
+    "product_name": "didi Şeftali Aromalı Soğuk Çay",
+    "brand": "çaykur",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker, asitlik düzenleyiciler (sitrik asit, trisodyum sitrat), siyah çay ekstraktı (% 0,24) aroma verici (şeftali). Pastörize edilerek steril koşullarda üretilmiştir. Gıda Adresi Cay isletmeleri",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "5000112665154": {
+    "product_name": "2.5 LİTRE FANTA",
+    "brand": "Fanta",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker (S) veya fruktoz-glukoz şurubu (F), karbondioksit, portakal suyu konsantresi (meyve oranı en az %3), asitlik düzenleyiciler (sitrik asit, malik asit, sodyum sitrat), C vitamini, koruyucu (potasyum sorbat), aroma vericiler, tatlandırıcılar (sodyum siklamat, sakkarin), renklendirici (beta karoten), kıvam arttırıcı (keçi boynuzu gamı).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691316520416": {
+    "product_name": "Eker Ayran 1,5 L",
+    "brand": "Eker",
+    "category": "beverages",
+    "ingredients_tr": "İçindekiler: Pastörize ve homojenize inek sütü, su, tuz ve ayran kültürü. Tuz (NaCl) oranı en fazla %0,8'dir. Contents: Pasteurized and homogenized cow milk, water, salt and ayran culture. Salt (NaCl) rate is maximum 0,8%. Milk protein rate is minimum 2.0 %.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690558013229": {
+    "product_name": "Karışık Meyve Nektarı",
+    "brand": "Dimes",
+    "category": "beverages",
+    "ingredients_tr": "Karışık meyve nektarı içerisinde su, meyve püresi,meyve püresi konsantreleri (elma, şeftali, havuç, kayısı), şeker (pancar şekeri kullanılmıştır), meyve suyu konsantreleri ( portakal, limon, üzüm, mandalina), asitlik düzenleyici (sitrik asit), aroma verici (portakal), vitaminler (C vitamini, A vitamini, E vitamini) bulunur.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8692886311619": {
+    "product_name": "Altınkılıç Kefirix Orman Meyveli 250 Ml",
+    "brand": "ALTINKILIÇ",
+    "category": "beverages",
+    "ingredients_tr": "Pastörize inek *milk*, kefir mayası, kefir kültürü, orman meyveli sos %15: (ahududu %3, böğürtlen %2,1, çilek %2, limon suyu konsantresi, şeker, kıvam arttırıcı: (pektinler))",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691316521208": {
+    "product_name": "Kefir",
+    "brand": "Eker",
+    "category": "beverages",
+    "ingredients_tr": "Pastörize ve homojenize inek sütü, kefir kültürü ve probiyotik mikroorganizma (bifidobacterium ve lactobacillus acidophilus).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "4000177408100": {
+    "product_name": "capri sun Mystic dragon",
+    "brand": "Capri-Sun",
+    "category": "beverages",
+    "ingredients_tr": "MD Băutură răcoritoare necarbonatată nealcoolică, cu suc de fructe. Continut de fructe: 10.1%. Nu contine indulcitori, coloranti artificiali şi conservanti. Ingrediente: apă zahăr, suc de mere concentrat, acidifiant: acid citric; suc de banane concentrat, aromă naturală, suc de fructul dragonului concentrat, antioxidant: acid ascorbic, suc de capsuni concentrat. Conţinut de fructe: 10,1% (9,4% mere, 0,5% banane, 0,1% căpşuni, 0,1% fructul dragonului).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690574114726": {
+    "product_name": "lipton",
+    "brand": "Lipton",
+    "category": "beverages",
+    "ingredients_tr": "Su, şeker, fruktoz, asitler (sitrik asit, malik asit), siyah çay ekstraktı (%0,14), şeftali suyu konsantresi (%0,1), asitlik düzenleyici (trisodyum sitrat), aroma vericiler (şeftali aroması), antioksidan (askorbik asit), tatlandırıcı (steviadan steviol glikozitler)",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504017301": {
+    "product_name": "Çubuk kraker 40 g",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Buğday unu, bitkisel yağ (palm), tuz (%3,5), emülgatörler (soya lesitini, yağ asitlerinin mono ve digliseritlerinin mono ve diasetil tartarik asit esterleri), asitlik düzenleyiciler (sodyum hidroksit), kabartıcılar (sodyum hidrojen karbonat, disodyum difosfat), tam yağlı süttozu. Eser miktarda yumurta, susam ve sert kabuklu meyveler içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504011521": {
+    "product_name": "Ülker Altınbaşak Tahıl Cipsi 50 G",
+    "brand": "Altınbaşak",
+    "category": "snacks",
+    "ingredients_tr": "*Buğday unu*, patates unu (%18), bitkisel yağ (palm), nişasta, yoğurt aromalı ve mevsim yeşillikli çeşni (%6) [*peynir altı suyu tozu*, şeker, tuz, sarımsak tozu (%8), soğan tozu (%8), aroma vericiler, asitlik düzenleyici (sitrik asit), ekşi maya, sade yağ (*süt*), bitkisel yağ (ayçiçek), dereotu (%1), maydanoz (%1).], *tam buğday unu* (%5,6), *buğday kepeği*, maltodekstrin, modifiye nişasta, *buğday gluteni*, polidekstroz, yulaf ezmesi (%1), arpa maltı ekstraktı, kabartıcılar (sodyum hidrojen karbonat, disodyum difosfat), tuz, şeker, invert şeker şurubu, asitlik düzenleyiciler (laktik asit, trikalsiyum fosfat), emülgatör (yağ asitlerinin mono ve digliseritlerinin mono ve diasetil tartarik asit esterleri), aroma vericiler, un işlem maddesi (sodyum metabisülfit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526095417": {
+    "product_name": "Eti Karam Gurme Bitter Çikolatalı Gofret 50 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kakaolu Krema %66,2 [Bitkisel Yağ (Palm, Ayçiçek, Pamuk), Şeker, Glukoz Şurubu, Yağsız *Süt Tozu*, Yağı Azaltılmış Kakao Tozu %8,6, Peynir Altı Suyu Tozu (*Süt Ürünü*), Kakao Kitlesi, Emülgatör (Ayçiçek Lesitini, Poligliserol Polirisinolat), Aroma Vericiler, Tuz], Bitter Çikolata %26,4 [Kakao Kitlesi, Şeker, Bitkisel Yağ (Palm), Tereyağı (*Süt Ürünü*), Yağı Azaltılmış Kakao Tozu, Kakao Yağı, Emülgatör (Ayçiçek Lesitini, Poligliserol Polirisinolat), Aroma Verici (Vanilin). Kakao Kuru Maddesi En Az %53'tür.], Gofret Yaprağı %7,4 [*Buğday Unu* (Gluten içerir), Patates Nişastası, Hindistan Cevizi Yağı, Emülgatör (Ayçiçek Lesitini), Kabartıcılar (Sodyum Hidrojen Karbonat, Amonyum Hidrojen Karbonat, Sodyum Asit Pirofosfat), Tuz].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690766009205": {
+    "product_name": "Çizi Peynirli Kraker",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Buğday unu, bitkisel yağ (pair), kabartıcılar (amonyum hidrojen karbonat, Nut sodyum hidrojen karbonat, disodyum difosfat), peyniraltı suyu tozu, tuz, invert şeker şurubu, şeker, aroma Ene vericiler (süt içerir), yağsız süttozu, peynir tozu (%0,2), un işlem maddesi (sodyum metabisülfit). Eser miktarda Yağ yumurta, soya, susam ve fındık içerebilir. EN Cheese Crackers, Ingredients: Wheat flour, vegetable fat (palm), raising agents (ammonium hydrogen carbonate, sodium hydrogen carbonate, disodium diphosphate), whey powder, salt, invert sugar syrup, sugar, flavourings (contain milk), skimmed milk powder, cheese powder (0,2%), flour treatment agent (sodium metabisulphite). May contain traces of egg, soy, sesame and hazelnuts Bir paket yaklaşık 5 porsiyondur./ One pack is about 5 portions. Tuz Se Lif Pro",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504135913": {
+    "product_name": "ülker çikolata",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, Buğday unu, bitkisel yağlar (palm, tam hidrojenize palm, palm çekirdeği) fındık püresi (%10), süt tozu, kakao yağı, nişasta, emülgatörler, aroma vericiler, kabartıcılar",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526063508": {
+    "product_name": "Eti Burçak Sütlü Çikolatalı Bisküvi 114 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Bisküvi %71 [*buğday unu*, tam buğday unu %24, bitkisel yağ (palm, ayçiçek, pamuk, kanola), şeker, invert şeker şurubu, yağsız *süt tozu*, kabartıcılar (amonyum hidrojen karbonat, sodyum hidrojen karbonat, sodyum asit pirofosfat), pastörize *yumurta*, malt ekstraktı (arpa ürünü), kepek, tuz, aroma vericiler, emülgatör (mono ve digliseritlerin diasetil tartarik asit esterleri), renklendirici (karamel)], sütlü çikolata %29 [şeker, tam yağlı *süt tozu*, kakao yağı, kakao kitlesi, tereyağı (*süt ürünü*), bitkisel yağ (palm), yağsız *süt tozu*, emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin), kakao kuru maddesi en az %27'dir].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690766086473": {
+    "product_name": "Rulokat Fındıklı Kremalı Rulo Gofret",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, bitkisel yağlar (palm), _buğday_ unu, _fındık_ püresi %4, tam yağlı _süt_ tozu, yağsız _süt_ tozu, peyniraltı suyu tozu (_süt_), albümin (_yumurta_), emülgatör (_soya_ lesitini), yağı azaltılmış kakao tozu, tuz, _buğday_ proteini, aroma vericiler. Eser miktarda _susam_ içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526028040": {
+    "product_name": "Eti Karam Bitter",
+    "brand": "Eti Karam",
+    "category": "snacks",
+    "ingredients_tr": "Kakao Kitlesi, Şeker, Yağı Azaltılmış Kakao Tozu, Kakao Yağı, Emülgatörler (Ayçiçek Lesitini, Poligliserol Polirisinoleat), Aroma Vericiler (Vanilin)",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504028536": {
+    "product_name": "Dido Sütlü Çikolatalı Gofret",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, tam yağlı _süt_ tozu, kakao kitlesi, kakao yağı, _buğday_ unu, _fındık_ püresi, bitkisel yağ (palm), emülgatör (_soya_ lesitini, poligliserol polirisinoleat), yağı azaltılmış kakao tozu, tuz, aroma vericiler, _yumurta_ akı tozu, mısır nişastası. Eser miktarda _sert kabuklu meyveler_ ve _yer fıstığı_ içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690787251010": {
+    "product_name": "Kavrulmuş Siyah Ay Çekirdeği",
+    "brand": "Tadım",
+    "category": "snacks",
+    "ingredients_tr": "Ay çekirdeği, tuz. Eser miktarda _Antep fıstığı_, _yer fıstığı_, _badem_, _ceviz_, _pikan cevizi_, _fındık_, _kaju fıstığı_ ve _buğday gluteni_ içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526083254": {
+    "product_name": "tutku bisküvi",
+    "brand": "ETİ",
+    "category": "snacks",
+    "ingredients_tr": "Buğday Unu (Gluten içerir), Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Şeker, Mısır Nişastası, Yağı Azaltılmış Kakao Tozu %1, Tuz, Kabartıcılar (Sodyum Asit Pirofosfat, Sodyum Hidrojen Karbonat), Aroma Vericiler, Krema %30 [Şeker, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Susam Ezmesi, Yağı Azaltılmış Kakao Tozu %6, Fındık Püresi, Laktoz (Süt Ürünü), Keçiboynuzu Unu, Emülgatör (Ayçiçek Lesitini), Aroma Vericiler, Tuz].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504142959": {
+    "product_name": "Ülker Bol Sütlü Kare Çikolata",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, tam yağlı süttozu, kakao yağı, kakao kitlesi, emülgatör (soya lesitini), tuz, aroma verici. Kakao kuru maddesi en az %30'dur. Eser miktarda gluten, yumurta, yerfıstığı ve sert kabuklu meyveler içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504117858": {
+    "product_name": "Çubuk Kraker Büyük Boy",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Wheat flour, vegetable fat (palm oil), salt (3,5%), emulsifiers (soy lecithin, mono and diacetyl tartaric acid esters of mono and diglycerides of fatty acids), acidity regulator (sodium hydroxide), raising agents (sodium hydrogen carbonate, disodium diphosphate), whole milk powder. May contain traces of egg, sesame and nuts.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699270013418": {
+    "product_name": "Gofrik",
+    "brand": "KAHVE DUNYASI",
+    "category": "snacks",
+    "ingredients_tr": "Milk chocolate (47%) [Sugar, cocoa butter, whole milk powder, cocoa mass, skimmed milk powder, emulsifier (sunflower lecithin), flavouring (vanillin). Total cocoa solids min. 34%.], pistachio paste (31%) [Pistachio puree (37%), sugar, maltodextrin, skimmed milk powder, vegetable fat (hydrohenated coconut), whey powder (milk product), emulsifier (sunflower lecithin), salt], crispy wafers [Wheat flour (contains gluten), vegetable fat (sunflower), emulsifier (soy lecithin), salt, cocoa powder raising agent (sodium bicarbonate)], pistachio pieces (12%)",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526076379": {
+    "product_name": "browni",
+    "brand": "50 g",
+    "category": "snacks",
+    "ingredients_tr": "Kek %52 [bitkisel yağ (palm, ayçiçek, pamuk, kanola), şeker, _buğday_ unu (_gluten_ içerir), _yumurta_, nem vericiler (gliserol, sorbitol), bitter çikolata %5 [şeker, kakao kitlesi, kakao yağı, yağı azaltılmış kakao tozu, emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin). Kakao kuru maddesi en az %52'dir], invert şeker şurubu, yağı azaltılmış kakao tozu, tuz, modifiye patates nişastası, emülgatörler (yağ asitlerinin mono ve digliseridleri, yağ asitlerinin poligliserol esterleri), kabartıcılar (sodyum asit pirofosfat, sodyum hidrojen karbonat), koruyucu (sorbik asit), aroma verici, kıvam arttırıcı (ksantan gam), asitlik düzenleyici (sitrik asit)], sütlü çikolata %29 [şeker, kakao kitlesi, kakao yağı, peynir altı suyu tozu (_süt ürünü_), tam yağlı _süt_ tozu, bitkisel yağ (palm, shea), emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin). Kakao kuru maddesi en az %29,2, süt kuru maddesi en az %26,8'dir], çikolatalı krema %17 [bitter çikolata %18,5, sütlü çikolata %18,5, invert şeker şurubu, şeker, nem vericiler (sorbitol, gliserol), yağsız _süt_ tozu, peynir altı suyu tozu (_süt ürünü_), kıvam arttırıcı (pektin), emülgatör (yağ asitlerinin mono ve digliseridleri), tuz, stabilizörler (trikalsiyum sitrat, trisodyum sitrat), koruyucu (sorbik asit)], bitter çikolata %2 [şeker, kakao kitlesi, kakao yağı, laktoz monohidrat (_süt ürünü_), tereyağ (_süt ürünü_), yağı azaltılmış kakao tozu, emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin). Kakao kuru maddesi en az %52,9'dur]. Eser miktarda _Antep fıstığı_, _badem_, _fındık_, _soya ürünü_ ve _yer fıstığı_ içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526044873": {
+    "product_name": "Crax Patlayan Lezzet Acı Baharatlı Çubuk Kraker",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "_Buğday_ unu (_gluten_ içerir), mısır patlağı, bitkisel yağ (palm, ayçiçek, pamuk, kanola), acı baharat çeşnisi %7 (tuz, şeker, domates tozu, soğan tozu, aroma verici, dekstroz, sarımsak tozu, kırmızı acı toz biber %1,8, asitlik düzenleyici (sitrik asit)), maltodekstrin, modifiye patates nişastası, peynir altı suyu tozu (_süt ürünü_), tuz, invert şeker şurubu, yaş maya, şeker, domates salçası, kırmızı acı toz biber %0,2, kabartıcılar (amonyum hidrojen karbonat, sodyum hidrojen karbonat), emülgatör (yağ asitlerinin mono ve digliseritlerinin mono ve diasetil tartarik asit esterleri), renklendirici (paprika ekstraktı), un işlem maddesi (sodyum metabisülfit). Eser miktarda _kereviz_, _susam_ ve _yumurta_ içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526095226": {
+    "product_name": "Hoşbeş Fındık Kremalı Gofret",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "_Fındık_ kreması %73,1 [şeker, Hindistan cevizi yağı, glukoz şurubu, _süt_ tozu, _fındık_ yağı, _fındık_ %8,7, kakao, peynir altı suyu tozu (_süt ürünü_), emülgatör (ayçiçek lesitini), aroma verici, tuz], gofret yaprağı %26,9 [_buğday_ unu (_gluten_ içerir), nişasta, tuz, Hindistan cevizi yağı, emülgatör (ayçiçek lesitini), kakao, kabartıcılar (sodyum hidrojen karbonat, sodyum asit pirofosfat, amonyum hidrojen karbonat), maya ekstraktı].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504034506": {
+    "product_name": "Albeni",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Albeni, peyniraltı suyu tozu, soya lesitini, buğday unu, kakao kitlesi tam yağlı süt tozu, gliserol, yumurta akı tozu ve nişasta, yarım yağlı süt, %31 sütlü çikolata, %26 karamel.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526016573": {
+    "product_name": "Sütlü Çikolata Kaplı Fındık Kremalı Gofret",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "_Fındık_ kreması %46,9 [şeker, bitkisel yağ (palm), maltodekstrin, _fındık_ püresi %10,5, peynir altı suyu tozu (_süt ürünü_), yağsız _süt_ tozu, yağı azaltılmış kakao tozu, _buğday_ unu (_gluten_ içerir), emülgatör (ayçiçek lesitini), tuz, aroma verici], sütlü çikolata %33 [şeker, kakao kitlesi, kakao yağı, peynir altı suyu tozu (_süt ürünü_), yağsız _süt_ tozu, bitkisel yağ (palm), tereyağı (_süt ürünü_), emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin)], gofret yaprağı %20,1 [_buğday_ unu (_gluten_ içerir), patates nişastası, kabartıcılar (sodyum hidrojen karbonat, sodyum asit pirofosfat, amonyum hidrojen karbonat), tuz, emülgatör (ayçiçek lesitini), Hindistan cevizi yağı, yağı azaltılmış kakao tozu, maya ekstraktı].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "86920124": {
+    "product_name": "Eti Puf Marshmallowlu Kakaolu Bisküvi 18 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Marshmallow %44.5 (Seker, Glukoz şurubu, Glukoz-Fruktoz şurubu, Su, Yenilebilir Sığır Jelatini, Aroma Vericiler, [Buğday Unu (Gluten), Bitkisel Yağlar (Palm, Ayçiçek, Pamuk, Kanola), Şeker, invert Şeker Şurubu, Keçiboynuzu Unu, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat), Tuz, Emülgatörler (Ayçiçek Lesitini), Aroma Vericiler , Koruyucular (Sodyum Metabisulfit)], Kakaolu Granul %23,5 (Şeker, Bitkisel Yağlar (Palm, Ayçiçek, Pamuk, Kanola),Asitlik Düzenleyiciler (Sodyum Asit Pirofosfat), Topaklanmayı Önleyiciler (Silikon Dioksit), Parlatıcılar (Gam Arabik)]",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526064741": {
+    "product_name": "Eti Form Çok Tahıllı Buğday Patlağı 41 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Tahıllar (buğday %54,6, bulgur %26,2, arpa %9,3, çavdar %9,3), tuz, emülgatör (ayçiçek lesitini).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526004822": {
+    "product_name": "Gong ballı hardallı",
+    "brand": "ETİ",
+    "category": "snacks",
+    "ingredients_tr": "Mısır %40,2, Pirinç %36,5, Bitkisel Yağ (Palm), Bal ve Hardal Aroma Çeşnisi %4,8 [Şeker, Tuz, Soğan Tozu, Aroma Vericiler, Buğday Unu (Gluten), Maydanoz Tozu, Bal Ekstraktı, Hardal Ekstrakti), Tuz, Renklendirici (Kurkumin), Emülgatör",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681630107011": {
+    "product_name": "Kakaolu & Fındıklı Meyve Bar",
+    "brand": "Züber",
+    "category": "snacks",
+    "ingredients_tr": "Hurma, Fındık (%17), Nohut Unu, Kakao Kitlesi (%7) (Kakao Tozu, Kakao Yağı), Hindiba Kökü Lifi, Doğal Fındık Aroması.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8683417000140": {
+    "product_name": "Tadelle",
+    "brand": "Tadelle",
+    "category": "snacks",
+    "ingredients_tr": "Fındık Dolgulu Sütlü Çikolata (%75) [Şeker, Fındık (%26), Kakao Kitlesi, Süt Tozu, Kakao Yağı, Peynir Altı Suyu Tozu, Emülgatör (Ayçiçek Lesitini), Doğal Aroma Verici (Vanilya)]. Sütlü Çikolata Kaplama (%25) [Şeker, Süt Tozu, Kakao Yağı, Kakao Kitlesi, Emülgatör (Ayçiçek Lesitini), Doğal Aroma Verici (Vanilya)]",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "86926249": {
+    "product_name": "Form Limon Lifli Kepekli Bisküvi",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "FORM LIMON LIFLI KEPEKLI BISKUVI-Şeker ve Tatlandırıcı içerir - İçindekiler: Buğday Unu, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanalal Şeker Tatlandırıcı (Sorbitol), Oligofruktoz %6,6, Kepek %5, Polidekstroz, Glukoz-Fruktoz Şurubu, Limon Lifi %0,6, Kabarticılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat), Doğal Portakal Aroma Vericisi. Gluten içerir. Eser miktarda Susam, Süt ürünü ve Yumurta içerebilir. Enerjisi en az % 30 azaltılmıştır. Tavsiye Edilen Tüketim Tarihi (TETT) ve Parti No'su paketin ön yüzündedir. Doğrudan güneş ışığına maruz bırakmayınız. Serin ve Rutubetsiz yerde muhafaza ediniz. Mamullerimizin Hiçbir Çeşidinde Alkol, Domuz Yağı ve Katkıları Yoktur. Üretici Firma: Eti Gida Sanayi ve Ticaret A.Ş. Eskişehir / Türkiye. (BSK) Organize Sanayi Bölgesi Orhan Erden Bulvarı No:3, Işletme Kayıt No: TR-26-K-000045, (KRK) Organize Sanayi Bölgesi Mümtaz Zeytinoğlu Bulvarı No:3, İşletme Kayıt No: TR-26-K-000058 Dretim tesisi, bisküvi fabrikası için (BSK), kraker fabrikası için (KRK) olarak paketin üzerinde belirtilmiştir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504142973": {
+    "product_name": "Ülker %60 Bitter Çikolata 60 G",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Kakao Kitlesi, Şeker, Kakao Yağı, Yağı Azaltılmış Kakao Tozu, Peyniraltı Suyu Tozu, Sade Yağ (Süt), Emülgatörler (Soya Lesitini, Poligliserol Polirisinoleat), Aroma Verici.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8683717471428": {
+    "product_name": "Sade Patates Cipsi",
+    "brand": "Master Potato",
+    "category": "snacks",
+    "ingredients_tr": "Kurutulmuş Patates (48%), Bitkisel Yağ (Palmiye Yağı), Mısır Nişastası, Buğday Nişastası, Şeker, Maltodekstrin (Mısır Kaynaklı), Emülgatör (E471), Tuz, Şeker Kamışı, Aroma Arttırıcı (E621, E627, E631), Aroma Vericiler",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526064499": {
+    "product_name": "Crax Patlayan Lezzet Chili Lime Çubuk Kraker",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "_Buğday_ unu (_gluten_ içerir), mısır patlağı, bitkisel yağ (palm, ayçiçek, pamuk, kanola), baharat çeşnisi [kimyon, sarımsak tozu, acı biber ekstraktı %0,2, öğütülmüş kişniş tohumu, doğal misket limon aroma vericisi], tuz, maltodekstrin, nişasta, peynir altı suyu tozu (_süt ürünü_), invert şeker şurubu, yaş maya, şeker, domates salçası, acı toz kırmızı biber %0,2, kabartıcılar (amonyum hidrojen karbonat, sodyum hidrojen karbonat), emülgatör (yağ asitlerinin mono ve digliseridlerinin mono ve diasetil tartarik asit esterleri), renklendirici (paprika ekstraktı), misket limon tozu %0,03, un işlem maddesi (sodyum metabisülfit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526095202": {
+    "product_name": "Hoşbeş Kakao Kremalı Gofret",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kakaolu krema %73 [glukoz şurubu, Hindistan cevizi yağı, şeker, yağsız _süt_ tozu, yağı azaltılmış kakao tozu %6,8, emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici, tuz], gofret yaprağı %27 [_buğday_ unu (_gluten_ içerir), yağı azaltılmış kakao tozu %3,5, patates nişastası, emülgatör (ayçiçek lesitini), tuz, Hindistan cevizi yağı, kabartıcılar (sodyum hidrojen karbonat, sodyum asit pirofosfat, amonyum hidrojen karbonat), maya ekstraktı].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8680050304925": {
+    "product_name": "Gingerbread Cookies",
+    "brand": "Humm",
+    "category": "snacks",
+    "ingredients_tr": "Organik buğday unu, organik elma suyu, organik ayçiçek yağı, organik toz zencefil (%0,5), organik toz tarçın (%0,5), kabartıcı(sodyum bikorbonat) Gluten içerir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504142980": {
+    "product_name": "%80 Bitter Çikolata",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Kakao Kitlesi, Şeker, Yağı Azaltılmış Kakao Tozu, Sadeyağ (Süt), Emülgatörler (Soya Lesitini, Poligliserol Polirisinoleat), Aroma Verici. Kakao kuru maddesí en az %80'dir. Eser Miktarda Gluten, Yumurta, Yerfıstığı ve Sert Kabuklu Meyveler içerebilir. EN Dark Chocolate, Ingredients: Cocoa Mass, Sugar, Fat Reduced Cocoa Powder, Butteroil (Milk), Emulsifiers (Soy Lecithin, Polyglycerol Polyricinoleate), Flavouring. Cocoa solids: 80% minimum. May Contain Traces of Gluten, Egg, Peanuts and Nuts. Enerji ve Besin Öğeleri 1 porsiyon için (25 g)*/Nutrition Information Per portion (25 g)* Enerji/Energy 138 (kcal) Yağ/Fat 10 (g) Doymuş Yağ/of which Saturates 6.4 (g) Karbonhidrat/Carbohydrate 6.0 (g) Şekerler/of which Sugars 4.5 (g) Lif/Fibre 3.8 (g) Protein 3.0 (g) Tuz/Salt 0.01 (g) Enerji ve Besin Öğeleri (100 g için)/Nutrition Information (Per 100 g) Enerji/Energy 552 (kcal) Yağ/Fat 42 (g) Doymuş Yağ/of which Saturates 25 (g) Karbonhidrat/Carbohydrate 24 (g) Şekerler/of which Sugars 18 (g) Lif/Fibre 15 (g) Protein 12 (g) Tuz/Salt 0.02(g) *Bir paket yaklaşık 2 porsiyondur./One pack is about 2 portions. Türkiye'de üretilmintin",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504007807": {
+    "product_name": "Çokoprens",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "10amet rkakaolw findik kemalt sandviç bisküvi, i̇çindekiler: bisküvi [buğday unu, bitkisel yad (palm), şeker, misır nişastası, glukoz surubu, kabarticlar (sodyum dre oonat amonyum hidrojen karbonat, disodyum difosfat), tuz, peyniralti suyu tozu (süt ürünü), asitlik düzenleyici (sitrik asit), aroma veric un iglam maddes (sorum mmotabisafi), yumurta], kakaolu fundık kreması %36 [şeker, bitkisel yağ (palm), findik püresi (%15), peyniraltı suyu tozu (sut urunü), toz kakao (3), emulgator soya lesitini), aroma verici, tuz, asitlik düzenleyici (sitrik asit)], gb/usa can sandwich biscuits with hazelnut cocoa cream, ingredients: biscuits (wheat flour, vegetable sugar, corn starch, glucose syrup, raising agents (sodium hydrogen carbonate, ammonium hydrogen carbonate, disodlum diphosphate), salt, whay powder u product), acidity regulator (citric acid),   flavouring, flour treatment agent (sodium metabisulphite), ego), hazelnut cocoa cream 36% (sugar, vegetable oll (paim), zelmut puree (15%), whey powder (milk product), cocoa powder (3%), emulsifier (soy leelthin), flavouring, salt, acidity regulator (citric acid)), gooppe arbona woslorwonummetablsulfit), w , naopulvar (3%), emulgator (sojatecithine), aroma, saiz saveraigshimel ((citronensaure)], enthalt kein schweinefett oder dessen derivate,",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526083728": {
+    "product_name": "Eti Popkek Muzlu Kek 60 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kek %70 [Buğday Unu (Gluten), Şeker, Yumurta, Bitkisel Yağlar (Palm, Ayçiçek, Pamuk, Kanola), İnvert Şeker Şurubu, Nem Verici (Gliserol), Peynir Altı Suyu Tozu (Süt Ürünü), Emülgatörler (Yağ Asitlerinin Mono ve Digliseritleri, Yağ Asitlerinin Poligliserol Esterleri), Tuz, Kabartıcılar (Sodyum Asit Pirofosfat, Sodyum Hidrojen Karbonat), Koruyucu (Sorbik Asit), Aroma Vericiler, Asitlik Düzenleyici (Sitrik Asit), Kivam Arttırıcı (Ksantan Gam)], Muz Sosu %16 [Şeker, Invert Şeker Şurubu, Bitkisel Yağlar (Palm, Ayçiçek, Pamuk, Kanola), Peynir Altı Suyu Tozu (Süt Ürünü), Nem Vericiler (Sorbitol, Gliserol), Modifiye Nişasta, Tuz, Emülgatörler (Yağ Asitlerinin Mono ve Digliseritlerinin Laktik Asit Esterleri), Muz Tozu %0,2, Asitlik Düzenleyici (Sitrik Asit), Renklendirici (Beta Karoten), Aroma Verici, Koruyucu (Sorbik Asit)], Kakaolu Kaplama %14 [Şeker, Bitkisel Yağ (Tam Hidrojenize Palm), Peynir Altı Suyu Tozu (Süt Ürünü), Tam Yağlı Süt Tozu, Yağı Azaltılmış Kakao Tozu %5,7, Emülgatörler (Ayçiçek Lesitini, Poligliserol Polirisinoleat), Aroma Verici]. Eser miktarda Fındık, Soya ürünü, Susam ve Yer Fıstığı içerebilir. Üretici Firma: Eti Gıda Sanayi ve Ticaret A.Ş. Kek Fabrikası Organize Sanayi Bölgesi 14. Cadde No:10 Eskişehir/Türkiye Tavsiye Edilen Tüketim Tarihi K 8 (TETT) ve Parti No'su paketin arka yüzündedir. Doğrudan güneş ışığına maruz bırakmayınız. Serin ve Rutubetsiz yerde 8 muhafaza ediniz. Ürünlerimizin Hiçbir Çeşidine Alkol, Domuz Yağı ve Türevleri Katılmamıştır. Türkiye'de üretilmiştir. İşletme Kayıt No: TR-26-K-000048 Enerji ve Besin Öğeleri (100 g'da): Enerji (kJ/kcal) 1761/420, Yağ (g) 19, (Doymuş Yağ (g) 10, Trans Yağ (g) 0), Karbonhidrat (g) 59, (Şekerler (g) 38), Lif (g) 1,2, Protein (g) 5,6, Tuz (g) 0,73",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526047256": {
+    "product_name": "eti canga",
+    "brand": "ETI",
+    "category": "snacks",
+    "ingredients_tr": "Aza kisel Yağlar (Tam Hidrojenize Palm, Palm, Sheakastin Tay akas Toza, Nem Vero (Sorbitol), Emulgatories (Amon um Forme Bugday Unu (Gluten), Frukto-oligosakkarit, Tuz, Tereyağı (Süt Ürünü), Inulin, Aroma Venciler, Autile Dice bonat). Sütlü çikolatadaki sut kuru maddesi en az 630, kakao kuru maddesi en az 25 tir Eser miktarda Antep Fatig indik Ürünü ve Susam içerebilir. Sütlü çikolata, kakao yağma ek olarak bitkisel yağ da içermektedir USOKALAD (31,596) İLƏ ÖRTÜLMÜŞ YER FINDIQLI (26%) KARAMELLI (896) NUGALI (2296) BAR-Tarkibi per find pla vert sakar siropu, bitki mənşəli yağlan (pa (pam im palma, palma, gye ulu), kakao kütlasi, yağı azaldılmış kaka polirisinoleat), yumurta ağı tozu, be k aromatizatorlar, turşuluq tanz dan min 25% Tarkibində az miqdarda pusta, bad and duz kara ja",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690565022108": {
+    "product_name": "pınar kido süt",
+    "brand": "Pinar",
+    "category": "snacks",
+    "ingredients_tr": "Enerji ve 100ml 100ml Besin Öğeleri İçin için %RA* Enerji (kJ/kcal) 248/59 %3 Yağ (g) 1,2 %2 Doymuş yağ (g 0,8 %4 Karbonhidrat (g) 9.2 %4 - Şekerler (g) 8,6 %10 Protein (g) 2,8 %6 Tuz (g) 0 %0 Mineraller %BRD** Kalsiyum (mg) 120 %15",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690533081137": {
+    "product_name": "Eti Cicibebe Bisküvi 400 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "*Buğday Unu* (Gluten içerir), Şeker, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Nişasta, Yağsız Pastörize *Süt* %2,8, Pastörize *Yumurta* %0,5, Kabartıcı (Amonyum Hidrojen Karbonat), Tuz, Mineraller (Kalsiyum, Magnezyum, Demir, Çinko, Bakır, Mangan, İyot), Vitamin Karışımı (A, E, C, D3, B1, B2, B6, B12, Niasin, Pantotenik Asit, Folik Asit, Biotin), Aroma Vericiler (Vanilin, Vanilya Ekstraktı).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681630162010": {
+    "product_name": "Granola Bar Kırmızı Meyve",
+    "brand": "Züber",
+    "category": "snacks",
+    "ingredients_tr": "Yulaf Ezmesi (Gluten), Kırmızı Meyveler (%9) In Turna Yemişi, Çilek), Buğday Patlağı (Gluten Içerir Elma Suyu Konsantresi, Hurma Suyu Konsantresi, Zeytinyağı, Mait Ekstraktı (Gluten Içerir), Bal, Sade Yağ (Süt içerir), Doğal Ahududu Aroması.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526069906": {
+    "product_name": "Popkek Bitter Çikolatalı",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "(Alerjenler büyük harfle yazılmıştır) Bitter Çikolatalı Kek %70,9 [Buğday Unu (Gluten içerir), Bitkisel Yağ (Palm, Tam Hidrojenize Palm), Yumurta, Şeker, Nem Vericiler (Gliserol, Sorbitol), İnvert Şeker Şurubu, Yağı Azaltılmış Kakao Tozu, Bitter Çikolata %2 [Şeker, Kakao Kitlesi, Kakao Yağı, Yağı Azaltılmış Kakao Tozu, Emülgatörler (Ayçiçek Lesitini, Poligliserol Polirisinoleat), Aroma Verici (Vanilin). Kakao Kuru Maddesi En Az %52,7'dir.], Emülgatörler (Yağ Asitlerinin Mono ve Digliseritleri, Yağ Asitlerinin Poligliserol Esterleri, Ayçiçek Lesitini), Tuz, Kabartıcılar (Sodyum Asit Pirofosfat, Sodyum Hidrojen Karbonat), Aroma Vericiler, Koruyucu (Sorbik Asit), Peynir Altı Suyu Tozu (Süt Ürünü), Asitlik Düzenleyici (Sitrik Asit), Kıvam Arttırıcı (Ksantan Gam)], Kakao Sosu %16,4 [Şeker, İnvert Şeker Şurubu, Yağsız Süt Tozu, Nem Vericiler (Gliserol, Sorbitol), Yağı Azaltılmış Kakao Tozu %7,2, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola, Tam Hidrojenize Palm), Modifiye Patates Nişastası, Peynir Altı Suyu Tozu (Süt Ürünü), Koruyucu (Potasyum Sorbat), Tuz, Emülgatör (Ayçiçek Lesitini), Asitlik Düzenleyici (Sitrik Asit), Aroma Verici], Kakaolu Kaplama %12,7 [Şeker, Bitkisel Yağ (Tam Hidrojenize Palm), Yağı Azaltılmış Kakao Tozu %13,4, Peynir Altı Suyu Tozu (Süt Ürünü), Emülgatör (Ayçiçek Lesitini), Aroma Verici]. GLUTEN, SÜT ÜRÜNÜ VE YUMURTA İÇERİR.ESER MİKTARDA FINDIK, SOYA ÜRÜNÜ VE YER FISTIĞI İÇEREBİLİR.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526073873": {
+    "product_name": "Pop Kek Vişneli",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Cake 68%: Wheat flour (contains gluten), sugar, egg, vegetable oils (palm, sunflower, cottonseed, canola), humectants (sorbitol, glycerol), reduced-fat cocoa powder 2.7%, inverted sugar syrup, whey powder (milk), emulsifiers (mono - and diglycerides of fatty acids, polyglycerol esters of fatty acids), salt, raising agents (sodium acid pyrophosphate, sodium bicarbonate), flavorings, preservative (sorbic acid), acidity regulator (citric acid), thickening agent (xanthan gum).\r\n\r\nCherry Sauce 16%: Sugar, inverted sugar syrup, vegetable oils (palm, sunflower, cottonseed, canola), whey powder (milk), humectants (sorbitol, glycerol), reduced-fat cocoa powder 3.2%, cherry pulp 2.4%, modified potato starch, salt, emulsifiers (mono - and diglycerides of fatty acids, lactic acid esters), flavorings, preservative (sorbic acid), acidity regulator (citric acid).\r\n\r\nChocolate Coating 14%: Sugar, fully hydrogenated vegetable oil (palm), whey powder (milk), whole milk powder, reduced-fat cocoa powder 5.7%, emulsifiers (sunflower lecithin, polyglycerol polyricinoleate), flavorings.\r\n\r\nDecorative Coating 2%: Fully hydrogenated vegetable oil (palm), sugar, whole milk powder, lactose (milk), whey powder (milk), hazelnut oil, emulsifier (sunflower lecithin), flavorings.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526748344": {
+    "product_name": "lifalif bitter cikolatal",
+    "brand": "eti",
+    "category": "snacks",
+    "ingredients_tr": "Yulaf Ezmesi (Gluten) %51, Bitter Çikolata %14,3 Kakao Tozu, Kakao Kitlesi, Şeker, Kakao Yağı, Dekstroz, Emülgatörler (Ayçiçek Lesitini). Kakao Kuru Maddesi En Az %70'tir.], Bitkisel Yağlar (Ayçiçek, Zeytinyağı), Tam Buğday Gevreği (Gluten), Hurma Özü, Elma Suyu Konsantresi, Tereyağı (Süt Ürünü), Tuz",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690120070056": {
+    "product_name": "Torku Banada Kakaolu Fındık Kreması 400 g",
+    "brand": "TORKU",
+    "category": "snacks",
+    "ingredients_tr": "TORKU BANADA KAKAOLU FINDIK KREMASI içindekiler - Seker, Bitkisel Yaj (Palm), hndlk (%13,5), Süt Tozu (%6,8), Kakao Tozu (0%}), Demineralize Peynimltl (Süt IrüHü), Ernülgatbr (Ayçiçek Lesitini), Tuz, Aroma. Eser miktarda Antep hstljl, Gluten, Soya IJrünüve Yerhstljl Muhafaza ;afllan: Sein, rutubetsiz ve kokusuz ortamda, 16-250C'de muhafaza ediniz Dojrudan güne; alan ortamdan uzak tutununuzÛrünlenmn #nnde domuz yajl ve katkllan yoktur. Ijretim tarihi, tavsiye edilen tüketim tarihi ve lot numaralarl ambalaj üzeìndedir. Tavsiye effilen tuketim ince tüketilmelidir. Ithal kakao kullanllarak Türkiye'de üretilmi;tir. i;letme Kaylt No:TR-42-K-000495 Türk Gida Kodeksi' ne uygun olarak ütetici fima: Konya ;eker Sanayi ve TIC. Çumra $eker Entegre Tesisleri Yenimahalle Mah. Akkuyu Mevkii 42500 Merkez ÇumralKONYk Alerjenler italik ve koyu renkle beliflilmi;tir. ithal kakao kullamlarak Türkiye'de üretilmi;tir. TS 8371 Findlk Ezmesi TIPi: Kakaolu 100 g için",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8695077020413": {
+    "product_name": "Peripella Kakaolu Fındıklı Krema",
+    "brand": "peripella",
+    "category": "snacks",
+    "ingredients_tr": "yag doymus trans yag karbonhidrat protéines",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526004891": {
+    "product_name": "Eti Mini Mısırlı Balık Kraker 70 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "*Buğday unu* (gluten içerir), bitkisel yağ (palm, ayçiçek, pamuk, kanola), kabartıcılar (amonyum hidrojen karbonat, sodyum hidrojen karbonat), aroma vericiler, şeker, invert şeker şurubu, tuz, mısır unu (%0,9), un işlem maddesi (sodyum metabisülfit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690632049168": {
+    "product_name": "NESQUİK GOFRET",
+    "brand": "Nestlé",
+    "category": "snacks",
+    "ingredients_tr": "Sütlü çikolata (%39), şeker, kakao yağı, kakao kitlesi, yağsız süt tozu (%3), peyniraltı suyu tozu (süt ürünü), süt yağı, bitkisel yağ (palm,shea), emülgatörler (ayçiçek lesitini, polyglycerol polyricinoleate), aroma verici (vanilya), buğday unu, şeker, tam hidrojenize bitkisel yağ (palm), yağsız süt tozu (%5.6), mısır nişastası, kabartıcılar (kalsiyum karbonat, sodyum bikarbonat), ayçiçek yağı, iyotlu tuz, tarçın.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526643298": {
+    "product_name": "Eti Benimo Lokmalık Çikolatalı Bisküvi 80 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "*Buğday Unu* (Gluten içerir), Şeker, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), İnvert Şeker Şurubu, Pastörize *Yumurta*, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat, Sodyum Asit Pirofosfat), Tuz, Aroma Vericiler, Emülgatör (Mono ve Digliseritlerin Diasetil Tartarik Asit Esterleri), Un İşlem Maddesi (Sodyum Metabisülfit), Kuvertür Çikolata %32,3 [Şeker, Kakao Yağı, Kakao Kitlesi, Peynir Altı Suyu Tozu (*Süt Ürünü*), Yağı Azaltılmış Kakao Tozu, Yağsız *Süt Tozu*, Emülgatörler (Ayçiçek Lesitini, Poligliserol Polirisinolat), Aroma Verici (Vanilin), Tuz. Kakao Kuru Maddesi En Az %35'tir.], Marshmallow %22,8 [Şeker, İnvert Şeker Şurubu, Mısır Nişastası, Nem Verici (Sorbitol), Yenilebilir Sığır Jelatini, Laktoz (*Süt Ürünü*), Koruyucu (Potasyum Sorbat), Aroma Verici], Hindistan Cevizi %5,2.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681630314013": {
+    "product_name": "Züber Noutos Fırınlanmış Nohut Cips Kajun Baharatlı 55 G",
+    "brand": "Züber",
+    "category": "snacks",
+    "ingredients_tr": "Nohut Unu (%58), Ayçiçek Yağı, Zeytinyağı, Kajun Çeşni (%8) (Acı Kırmızı Toz Biber, Tatlı Kırmızı Toz Biber, Köri, Yenibahar, Zerdeçal, Sarımsak, Karabiber, _Hardal_), Pirinç İrmiği, Pirinç Unu, Tuz.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "7622300498429": {
+    "product_name": "Milka Çilekli Yoğurtlu Çikolata 100 G",
+    "brand": "Milka",
+    "category": "snacks",
+    "ingredients_tr": "0zalpine milk chocolate 50% with strawberry and yogurt flavor filling, ingredients: alpine milk chocolate 50%: (sugar, cocoa butter, skim milk powder, coat milk powder, cocaor powder, creamy milk whey powder, *emulsion (soy lecithin), hazelnut paste, artificial vanillin flavor tara, strawberry and yogurt flavor filling x:50 (non-hydrogenated palm oil, sugar, whey powder),  emulsion from arihi source:  vegetarian (soy lecithin), dextrose, strawberry chunks 0,2x, malodextrin, natural and artificial flavors (ziadi, strawberry), * egg regulator (citric acid), milk chocolate contains: cocoa solids: at least 30x, refers to food additives contains milk , hazelnuts, ve soy may contain wheat, other nuts,",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690624102383": {
+    "product_name": "Ruffles Originals Patates Cipsi Mega Boy 193 G",
+    "brand": "Frito Lay",
+    "category": "snacks",
+    "ingredients_tr": "Patates, palm olein yağı, tuz.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690533034010": {
+    "product_name": "Crax Sade Çubuk Kraker",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "_Buğday_ unu (_gluten_ içerir), bitkisel yağlar (palm, ayçiçek, pamuk, kanola), tuz, invert şeker şurubu, asitlik düzenleyici (sodyum hidroksit), emülgatör (yağ asitlerinin mono ve digliseritlerinin mono ve diasetil tartarik asit esterleri), yaş maya, un işlem maddesi (sodyum metabisülfit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8681630302010": {
+    "product_name": "Züber Lokma Antep Fıstığı Kaplı Meyve Topu 96 G",
+    "brand": "Züber",
+    "category": "snacks",
+    "ingredients_tr": "Hurma (%63), _Fındık_ (%16), _Antep Fıstığı_ (%9), Hindiba Kökü Lifi, Nohut Unu, Kakao Kitlesi (%7) (Kakao Tozu, Kakao Yağı), Deniz Tuzu.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690624303490": {
+    "product_name": "Çerezza popcorn",
+    "brand": "cerezza",
+    "category": "snacks",
+    "ingredients_tr": "Cin mısır, kanola yağı, tuz.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8683508112066": {
+    "product_name": "Go Ahead Üç Katlı Lezzet Kuruyemişli ve Bitter Çikolatalı Meyve Bar",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Hurma %21, _badem_ %17, su, hindiba kökü lifi (inülin), _yer fıstığı_ %7,7, kakao kitlesi, tatlandırıcı (maltitol), meyve suyu konsantreleri (hurma, limon), mısır lifi, kuru üzüm %3,6, nem vericiler (sorbitol, gliserol), _fındık_ püresi %3, elma suyu, nohut unu, _süt_ proteini konsantresi, portakal kabuğu %1,6, mısır irmiği, kakao yağı, yağı azaltılmış kakao tozu, kırık pirinç, ayçiçek yağı, sadeyağ (_süt_), emülgatör (ayçiçek lesitini), _arpa_ maltı ekstraktı, pirinç unu, tuz, doğal aroma verici (vanilya).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526895512": {
+    "product_name": "Lifalif Kırmızı Meyveli Yulaf Bar",
+    "brand": "Eti lifalif",
+    "category": "snacks",
+    "ingredients_tr": "_Yulaf_ Ezmesi (_Gluten_) 44%, Tam Buğday Gevreği, Bitkisel Yağlar (Ayçiçek, Zeytinyağı), Hurma Pekmezi, Hindistan Cevizi 8%, Elma Suyu Konsantresi, Turna Yemişi 6%, Kabak Çekirdeği 3%, Tereyağı (Süt Ürünü), Vişne 1%, Tuz.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526602943": {
+    "product_name": "Eti Burçak Bitkisel içerikli Çok Tahıllı Bisküvi",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Tam Buğday Unu (Gluten) %28,8, Buğday Unu (Gluten) % 18,7, Elma Suyu Konsantresi %15, Bitkisel Yağ (Aycicek). Yulaf Ezmesi (Gluten) %7, Hindistan Cevizi %3, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat, Sodyum Asit Pirofosfat), Çavdar Unu (Gluten) %2, Mısır Unu %2, Hindiba Kökü Lifi, Portakal Püresi %1, Kalsiyum Minerali, Tuz, Vitamin D, Vitamin B12, Doğal Aroma Verici, Demir Minerali",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504067108": {
+    "product_name": "kestane cilek",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Sugar, vegetable fats a over, wheat flour, egg, water, invert sugar syrup, maltodextrin, starch, humectant (glycerol), de dose sat rising agents Pero esters of fatty acids, soy lecithin), flavourings, preservatives (potassium sorbate, sorbic acid), acidity regulators diphosphate, sodium hydrogen carbonate), whey powder, emulsifiers (mono and diglycerides of fatty acids, trisodium citrate, calcium chloride), stabilizer (pectin), thickener (guar gum), strawberry powder (0,02%)&quot;. hibiscus ck carrot extract, colour (beta carotene). *Equivalent of 0,07% strawberry.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504010104": {
+    "product_name": "İkram",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "TR Sutld Cikolatali Kremalı Sandvic Bisküvi, Içindekiler: Buğday unu, siütlü ikolatalı krema (%30) (şeker, bitkisel yağ (palm), sütlü çikolata ( %27) (kakao kitlesi, tam yağlı süttozu, kakao tozu, peyniralt suyu tozu (süt), şeker, yağsız süttozu, bitkisel yağ (palm), emülgatör (soya lesitini), Kakao kuru maddesi en az %50 dir) misIT nişastası, peyniralt suyu tozu (sit), aroma vericiler, kakao kitlesi, tuz, tam yağlı süttozu, asitlik düzenleyici (sitrik asit), emülgatör (soya lesitini)], şeker bitkigel yağ (palm), kalo tozu, invert şeker şurubu, kabarticilar (amonyum hidrojen karbonat, sodyum hidrojen karbonat), üzüm pekmezi, yumurta, findık, peyniralt suyu tazu (sut), tuz, yağsiz süttozu, emülgatörler (soya lesitini, bitkisel yağ asitlerinin mono ve digliseritlerinin mono ve diasetil tartarik asit esterleri), un işlem maddes (sodyum metabisülfit), Eser miktarda susam içerebilir, EN Sandwich Biscuits with Milk Chocolate Cream, Ingredients: Wheat flour, milk chocolate Ka (30%) [Sugar, vegetable fat (palm), milk chocolate (27%) (cocoa mass, whole milk powder, cocoa powder, whey powder (milk), sugar, skimmed millk Lit powder, vegetable fat (palm), emulsifier (soy lecithin), Cocoa solids minimum 50%), corn starch, whey powder (milk), flavourings, cocoa mass, salt, whole m Pro powder, acidity regulator (citric acid), emulsifier (soy lecithin)], sugar, vegetable fat (palm), cocoa powder, invert sugar syrup, raising agents (ammonium y TuZ Gan hudranon carbonate), arape molasses, egg, hazelnuts, whey powder (milk), salt, skimmed milk powder sov tecithin mono and Aour treatmant ent o",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526083711": {
+    "product_name": "Popkek Çikolatalı",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kek %70 [_buğday_ unu (_gluten_ içerir), şeker, _yumurta_, bitkisel yağlar (palm, ayçiçek, pamuk, kanola), invert şeker şurubu, nem verici (gliserol), peynir altı suyu tozu (_süt_ ürünü), emülgatörler (yağ asitlerinin mono ve digliseritleri, yağ asitlerinin poligliserol esterleri), tuz, kabartıcılar (sodyum asit pirofosfat, sodyum hidrojen karbonat), koruyucu (sorbik asit), aroma vericiler, asitlik düzenleyici (sitrik asit), kıvam arttırıcı (ksantan gam)], çikolata sosu %16 [şeker, invert şeker şurubu, bitkisel yağlar (palm, ayçiçek, pamuk, kanola), nem vericiler (sorbitol, gliserol), peynir altı suyu tozu (_süt_ ürünü), bitter çikolata %4,2 (şeker, kakao kitlesi, kakao yağı, kakao, emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin)), kakao %3,8, modifiye patates nişastası, fındık püresi, emülgatörler (yağ asitlerinin mono ve digliseritlerinin laktik asit esterleri), tuz, koruyucu (sorbik asit), asitlik düzenleyici (sitrik asit)], kakaolu kaplama %14 [şeker, tam hidrojenize bitkisel yağ (palm), peynir altı suyu tozu (_süt_ ürünü), tam yağlı _süt_ tozu, kakao %5,4, emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici]",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526053738": {
+    "product_name": "Eti Browni Gold",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kek 85% (Palm yağı, şeker, _buğday unu_, _gluten_), _yumurta_, invert şeker şurubu, nem vericiler (gliserol, sorbitol), bitter çikolata 4,5%, (şeker, kakao kitlesi, kakao yağı, yağı azaltılmış kakao tozu), emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin), yağı azaltılmış kakao tozu, tuz, emülgatörler, (yağ asitlerinin mono ve digliseritleri, yağ asitlerinin poligliserol esterleri), kabartıcılar (sodyum asit pirofostat, sodyum hidrojen karbonat), koruyucu (potasyum sorbat), aroma verici, asitlik düzenleyici (sitrik asit), çikolata sosu 16,5%, (şeker, invert şeker şurubu, _yağsız süt tozu_, nem vericiler (gliserol, sorbitol), yağı azaltılmış kakao tozu, bitter çikolata 6,2%, bitkisel yağ (palm, ayçiçek, pamuk, kanola, tvm hidrojenize palm), modifiye patates nişastası, koruyucu (potasyum sorbat), tuz, asitlik düzenleyici (sitrik asit)",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690766109981": {
+    "product_name": "Kremalı Sandviç Bisküvi",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Buğday Unu, Şeker, Bitkisel Yağ (Palm), İnvert Şeker Şurubu, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat, Disodyum Difosfat), Yağsız Süttozu, Nişasta, Tuz, Peyniraltı Suyu Tozu, Aroma Vericiler, Emülgatör (Soya Lesitini). Eser miktarda Yumurta, Susam ve Sert Kabuklu Meyveler içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526094205": {
+    "product_name": "Eti Form Hurma, İncir ve Çiyalı Tam Buğday Unlu Bisküvi",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Buğday Unu, Maltodekstrin, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Şeker, Tam Buğday Unu %5,8, Yulaf Unu, Hurma Ezmesi %4,2, İncir Ezmesi %4,2, Çavdar Unu, Polidekstroz, Çiya Tohumu %2, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat), Keçiboynuzu Unu, İnvert Şeker Şurubu, Fındık %1,2, Tarçın %0,5, Tuz, Aroma Verici. ALERJEN BİLGİLERİ: FINDIK İÇERİR, GLUTEN İÇERİR. SÜT ÜRÜNÜ İÇEREBİLİR.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526063744": {
+    "product_name": "Eti Browni Gold Vişneli Çikolatalı Kek 45 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kek %83,5 [bitkisel yağ (palm), şeker, *buğday unu* (gluten içerir), *yumurta*, nem vericiler (gliserol, sorbitol), invert şeker şurubu, bitter çikolata %4,2 [şeker, kakao kitlesi, kakao yağı, yağı azaltılmış kakao tozu, emülgatörler (ayçiçek lesitini, poligliserol polirisinolat), aroma verici (vanilin), kakao kuru maddesi en az %52'dir], yağı azaltılmış kakao tozu, tuz, emülgatörler (yağ asitlerinin mono ve digliseritleri, yağ asitlerinin poligliserol esterleri), kabartıcılar (sodyum asit pirofosfat, sodyum hidrojen karbonat), koruyucu (potasyum sorbat), aroma verici, asitlik düzenleyici (sitrik asit)], vişne sosu %16,5 [invert şeker şurubu, nem vericiler (sorbitol, gliserol), vişne pulpu %15,5, şeker, elma tozu, asitlik düzenleyiciler (sitrik asit, malik asit, trisodyum sitrat), kıvam arttırıcı (pektin), renklendirici (pancar kökü kırmızısı), modifiye patates nişastası, aroma verici, tuz, koruyucu (potasyum sorbat)].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504011699": {
+    "product_name": "Altınbaşak Light",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Wheat flour, whole wheat flour, vegetable fat (palm), wheat bran (4.7%), rolled oats (4.6%), 3.5 sodium hydrogen carbonate, disodium diphosphate), salt, molasses, invert sugar syrup, skimmed milk powder quinoa (0.8%), emulsifier (mono and diacetyl tartaric acid esters of mono and diglycerides of vegetable fatty acid flavouring, flour treatment agent (sodium metabisulphite). May contain traces of egg, soy and haze ons",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504007203": {
+    "product_name": "Ulker Probis Sandwich Biscuits 10 Pack 280G",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Kakaolu ve muzlu krema (%36) [şeker, bitkisel yağ (palm), kao tozu (%8), yağsız süttozu, buğday proteini, muz tozu (%0,2)*, emülgatör (soya lesitini), aroma verici, asitlik düzenleyici (sitrik asit)]. iday unu, soya unu, bitkisel yağ (palm), şeker, invert şeker şurubu, buğday proteini, glukoz şurubu, yağsız süttozu, kabartıcılar (amonyum drojen karbonat, sodyum hidrojen karbonat), yumurta, fındık, tuz, asitlik düzenleyici (sitrik asit), emülgatörler (bitkisel yağ asitlerinin mono ve dialiseritlerinin mono ve diasetil tartarik asit esterleri, soya lesitini), aroma vericiler. Eser miktarda susam içerebilir. %1 muza karşılık gelmektedir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526094090": {
+    "product_name": "Eti Form Bisküvi Kepekli 45 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "*Buğday Unu*, Kepek %10,5, *Tam Buğday Unu*, *Buğday Kırması*, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), *Buğday Gluteni*, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat), Tuz, Aroma Verici, Un İşlem Maddesi (*Sodyum Metabisülfit*).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526083360": {
+    "product_name": "Burçak Sütlü Kremalı",
+    "brand": "Eti Burçak",
+    "category": "snacks",
+    "ingredients_tr": "Yulaf Ezmesi (Gluten) %25, Buğday Unu (Gluten), Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Şeker, Tam Buğday Unu (Gluten) %12, Invert Şeker Şurubu, Kabartıcılar (Sodyum Hidrojen Karbonat, Amonyum Hidrojen Karbonat, Sodyum Asit Pirofosfat), Melas Şurubu, Tuz, Aroma Vericiler, Sütlü Krema %23 [Şeker, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Tam Yağlı Süt Tozu %23, Mısır Nişastası, Laktoz (Süt Ürünü), Dekstroz, Doğal Aroma Verici, Aroma Vericiler, Tuz, Emülgatör (Ayçiçek Lesitini)]. Eser miktarda Fındık, Susam ve Yumurta içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526083704": {
+    "product_name": "Popkek Limonlu",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kek %67 [_buğday_ unu (_gluten_ içerir), şeker, _yumurta_, bitkisel yağ (palm, ayçiçek, pamuk, kanola), invert şeker şurubu, nem verici (gliserol), peynir altı suyu tozu (_süt ürünü_), emülgatörler (yağ asitlerinin mono ve digliseridleri, yağ asitlerinin poligliserol esterleri), tuz, kabartıcılar (sodyum asit pirofosfat, sodyum hidrojen karbonat), koruyucu (sorbik asit), doğal limon aroma vericisi, aroma verici, asitlik düzenleyici (sitrik asit), kıvam arttırıcı (ksantan gam)], limon sosu %18 [şeker, invert şeker şurubu, bitkisel yağ (palm, ayçiçek, pamuk, kanola), peynir altı suyu tozu (_süt ürünü_), nem vericiler (sorbitol, gliserol), modifiye nişasta, limon pulpu %0,9, tuz, emülgatör (yağ asitlerinin mono ve digliseridlerinin laktik asit esterleri), asitlik düzenleyici (sitrik asit), koruyucu (sorbik asit), renklendirici (beta karoten), doğal limon aroma vericisi], kaplama %15 [tam hidrojenize bitkisel yağ (palm), şeker, _süt_ tozu, peynir altı suyu tozu (_süt ürünü_), laktoz (_süt ürünü_), fındık yağı, emülgatör (ayçiçek lesitini), doğal limon aroma vericisi, aroma verici, renklendirici (beta karoten)].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526024677": {
+    "product_name": "Gong Mısır Ve Pirinç Patlağı",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Misir %642,2, Pirinç %38,5, Bitkisel Yağ (Palm), Tuz, Emülgatör (Ayçiçek Lesitini). Eser miktarda Gluten, 0 Hardal, Kereviz ve Süt Ürünü içerebilir 30 Yerli ve ithal pirinç kullanılarak Türkiye'de üretilmişt 5,5 1,3 FK 51000008",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8696362500368": {
+    "product_name": "Heinz Acılı Mayonez 405 G",
+    "brand": "Heinz",
+    "category": "snacks",
+    "ingredients_tr": "Ayçiçek yağı, su, sirke, *pastörize yumurta sarısı* (%5.2), şeker, acı kırmızı biber (%1.8), tuz, modifiye nişasta, *hardal tohumu*, kırmızı biber aroma vericisi, koruyucu (potasyum sorbat), kıvam arttırıcı (ksantan gam), limon suyu konsantresi, renklendirici (paprika ekstratı), antioksidan (tokoferolce zengin ekstrakt, kalsiyum disodyum EDTA), kırmızı biber ekstratı, baharat karışımı. İz miktarda *süt* ve süt ürünü içerebilir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504011828": {
+    "product_name": "Altınbaşak Çörekotlu ve Kinoalı Bisküvi",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "_Buğday_ unu, tam _buğday_ unu, bitkisel yağ (palm), _buğday_ kepeği %4,7, _yulaf_ ezmesi %4,6, polidekstroz, çörek otu %2, keten tohumu %2, _susam_ %2, kabartıcılar (amonyum hidrojen karbonat, sodyum hidrojen karbonat, disodyum difosfat), tuz, melas, invert şeker şurubu, yağsız _süt_ tozu, kinoa %0,8, emülgatör (bitkisel yağ asitlerinin mono ve digliseritlerinin mono ve diasetil tartarik asit esterleri), aroma verici, un işlem maddesi (sodyum metabisülfit).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "86924962": {
+    "product_name": "Eti Süt Burger Sütlü ve Ballı 35 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Kek %63 [Şeker, *wheat* unu (*gluten* içerir), *eggs*, yağsız pastörize *milk* %16,2, bitkisel yağ (*hazelnuts*, ayçiçek), nişasta, bal %1,5, kabartıcılar (sodyum hidrojen karbonat, sodyum asit pirofosfat), aroma verici], Sütlü krema %37 [Bitkisel yağ (Hindistan cevizi, palm), şeker, dekstroz, yağsız *milk* tozu %11,7, yağsız pastörize *milk* %7,3, nem verici (gliserol), nişasta, kıvam arttırıcı (sodyum aljinat), tuz, aroma verici].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690504136514": {
+    "product_name": "Çikolatalı Gofret Maxi",
+    "brand": "Ülker",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, _buğday_ unu, bitkisel yağlar (palm, tam hidrojenize palm, palm çekirdeği), _fındık_ püresi %9,5, tam yağlı _süt_ tozu, kakao yağı, kakao kitlesi, mısır nişastası, peyniraltı suyu tozu (_süt_), emülgatörler (amonyum fosfatitler, _soya_ lesitini, poligliserol polirisinoleat), tuz, yağsız _süt_ tozu, kakao tozu, _yumurta_ akı tozu, aroma vericiler, kabartıcılar (amonyum hidrojen karbonat, sodyum hidrojen karbonat).",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690533003177": {
+    "product_name": "Eti Cin Lokmalık 114 G",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Bisküvi %60 [*Buğday Unu* (Gluten içerir), Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Şeker, Glukoz-Fruktoz Şurubu, Kabartıcılar (Amonyum Hidrojen Karbonat, Sodyum Hidrojen Karbonat, Sodyum Asit Pirofosfat), Tuz, Aroma Verici], Portakallı Sos %30 [Glukoz-Fruktoz Şurubu, Şeker, Portakal Pulpu %2,6, Kıvam Arttırıcı (Pektin), Asitliği Düzenleyici (Sitrik Asit), Doğal Portakal Aroma Vericisi, Stabilizör (Trisodyum Sitrat), Renklendiriciler (Beta Karoten, Antosiyanin)], Granül %10 [Şeker, Bitkisel Yağ (Palm, Ayçiçek, Pamuk, Kanola), Glukoz Şurubu, Kakao %3, Yenilebilir Sığır Jelatini, Asitliği Düzenleyici (Sodyum Asit Pirofosfat), Topaklanmayı Önleyici (Talk), Parlatıcı (Gam Arabik)].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8691707140193": {
+    "product_name": "Biscolata Stix Sütlü 40 G",
+    "brand": "Şölen",
+    "category": "snacks",
+    "ingredients_tr": "Sütlü çikolata (%50) (Şeker, kakao yağı, tam yağlı *milk* tozu, kakao kitlesi, peyniraltı suyu tozu (*milk* ürünü), yağsız *milk* tozu, emülgatör (ayçiçek lesitini), aroma verici), Bisküvi (%50) (*wheat* unu (*gluten* içerir), bitkisel yağ (palm), glukoz-fruktoz şurubu, şeker, peyniraltı suyu tozu (*milk* ürünü), tuz, kabartıcılar (amonyum bikarbonat, sodyum asit pirofosfat, sodyum bikarbonat), emülgatör (ayçiçek lesitini)). Sütlü çikolata min. %30 kakao kuru maddesi ve min. %14 süt kuru maddesi içermektedir.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8699141059507": {
+    "product_name": "Luppo Sufle",
+    "brand": "Şölen",
+    "category": "snacks",
+    "ingredients_tr": "Kakaolu Kek (51%) [Şeker, yumurta, buğday unu (gluten içerir), bitkisel yağ (palm), nem vericiler (sorbitol, gliserol), kakao tozu (5,5%), emülgatör (yağ asitlerinin mono ve digliseritleri, yağ asitlerinin poligliserol eserleri), buğday nişastası (gluten içerir), yumurta akı tozu, yağsız süt tozu, tuz, asitlik düzenleyici (malik asit), kabartıcılar (amonyum bikarbonat, sodyum asit pirofosfat, sodyum bikarbonat), koruyucu (potasyum sorbat), aroma verici], Çikolatalı Krema (47%) [Glukoz şurubu (mısır), şeker, yağsız süt tozu, bitkisel yağ (palm), nem vericiler (sorbitol, gliserol), pirinç nişastası, sütlü çikolata (2%) (Şeker, kakao kitlesi, kakao yağı, tam yağlı süt tozu, peyniraltı suyu tozu (süt ürünü), emülgatör (ayçiçek lesitini), aroma verici), kakao tozu, kıvam arttırıcı (mikrokristalin selüloz, karboksi metil selüloz), emülgatör (yağ asitlerinin mono ve digliseritleri), tuz, koruyucu (potasyum sorbat), aroma verici], Kakao Desen (2%) [Şeker, bitkisel yağ (palm), kakao tozu, emülgatör (ayçiçek lesitini), aroma verici].",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8695077150967": {
+    "product_name": "Kakaolu Gofret",
+    "brand": "Centro",
+    "category": "snacks",
+    "ingredients_tr": "_Buğday_ unu (_gluten_ içerir), şeker, bitkisel yağ (palm), kakao tozu %2,4, emülgatör (_soya_ lesitini), tuz, kabartıcılar (sodyum bikarbonat, amonyum bikarbonat), aroma vericiler (_fındık_, vanilya), asitlik düzenleyici (sitrik asit), yağsız _süt_ tozu.",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "86900478": {
+    "product_name": "Eti Cin Portakallı",
+    "brand": "Cin Portakallı, Eti",
+    "category": "snacks",
+    "ingredients_tr": "Palm, şeker, kabartıcılar, aroma vericiler, glukoz şurubu, kıvam artırıcılar, asitlik düzenleyiciler, aroma vericiler, stabilizör, renklendiriciler, topaklanmayı önleyiciler",
+    "source": "Open Food Facts TR (Offline Bundled)"
+  },
+  "8690526563053": {
+    "product_name": "Popkek Şeftali",
+    "brand": "Eti",
+    "category": "snacks",
+    "ingredients_tr": "Şeker, Tam Buğday Unu, Bitkisel Yağ (Palm), Kakao Kitlesi (%5,7), Emülgatör (Ayçiçek Lesitini), Aroma Verici (Bisküvi), Tuz, Sodyum Hidrojen Karbonat, Tuz, Aroma Verici (Tereyağ).\n\nAlerjenler: Buğday Unu (Gluten), Süt Ürünü (Peynir Altı Suyu Tozu).\n\nBisküvi İçi: Şeker, Tam Buğday Unu (Gluten), Bitkisel Yağ (Palm), Peynir Altı Suyu Tozu (Süt Ürünü), Yağsız Süt Tozu, Yağı Azaltılmış Kakao Tozu (%5,7), Emülgatör (Ayçiçek Lesitini), Aroma Verici (Bisküvi).",
+    "source": "Open Food Facts TR (Offline Bundled)"
   }
 }
