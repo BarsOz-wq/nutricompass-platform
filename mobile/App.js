@@ -26,6 +26,8 @@ import {
   lookupBarcodeHybrid,
   searchProductsByName,
   evaluateConformalFallback,
+  extractAdditives,
+  hasReadableIngredients,
   getDemoProducts,
   DISCLAIMER_TR,
   DISCLAIMER_EN,
@@ -80,6 +82,14 @@ const THEMES = {
 
 const BARCODE_SETTINGS = { barcodeTypes: ['ean13', 'ean8', 'upc_a'] };
 const ANDROID_TOP_PAD = Platform.OS === 'android' ? (RNStatusBar.currentHeight || 24) : 0;
+
+const CATEGORY_OPTIONS = [
+  { id: 'snacks', label: 'Atıştırmalık' },
+  { id: 'beverages', label: 'İçecek' },
+  { id: 'processed_meat', label: 'Et / Şarküteri' },
+  { id: 'dairy', label: 'Süt Ürünü' },
+  { id: 'water', label: 'Su / Doğal' },
+];
 
 const DEMO_META = {
   '8690504012345': { icon: '🥩', label: 'Namet Sucuk', tag: 'Yüksek' },
@@ -296,7 +306,8 @@ export default function App() {
       }
       const res = await ImagePicker.launchCameraAsync({
         mediaTypes: ['images'],
-        quality: 0.65,
+        allowsEditing: true,
+        quality: 0.95,
         base64: true,
       });
       if (!res.canceled && res.assets && res.assets.length > 0) {
@@ -316,7 +327,8 @@ export default function App() {
       }
       const res = await ImagePicker.launchImageLibraryAsync({
         mediaTypes: ['images'],
-        quality: 0.65,
+        allowsEditing: true,
+        quality: 0.95,
         base64: true,
       });
       if (!res.canceled && res.assets && res.assets.length > 0) {
@@ -331,6 +343,14 @@ export default function App() {
     Keyboard.dismiss();
     if (!labelOcrText.trim()) {
       Alert.alert('Metin Gerekli', 'Lütfen fotoğraftaki içindekiler metnini yazın veya fotoğrafı yeniden çekin.');
+      return;
+    }
+    const detected = extractAdditives(labelOcrText);
+    if (detected.length === 0 && !hasReadableIngredients(labelOcrText)) {
+      Alert.alert(
+        'İçindekiler Okunamadı',
+        'Fotoğrafta "İçindekiler" listesi net seçilemedi (yalnızca marka/başlık okunmuş olabilir). Yanlış düşük risk çıkmaması için paketin arkasındaki İçindekiler bölümünü yakından çekip kırpın veya metni elle düzeltin.'
+      );
       return;
     }
     const t0 = Date.now();
@@ -445,6 +465,8 @@ export default function App() {
   // SCREEN: DEDICATED LABEL PHOTO & OCR ANALYSIS
   // ============================================================================
   if (screen === 'label_ocr') {
+    const liveDetected = extractAdditives(labelOcrText);
+    const readableOk = liveDetected.length > 0 || hasReadableIngredients(labelOcrText);
     return (
       <SafeAreaView style={[styles.safe, { backgroundColor: T.bg }]}>
         <StatusBar style="light" />
@@ -493,13 +515,47 @@ export default function App() {
                 <Text style={[styles.modalSub, { color: T.muted }]}>{ocrStatusText}</Text>
               )}
 
+              {!ocrRunning && !readableOk && (
+                <View style={[styles.disclaimerBox, { backgroundColor: T.amberSoft, borderColor: T.amber, marginTop: 0, marginBottom: 10 }]}>
+                  <Text style={[styles.disclaimerText, { color: T.amber, fontWeight: '700' }]}>
+                    ⚠️ Fotoğrafta "İçindekiler" listesi net okunamadı. Doğru risk skoru için "📸 Yeniden" deyip sadece İçindekiler bölümünü kırpın.
+                  </Text>
+                </View>
+              )}
+
+              {!ocrRunning && liveDetected.length > 0 && (
+                <View style={{ marginBottom: 10 }}>
+                  <Text style={{ fontSize: 12, fontWeight: '800', color: T.primary, marginBottom: 6 }}>
+                    ✓ Fotoğraftan Yakalanan Katkılar ({liveDetected.length}):
+                  </Text>
+                  <View style={styles.chipsWrap}>
+                    {liveDetected.map((a) => (
+                      <View
+                        key={a.code}
+                        style={[
+                          styles.catPill,
+                          {
+                            backgroundColor: a.tier === 1 ? T.coralSoft : T.amberSoft,
+                            borderColor: a.tier === 1 ? T.coral : T.amber,
+                          },
+                        ]}
+                      >
+                        <Text style={{ fontSize: 11.5, fontWeight: '800', color: a.tier === 1 ? T.coral : T.amber }}>
+                          {a.code} · {a.name_tr}
+                        </Text>
+                      </View>
+                    ))}
+                  </View>
+                </View>
+              )}
+
               <TextInput
                 style={[
                   styles.modalTextArea,
                   { backgroundColor: T.inputBg, borderColor: T.border, color: T.text, minHeight: 110 },
                 ]}
                 multiline
-                placeholder="İçindekiler: Buğday unu, şeker, E322, E250..."
+                placeholder="İçindekiler: Su, karbondioksit, fosforik asit, aspartam, asesülfam-K..."
                 placeholderTextColor={T.muted}
                 value={labelOcrText}
                 onChangeText={setLabelOcrText}
@@ -507,20 +563,20 @@ export default function App() {
 
               <Text style={[styles.cardLabel, { color: T.textSub, marginTop: 4 }]}>Ürün Kategorisi</Text>
               <View style={styles.chipsWrap}>
-                {['snacks', 'beverages', 'processed_meat', 'dairy'].map((cat) => (
+                {CATEGORY_OPTIONS.map((cat) => (
                   <TouchableOpacity
-                    key={cat}
+                    key={cat.id}
                     style={[
                       styles.catPill,
                       {
-                        backgroundColor: ocrCategory === cat ? T.primary : T.cardAlt,
-                        borderColor: ocrCategory === cat ? T.primary : T.border,
+                        backgroundColor: ocrCategory === cat.id ? T.primary : T.cardAlt,
+                        borderColor: ocrCategory === cat.id ? T.primary : T.border,
                       },
                     ]}
-                    onPress={() => setOcrCategory(cat)}
+                    onPress={() => setOcrCategory(cat.id)}
                   >
-                    <Text style={{ fontSize: 12, fontWeight: '700', color: ocrCategory === cat ? '#fff' : T.text }}>
-                      {cat}
+                    <Text style={{ fontSize: 12, fontWeight: '700', color: ocrCategory === cat.id ? '#fff' : T.text }}>
+                      {cat.label}
                     </Text>
                   </TouchableOpacity>
                 ))}

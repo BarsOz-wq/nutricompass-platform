@@ -23,9 +23,13 @@ export function foldTurkish(text) {
   for (const [k, v] of Object.entries(map)) {
     t = t.split(k).join(v);
   }
+  // Join hyphenated line breaks and normalize hyphens/slashes to spaces (e.g. "asesülfam-K" -> "asesulfam k")
+  t = t.replace(/-\s*\n\s*/g, '');
+  t = t.replace(/[-–—_]+/g, ' ');
   t = t.replace(/\be\s*([0-9]{2,3})([oO])\b/g, 'e$10');
   t = t.replace(/\be\s*([0-9])([oO])([0-9])\b/g, 'e$10$3');
   t = t.replace(/\be\s*([0-9]{2,3})([lI])\b/g, 'e$11');
+  t = t.replace(/\s+/g, ' ');
   return t;
 }
 
@@ -61,25 +65,64 @@ for (const item of ADDITIVES_KB) {
   SYNONYM_LIST.push([foldTurkish(item.name_en), code]);
 }
 
-export function extractAdditives(rawText, threshold = 0.82) {
+// Extra real-world Turkish label aliases (for packages that omit E-codes)
+const EXTRA_OCR_ALIASES = [
+  ['asesulfam', 'E950'],
+  ['acesulfam', 'E950'],
+  ['aspartam', 'E951'],
+  ['fenilalanin', 'E951'],
+  ['fosforik asit', 'E338'],
+  ['karamel', 'E150D'],
+  ['renklendirici karamel', 'E150D'],
+  ['sodyum benzoat', 'E211'],
+  ['potasyum sorbat', 'E202'],
+  ['sodyum nitrit', 'E250'],
+  ['sodyum nitrat', 'E251'],
+  ['monosodyum glutamat', 'E621'],
+  ['soya lesitini', 'E322'],
+  ['aycicek lesitini', 'E322'],
+  ['lesitin', 'E322'],
+  ['sitrik asit', 'E330'],
+  ['askorbik asit', 'E300'],
+  ['sodyum karbonat', 'E500'],
+  ['sodyum bikarbonat', 'E500'],
+  ['sodyum hidrojen karbonat', 'E500'],
+  ['sukraloz', 'E955'],
+  ['mono ve digliserit', 'E471'],
+  ['mono ve digliserid', 'E471'],
+];
+for (const [alias, code] of EXTRA_OCR_ALIASES) {
+  if (BY_CODE[code]) SYNONYM_LIST.push([alias, code]);
+}
+
+export function extractAdditives(rawText, threshold = 0.85) {
   if (!rawText || !rawText.trim()) return [];
   const folded = foldTurkish(rawText);
   const found = {};
 
+  // 1. Direct E-code regex (handles E150d, E 338, E951, etc.)
   const eMatches = folded.matchAll(/\be\s*([1-9][0-9]{2}[a-z]?)\b/g);
   for (const m of eMatches) {
     const cand = `E${m[1]}`.toUpperCase();
     if (BY_CODE[cand]) found[cand] = 1.0;
   }
 
-  const tokens = folded.split(/[,;()\[\]:/\n]+/).map((x) => x.trim()).filter((x) => x.length >= 3);
-  for (const tok of tokens) {
+  // 2. Direct full-text substring scan (catches synonyms even when OCR misses commas on curved bottles!)
+  for (const [syn, code] of SYNONYM_LIST) {
+    if (syn.length < 5) continue;
+    if (folded.includes(syn)) {
+      found[code] = Math.max(found[code] || 0, 0.98);
+    }
+  }
+
+  // 3. Token & word-level fuzzy scan (catches 1-2 char OCR typos like "aspartarn" or "fosforlk")
+  const tokens = folded.split(/[,;()\[\]:/\n]+/).map((x) => x.trim()).filter((x) => x.length >= 4);
+  const words = folded.split(/\s+/).filter((w) => w.length >= 6);
+  const candidates = [...tokens, ...words];
+  for (const tok of candidates) {
     for (const [syn, code] of SYNONYM_LIST) {
-      if (syn.length < 4) continue;
-      if (tok.includes(syn)) {
-        found[code] = Math.max(found[code] || 0, 0.98);
-        continue;
-      }
+      if (syn.length < 6) continue;
+      if (Math.abs(tok.length - syn.length) > 3) continue;
       const sim = similarity(tok, syn);
       if (sim >= threshold) {
         found[code] = Math.max(found[code] || 0, Number(sim.toFixed(3)));
@@ -90,6 +133,18 @@ export function extractAdditives(rawText, threshold = 0.82) {
   return Object.entries(found)
     .sort((a, b) => BY_CODE[b[0]].severity - BY_CODE[a[0]].severity)
     .map(([code, conf]) => ({ ...BY_CODE[code], match_confidence: conf }));
+}
+
+export function hasReadableIngredients(rawText) {
+  const f = foldTurkish(rawText);
+  if (f.length < 18) return false;
+  const wordCues = [
+    'icindekiler', 'ingredients', 'su', 'seker', 'unu', 'tuz', 'yag', 'asit',
+    'aroma', 'tatlandirici', 'renklendirici', 'emulgator', 'koruyucu', 'karbonat',
+    'karbondioksit', 'sut', 'kafein', 'lesitin', 'nisasta', 'glikoz', 'fruktoz',
+  ];
+  const hasCue = wordCues.some((c) => new RegExp(`\\b${c}\\b`).test(f));
+  return hasCue || /\be\s*[1-9][0-9]{2}/.test(f);
 }
 
 function classifyScore(score) {
@@ -123,7 +178,11 @@ export function evaluateConformalFallback(rawText, category = 'snacks', ocrConf 
   }
   detPartial = Math.min(100, detPartial);
   const prior = CAT_PRIORS[category] ?? 30.0;
-  const point = Number(Math.min(100, Math.max(0, 0.78 * detPartial + 0.22 * prior)).toFixed(1));
+  // When additives are directly read from the label, trust the MBG rule engine heavily (92%) so high-risk items (e.g. diet cola) keep their true score!
+  const point =
+    additives.length > 0
+      ? Number(Math.min(100, Math.max(0, 0.92 * detPartial + 0.08 * prior)).toFixed(1))
+      : Number(Math.min(100, Math.max(0, 0.78 * detPartial + 0.22 * prior)).toFixed(1));
   // Calibrated Split Conformal q_hat (alpha = 0.10 -> 90% coverage)
   const margin = ocrConf >= 0.85 ? 8.4 : 10.5;
   const low = Number(Math.max(0, point - margin).toFixed(1));

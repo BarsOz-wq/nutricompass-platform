@@ -2,7 +2,7 @@
   "expo": {
     "name": "NutriCompass",
     "slug": "nutricompass",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "newArchEnabled": false,
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -14,7 +14,7 @@
     },
     "android": {
       "package": "com.team12.nutricompass",
-      "versionCode": 6,
+      "versionCode": 7,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0F172A"
