@@ -153,34 +153,126 @@ function classifyScore(score) {
   return { risk_class: 'High', risk_class_tr: 'YÜKSEK RİSK' };
 }
 
-export function evaluateDeterministic(rawText) {
+// Evidence-graded non-E-code processing & nutritional risk factors (EFSA / WHO / BMJ)
+const PROCESSING_FACTORS = [
+  {
+    code: 'PALM',
+    name_tr: 'Palm Yağı (3-MCPD / Glisidil Ester Riski)',
+    functional_class: 'Rafine Bitkisel Yağ',
+    tier: 2,
+    adi: 'TDI: 2 µg/kg/gün (3-MCPD)',
+    authority: 'EFSA CONTAM Panel (2016/2018)',
+    doi: '10.2903/j.efsa.2016.4426',
+    rationale_tr: 'Yüksek sıcaklıkta rafine edilen palm yağında oluşan 3-MCPD ve glisidil yağ asidi esterleri EFSA tarafından böbrek ve genotoksisite açısından riskli değerlendirilmektedir.',
+    points: 12.0,
+    matchFn: (folded) => /\bpalm\b/.test(folded) || folded.includes('palmiye yag'),
+  },
+  {
+    code: 'HFCS',
+    name_tr: 'Glikoz-Fruktoz / Mısır Şurubu',
+    functional_class: 'Serbest Şeker / Şurup',
+    tier: 1,
+    adi: 'WHO: < %10 günlük enerji',
+    authority: 'WHO Free Sugars Guideline',
+    doi: '10.1136/bmj.h4271',
+    rationale_tr: 'Yüksek serbest fruktoz/glikoz şurupları metabolik sendrom, insülin direnci ve karaciğer yağlanması riskini artırır.',
+    points: 14.0,
+    matchFn: (folded) =>
+      folded.includes('glikoz fruktoz') ||
+      folded.includes('fruktoz glikoz') ||
+      folded.includes('misir surubu') ||
+      folded.includes('glucose fructose') ||
+      folded.includes('high fructose') ||
+      folded.includes('glikoz surubu'),
+  },
+  {
+    code: 'SUGAR',
+    name_tr: 'Yüksek İlave Şeker',
+    functional_class: 'Serbest Şeker',
+    tier: 2,
+    adi: 'WHO: < 25–50 g/gün',
+    authority: 'WHO Guideline (2015)',
+    doi: '10.1016/S0140-6736(14)61746-3',
+    rationale_tr: 'Yüksek oranda rafine/ilave şeker içeriği (veya 100 g’da >22.5 g şeker) obezite, tip-2 diyabet ve kardiyovasküler riskle ilişkilidir.',
+    points: 10.0,
+    matchFn: (folded, meta) => {
+      const sug = Number(meta?.nutriments?.sugars_100g);
+      if (!Number.isNaN(sug) && sug >= 22.5) return true;
+      return /\b(seker|sugar)\b/.test(folded) && (meta?.nova_group === 4 || meta?.nutriscore_grade === 'e');
+    },
+  },
+  {
+    code: 'NOVA4',
+    name_tr: 'Ultra İşlenmiş Gıda (NOVA Grup 4)',
+    functional_class: 'Endüstriyel İşleme Düzeyi',
+    tier: 1,
+    adi: 'Sınırlandırılması önerilir',
+    authority: 'BMJ / NutriNet-Santé Cohort',
+    doi: '10.1136/bmj.l1451',
+    rationale_tr: 'NOVA 4 sınıfındaki ultra işlenmiş gıdaların düzenli tüketimi büyük prospektif kohortlarda kardiyovasküler ve metabolik hastalık riskinde artışla ilişkilendirilmiştir.',
+    points: 16.0,
+    matchFn: (_folded, meta) => Number(meta?.nova_group) === 4,
+  },
+  {
+    code: 'NUTRI-E',
+    name_tr: 'Düşük Besin Kalitesi (Nutri-Score D/E)',
+    functional_class: 'Besin Profili (Yüksek Şeker/Doymuş Yağ)',
+    tier: 2,
+    adi: 'Sık tüketim önerilmez',
+    authority: 'BMJ / IARC Nutri-Score Validation',
+    doi: '10.1136/bmj.k3229',
+    rationale_tr: 'Yüksek enerji, doymuş yağ, şeker veya sodyum profili nedeniyle Nutri-Score D/E sınıfında yer almaktadır.',
+    points: 12.0,
+    matchFn: (_folded, meta) => ['d', 'e'].includes(String(meta?.nutriscore_grade || '').toLowerCase()),
+  },
+];
+
+export function evaluateDeterministic(rawText, meta = null) {
   const additives = extractAdditives(rawText);
+  const folded = foldTurkish(rawText);
   let sum = 0;
   for (const a of additives) {
     sum += a.class_weight * a.severity * a.confidence_weight;
   }
+
+  // Add transparent, peer-reviewed processing & nutritional risk factors (NOVA 4, Nutri-Score D/E, Palm Oil, HFCS, High Sugar)
+  const extraFactors = [];
+  for (const pf of PROCESSING_FACTORS) {
+    if (pf.matchFn(folded, meta)) {
+      sum += pf.points;
+      extraFactors.push({
+        code: pf.code,
+        name_tr: pf.name_tr,
+        functional_class: pf.functional_class,
+        tier: pf.tier,
+        adi: pf.adi,
+        authority: pf.authority,
+        doi: pf.doi,
+        rationale_tr: pf.rationale_tr,
+        match_confidence: 1.0,
+      });
+    }
+  }
+
+  const allItems = [...additives, ...extraFactors];
   const risk_score = Number(Math.min(100, sum).toFixed(1));
   return {
     risk_score,
     ...classifyScore(risk_score),
-    additives,
-    additive_count: additives.length,
+    additives: allItems,
+    additive_count: allItems.length,
     disclaimer_tr: DISCLAIMER_TR,
     disclaimer_en: DISCLAIMER_EN,
   };
 }
 
-export function evaluateConformalFallback(rawText, category = 'snacks', ocrConf = 0.92) {
-  const additives = extractAdditives(rawText);
-  let detPartial = 0;
-  for (const a of additives) {
-    detPartial += a.class_weight * a.severity * a.confidence_weight;
-  }
-  detPartial = Math.min(100, detPartial);
+export function evaluateConformalFallback(rawText, category = 'snacks', ocrConf = 0.92, meta = null) {
+  const det = evaluateDeterministic(rawText, meta);
+  const detPartial = det.risk_score;
   const prior = CAT_PRIORS[category] ?? 30.0;
-  // When additives are directly read from the label, trust the MBG rule engine heavily (92%) so high-risk items (e.g. diet cola) keep their true score!
+  // When additives/factors are directly read from the label, trust the MBG rule engine heavily (92%)
   const point =
-    additives.length > 0
+    det.additives.length > 0
       ? Number(Math.min(100, Math.max(0, 0.92 * detPartial + 0.08 * prior)).toFixed(1))
       : Number(Math.min(100, Math.max(0, 0.78 * detPartial + 0.22 * prior)).toFixed(1));
   // Calibrated Split Conformal q_hat (alpha = 0.10 -> 90% coverage)
@@ -195,8 +287,8 @@ export function evaluateConformalFallback(rawText, category = 'snacks', ocrConf 
     interval_90: [low, high],
     ocr_confidence: ocrConf,
     ...classifyScore(point),
-    additives,
-    additive_count: additives.length,
+    additives: det.additives,
+    additive_count: det.additive_count,
     disclaimer_tr: DISCLAIMER_TR,
     disclaimer_en: DISCLAIMER_EN,
   };
@@ -357,8 +449,8 @@ export async function lookupBarcodeHybrid(rawEan) {
     };
   }
 
-  // 2. Live Open Food Facts API lookup (World v2 + TR v0 fallback + Dataset.pdf nutriments + additives_tags)
-  const fields = 'product_name,product_name_tr,brands,ingredients_text,ingredients_text_tr,ingredients_text_en,additives_tags,categories_tags,nova_group,nutriments';
+  // 2. Live Open Food Facts API lookup (World v2 + TR v0 fallback + Dataset.pdf nutriments + additives_tags + NOVA/Nutri-Score)
+  const fields = 'product_name,product_name_tr,brands,ingredients_text,ingredients_text_tr,ingredients_text_en,additives_tags,categories_tags,nova_group,nutriscore_grade,nutriments';
   const endpoints = [
     `https://world.openfoodfacts.org/api/v2/product/${ean}.json?fields=${fields}`,
     `https://tr.openfoodfacts.org/api/v0/product/${ean}.json`,
@@ -370,7 +462,7 @@ export async function lookupBarcodeHybrid(rawEan) {
       const timer = setTimeout(() => controller.abort(), 7000);
       const resp = await fetch(url, {
         signal: controller.signal,
-        headers: { 'User-Agent': 'NutriCompass-Group12/1.1.3 (Android)' },
+        headers: { 'User-Agent': 'NutriCompass-Group12/1.2.1 (Android)' },
       });
       clearTimeout(timer);
       if (!resp.ok) continue;
@@ -388,6 +480,11 @@ export async function lookupBarcodeHybrid(rawEan) {
           .filter(Boolean)
           .join(', ');
         const cats = (p.categories_tags || []).join(' ').toLowerCase();
+        const meta = {
+          nova_group: p.nova_group,
+          nutriscore_grade: p.nutriscore_grade,
+          nutriments: p.nutriments,
+        };
 
         // Plain / mineral water -> confirmed 0.0 Low Risk even if ingredients_text is omitted
         if (!combinedText.trim() && isPlainWaterProduct(name, cats)) {
@@ -407,7 +504,7 @@ export async function lookupBarcodeHybrid(rawEan) {
         }
 
         if (combinedText.trim()) {
-          const ev = evaluateDeterministic(combinedText);
+          const ev = evaluateDeterministic(combinedText, meta);
           return {
             status: 'confirmed',
             status_tr: 'ONAYLI / CONFIRMED (Open Food Facts)',
@@ -415,7 +512,7 @@ export async function lookupBarcodeHybrid(rawEan) {
             product_name: name,
             brand,
             category: 'other',
-            source: 'Open Food Facts Live API + Dataset.pdf Nutriments',
+            source: 'Open Food Facts Live API + NOVA/Nutri-Score',
             ingredients_text: combinedText,
             latency_ms: Date.now() - t0,
             ...ev,
@@ -432,7 +529,7 @@ export async function lookupBarcodeHybrid(rawEan) {
           : cats.includes('snack') || cats.includes('biscuit') || cats.includes('chocolate')
           ? 'snacks'
           : 'other';
-        const est = evaluateConformalFallback('', inferredCat, 0.80);
+        const est = evaluateConformalFallback('', inferredCat, 0.80, meta);
         return {
           ...est,
           status_tr: 'TAHMİNİ / ESTIMATED (OFF Metadata + Conformal ML)',
@@ -445,6 +542,60 @@ export async function lookupBarcodeHybrid(rawEan) {
     } catch (_) {
       // Try next endpoint
     }
+  }
+
+  // 2b. Fast Search-a-licious barcode lookup fallback (never 503s when OFF v2/v0 are busy!)
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 5000);
+    const sUrl = `https://search.openfoodfacts.org/search?q=code:${ean}&page_size=1&fields=code,product_name,brands,categories_tags,additives_tags,nova_group,nutriscore_grade`;
+    const resp = await fetch(sUrl, {
+      signal: controller.signal,
+      headers: { 'User-Agent': 'NutriCompass-Group12/1.2.1 (Android)' },
+    });
+    clearTimeout(timer);
+    if (resp.ok) {
+      const sData = await resp.json();
+      const hit = sData?.hits?.[0];
+      if (hit && hit.product_name) {
+        const name = hit.product_name;
+        const brand = Array.isArray(hit.brands)
+          ? hit.brands.map((b) => String(b).split(':').pop()).join(', ')
+          : String(hit.brands || '');
+        const cats = (hit.categories_tags || []).join(' ').toLowerCase();
+        const tagCodes = (hit.additives_tags || [])
+          .map((t) => String(t).replace(/^[a-z]{2}:/i, '').toUpperCase())
+          .filter((t) => /^E[1-9][0-9]{2,3}[A-Z]?$/i.test(t));
+        const meta = { nova_group: hit.nova_group, nutriscore_grade: hit.nutriscore_grade };
+
+        if (tagCodes.length === 0 && isPlainWaterProduct(name, cats)) {
+          const ev = evaluateDeterministic('Doğal kaynak suyu / maden suyu');
+          return {
+            status: 'confirmed',
+            status_tr: 'ONAYLI / CONFIRMED (Doğal Su)',
+            ean,
+            product_name: brand ? `${name} (${brand})` : name,
+            brand,
+            category: 'water',
+            source: 'Open Food Facts Search Index (Doğal Su)',
+            ingredients_text: 'Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).',
+            latency_ms: Date.now() - t0,
+            ...ev,
+          };
+        }
+        const ev = evaluateConformalFallback(tagCodes.join(', '), 'snacks', 0.85, meta);
+        return {
+          ...ev,
+          status_tr: tagCodes.length > 0 ? 'ONAYLI / CONFIRMED (OFF Index)' : 'TAHMİNİ / ESTIMATED (OFF Index + ML)',
+          ean,
+          product_name: brand ? `${name} (${brand})` : name,
+          source: 'Open Food Facts Search Index',
+          latency_ms: Date.now() - t0,
+        };
+      }
+    }
+  } catch (_) {
+    // Ignore Search-a-licious network error
   }
 
   // 3. Fallback global retail barcode lookup (UPCitemdb) when OFF misses Turkish/global SKUs
