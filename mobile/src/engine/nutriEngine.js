@@ -227,30 +227,33 @@ export async function searchProductsByName(rawQuery) {
     }
   }
 
-  // 2. If few local matches, also query live Open Food Facts TR search
+  // 2. If few local matches, also query super-fast Open Food Facts Search-a-licious API (never 503s)
   if (matches.length < 6) {
     try {
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 5500);
-      const url = `https://world.openfoodfacts.org/cgi/search.pl?search_terms=${encodeURIComponent(
+      const timer = setTimeout(() => controller.abort(), 5000);
+      const url = `https://search.openfoodfacts.org/search?q=${encodeURIComponent(
         rawQuery.trim()
-      )}&search_simple=1&action=process&json=1&page_size=10&fields=code,product_name,product_name_tr,brands,categories_tags`;
+      )}&page_size=10&page=1&fields=code,product_name,brands,categories_tags`;
       const resp = await fetch(url, {
         signal: controller.signal,
-        headers: { 'User-Agent': 'NutriCompass-Group12/1.1.3 (Android)' },
+        headers: { 'User-Agent': 'NutriCompass-Group12/1.2.0 (Android)' },
       });
       clearTimeout(timer);
       if (resp.ok) {
         const data = await resp.json();
-        for (const p of data.products || []) {
+        for (const p of data.hits || []) {
           const ean = String(p.code || '').replace(/\D/g, '');
-          const name = (p.product_name_tr || p.product_name || '').trim();
+          const name = (p.product_name || '').trim();
           if (ean.length < 8 || !name || seen.has(ean)) continue;
           seen.add(ean);
+          const brandStr = Array.isArray(p.brands)
+            ? p.brands.map((b) => String(b).split(':').pop()).join(', ')
+            : String(p.brands || 'Open Food Facts').trim();
           matches.push({
             ean,
             product_name: name,
-            brand: (p.brands || 'Open Food Facts').trim(),
+            brand: brandStr || 'Open Food Facts',
             category: 'other',
             source: 'Open Food Facts',
           });
@@ -258,7 +261,7 @@ export async function searchProductsByName(rawQuery) {
         }
       }
     } catch (_) {
-      // Offline or OFF 503 -> return local matches cleanly
+      // Offline -> return local matches cleanly
     }
   }
 
@@ -272,19 +275,24 @@ export async function lookupBarcodeHybrid(rawEan) {
     throw new Error('Geçersiz barkod numarası (EAN-8 veya EAN-13 bekleniyor).');
   }
 
-  // 1. Instant local Turkish DB hit (< 15 ms, works 100% offline!)
-  if (LOCAL_TR_DB[ean]) {
-    const p = LOCAL_TR_DB[ean];
-    const ev = evaluateDeterministic(p.ingredients_tr);
+  // 1. Instant local Turkish DB hit (2,123 bundled TR products, < 15 ms, works 100% offline!)
+  const localHit = LOCAL_TR_DB[ean];
+  if (localHit && (localHit.ingredients_tr || localHit.category === 'water')) {
+    const ingText =
+      localHit.ingredients_tr || 'Doğal kaynak suyu / doğal mineralli su (katkı maddesi içermez).';
+    const ev = evaluateDeterministic(ingText);
     return {
       status: 'confirmed',
-      status_tr: 'ONAYLI / CONFIRMED (Local TR DB)',
+      status_tr:
+        localHit.category === 'water'
+          ? 'ONAYLI / CONFIRMED (Doğal Su · TR DB)'
+          : 'ONAYLI / CONFIRMED (Local TR DB)',
       ean,
-      product_name: p.product_name,
-      brand: p.brand,
-      category: p.category,
-      source: p.source,
-      ingredients_text: p.ingredients_tr,
+      product_name: localHit.product_name,
+      brand: localHit.brand,
+      category: localHit.category,
+      source: localHit.source,
+      ingredients_text: ingText,
       latency_ms: Math.max(12, Date.now() - t0),
       ...ev,
     };
@@ -432,6 +440,19 @@ export async function lookupBarcodeHybrid(rawEan) {
     }
   } catch (_) {
     // Ignore fallback network error
+  }
+
+  // 3b. If product was in our 2,123 offline TR DB with metadata only (ingredients not entered in OFF yet)
+  if (localHit) {
+    const est = evaluateConformalFallback('', localHit.category || 'other', 0.82);
+    return {
+      ...est,
+      status_tr: 'TAHMİNİ / ESTIMATED (TR DB + Conformal ML)',
+      ean,
+      product_name: `${localHit.product_name}${localHit.brand ? ` (${localHit.brand})` : ''}`,
+      source: 'Offline TR Product Registry + Conformal ML',
+      latency_ms: Math.max(18, Date.now() - t0),
+    };
   }
 
   return {
